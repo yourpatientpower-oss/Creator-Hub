@@ -51,4 +51,5 @@ Claims below are seeded from first-pass search snippets (S1-S6) and must be veri
 | C9 | Statements by the FAA representative at the hearing(s): who, when, cause, oversight (to be extracted) | factual claims by subject | HEARING | to find |
 | C10 | Senators (Duckworth, Capito, Cantwell) characterised Duffy's account as finger-pointing that undermines confidence (paraphrase) | opinion / third-party characterisation | HEARING | S3, S4 |
 | C12 | FAA Administrator's statements at House hearing(s) on the ground stop: cause, contractor, oversight, duration, safety, funding (to be extracted; hearing(s) unconfirmed) | factual claims by subject | HEARING (House) | to find |
+| C13 | Duffy's own X posts (@SecDuffy, or via @USDOT) on the day of the ground stop: cause, blame, cyber, duration, safety, funding (to be captured with timestamps; exact text only if accessed) | primary statements by subject | INITIAL | to find |
 | C11 | L3Harris's own public account of the cause and its responsibility (to be extracted) | counter-statement | both | to find |
