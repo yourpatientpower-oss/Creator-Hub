@@ -1,0 +1,213 @@
+# Grift Detective Investigation Report
+
+**Case ID:** GD-20261205-jensen-huang
+**Subject:** Jensen Huang, CEO of NVIDIA, and, as a second subject, his accusers in Congress
+**Investigation date:** 2026-12-05
+**Scope / jurisdiction:** United States (export controls, DOJ, Commerce/BIS, Congress), with Singapore and China where relevant. 2022 to 2026-12-05.
+**Question investigated:** Are the accusations against Huang/NVIDIA supported by evidence? They concern (a) chip smuggling to China, (b) the Alice Huang / Megaspeed "spy" matter, (c) the Senate Banking hearing of 2026-12-03 and (d) the closed-door House transcribed interview of 2026-12-01. Or are they unsupported, overstated or performative?
+**Materials reviewed:** Four module files (claim-auditor, timeline-analyst, countercase-analyst, source-auditor) and the source ledger (about 150 rows, S1-S307).
+- Primary sources opened directly: the DOJ-Commerce Megaspeed statement (S3/S192); the Senate Banking hearing page (S193); the House committee releases (S1, S194, S202, S207); Warren's office transcripts (S4, S5); NVIDIA's late-filing notice (S6); Singapore MHA statements (S190, S191); NVIDIA's 2026-11-30 compliance release (S200).
+- The released 253-page House transcript, as a DocumentCloud text layer (S203). Pages 1-45 were read in full, about 25 further passages were read in targeted fashion, and the whole text was keyword-searched. About 23 pages were separately read from the Scribd render (S303).
+- CNN human rush transcripts of the Senate hearing broadcast (S301, S302).
+
+**Research limitations:**
+- **Modules.** Four of seven modules ran: claim-auditor, timeline-analyst, countercase-analyst and source-auditor. money-mapper, harm-accountability-analyst and pattern-analyst were skipped at the user's request to limit usage, and their questions were folded into the others. Sections 4, 6 and 8 below are therefore thinner than in a full run.
+- **House transcript.** It was not read line by line. Some pages are OCR of scans, with garbled names. The official committee PDFs and the Scribd page assets were blocked by this environment's network proxy.
+- **Senate hearing.** No official transcript or full caption file was reachable. Quotes were checked against CNN's broadcast rush transcript and partial news-clip auto-captions only.
+- **Archives.** The Wayback Machine was unreachable, so no source has been archived.
+- **Indirect reading.** Many secondary rows (DOJ case pages, lobbying figures, bill cosponsor lists, the AG Blanche statements, the FBI/CIA assessments) were read through a Nimble search agent or as snippets. Each is marked in `sources.md`.
+- **Post-training events.** All events in this case fall after the coordinating model's training data. Nothing here rests on prior knowledge.
+
+## 1. Executive finding
+
+The record does **not** support the gravest accusations. No court, prosecutor or regulator has charged or found against Huang or NVIDIA on smuggling or espionage. Every DOJ smuggling case reviewed names third parties. No primary source says Alice Huang is a spy: that claim traces to anonymous sourcing in a single NYT report, and agencies reportedly disagree on it.
+
+The record **does** support a narrower set of serious facts, mostly in Huang's own sworn words and NVIDIA's own filings:
+- His 2025 public statements that there was "no evidence of any AI chip diversion" were wrong as spoken. He testified that NVIDIA "started to learn about diversion and smuggling" in 2024.
+- He hid his relationship with Megaspeed's CEO from the compliance staff who were screening Megaspeed.
+- He kept in contact with her into mid-2026.
+- He routinely deletes messages.
+
+The accusers' *presentation* was partly performative: the questioners sponsor the bills, the timing ran against the NDAA deadline, and the committee's excerpts were selective. But their core factual premises held up under oath.
+
+**Key uncertainty:** Huang's state of mind, meaning whether the false statements were knowing. Several bodies are positioned to settle it, and all are still open: the DOJ Megaspeed probe, NVIDIA's board review, a reported SEC inquiry and a California AG subpoena.
+
+## 2. How the operation works
+
+This was not a grift operation. It is a dispute over whether a company's export compliance and its CEO's candour failed. The documented mechanics are these:
+1. Under U.S. export controls, NVIDIA's top GPUs need licences to go to China (2022 onward).
+2. NVIDIA sells through server makers and resellers, not directly to cloud firms like Megaspeed (S203 p.145, OCR).
+3. Third parties diverted servers containing NVIDIA chips through Singapore, Malaysia and Thailand to China. DOJ has 17 defendants in six investigations (S192).
+4. Commerce opened a Megaspeed probe in 2024 and asked NVIDIA for Megaspeed records in May 2025. NVIDIA put Megaspeed on its no-sell list in June 2025 (S192).
+5. Huang meanwhile publicly denied any evidence of diversion (May and November 2025) while lobbying against new export restrictions (S114, S133, S218).
+6. He had an undisclosed relationship with Megaspeed's CEO, Alice Huang. When it surfaced in October and November 2026 alongside anonymous espionage claims, it triggered his resignation (11/12) and reinstatement (11/23), and then the House interview, the Senate hearing and a push for chip bills in the NDAA, all in the same week (S100, S183, S194).
+
+## 3. Claim audit
+
+All statuses below reflect the source-auditor's downgrades and the countercase cross-checks.
+
+| ID | Claim | Evidence for | Evidence against | Status | Confidence |
+|---|---|---|---|---|---|
+| C1 | Huang/NVIDIA took part in or knowingly enabled smuggling | NVIDIA chips were smuggled by others (S13-S17, S192). Huang concedes smuggling happens (S203 pp.66-68; S301) | All DOJ cases name third parties. NVIDIA put Megaspeed on its no-sell list in 6/2025 (S192). Huang testified that NVIDIA supplied evidence for the Supermicro indictment (S203 pp.64-66; not yet confirmed by the court record) | **Unsupported** as to Huang/NVIDIA. Third-party smuggling is **supported** | Medium |
+| C2 | NVIDIA's controls were deliberately weak | Material weaknesses disclosed by NVIDIA, including unreported relationships and hotline reports not escalated (S6). Sales continued after the 2024 probe began (S192) | The weaknesses concern financial-reporting controls, not export findings. The no-sell listing, site visits and Fleet Intelligence tracking all date from 2025 (S200, S203 pp.28, 50-51) | **Partly supported** (gaps). **Unsupported** that they were deliberate | Medium |
+| C3a | Undisclosed relationship with Megaspeed's CEO | Huang under oath: disclosure to the government "Not that I recall" (S303 p.34). "Nobody knew about my personal relationship with Alice" (S203 p.117). NVIDIA disclosed the reporting failure itself (S6) | None | **Supported** | High |
+| C3b | Alice Huang is a Chinese spy | Anonymous U.S. officials (NYT 10/29, origin O-NYT-1029). A Rubio memo reportedly says so | Singapore MHA: "not investigated for espionage" (S190, opened). This is neutral on whether she is a spy, and the same statement says she gave police inaccurate information. The FBI reportedly assessed she was not an asset (S225, via agent). No charge | **Unsupported on the public record.** It cannot be tested publicly | Low |
+| C3c | Huang was the target of an intelligence operation; device access | Huang testified he left his PC and phone, which hold nonpublic NVIDIA information, unattended in her presence in Shanghai in 2024 (S203 pp.35-36, OCR) | Congressional staff were reportedly told there was no evidence the Chinese intelligence service directed the affair (S100). Sourcing is anonymous | Device-access opportunity **supported** (OCR pages). Being the target of an operation is **untestable** | Low-Medium |
+| C3d | Huang passed sensitive information or acted as an agent | None found. Named accusers do not allege it | Huang under oath: never provided sensitive information, and she never asked him to lobby on export policy ("Absolutely not", S203 pp.14, 31, 87) | **Unsupported** | Medium |
+| C4a | Warren: Huang "lied" that there was no evidence of smuggling | The statement was false as spoken. Huang dates NVIDIA's awareness of diversion to 2024 (S203 p.70) and agrees he had evidence by early 2026 (pp.67-68) | Huang says it concerned Megaspeed and NVIDIA's own responsibility (S203 pp.66-67, 144; S5, S234). Warren cut off his explanation at least three times (S5, S302) | **Partly supported** (false). A *knowing* lie is unproven | Medium |
+| C4b | Warren: he lied that he "counted every one" of Megaspeed's chips | Megaspeed is under DOJ criminal probe (S192) | "Counted every one" is Warren's own gloss on Huang's "studied all the deployments of our GPUs" (S5, S302). The Shanghai claim is press-only | **Downgraded.** It is misattributed as a quote. The substance is untestable | Low |
+| C4c | Licence filings said China's military was unlikely to depend on U.S. chips | Statement confirmed (S5, S302) | The sales were Commerce-licensed. The "nearly a million" figure is unverified | **Partly supported.** Calling it a lie is opinion | Low |
+| C4d | He "lied about his affair with a suspected Chinese spy" | Non-disclosure is documented (S6, S203 p.117) | No affirmative false statement found | **Partly supported** (non-disclosure only) | Medium |
+| C4e | A "deliberate strategy" of selling to front companies | Megaspeed bought billions in NVIDIA hardware (S203 p.25) | No finding that Megaspeed is a front company. Megaspeed was cut off in 6/2025. No evidence of intent | **Unsupported** | Medium |
+| C4f | Commerce "muzzled" Megaspeed investigators | Anonymous reporting (S30). Huang testified that his GC contacted Commerce after Alice Huang's detention (S301) | Denied by DOJ/Commerce (S192) and by Lutnick's spokesman | **Untestable / disputed.** Lutnick is reportedly due to testify 12/17 | Low |
+| C4g | Donations bought access and his reinstatement | Donations and the Trump intervention were reported | Huang denies any deal. FEC and inaugural filings not checked | **Untestable** | Low |
+| C4h | NVIDIA lobbied against the chip bills | LDA filings list GAIN AI, Chip Security and AI OVERWATCH; $4.97M in 2025 (S218-S221, via agent) | Lobbying is lawful | **Supported** (lawful conduct) | Medium |
+| C4i | Banks: "recklessness" put chips in adversaries' hands | Factual premise: third-party diversion (C1) | Exact quote not verified in any text opened | **Paraphrase only.** It is opinion | Low |
+| C4j | Warren: the conduct would violate multiple laws; he "should be prosecuted" if crimes are found | Quote verified (S5, S302) | No charge or finding | **A senator's conditional legal opinion, not a finding** | High |
+| C5a | Huang: "no evidence of any AI chip diversion" (5/2025) | n/a | Third-party convictions and pleas (S13, S130). His own later testimony (S203 pp.67-70). The "tall tales" quote is unverified and dropped | **Contradicted** | High |
+| C5b | Huang: never sold to a customer he believed was diverting; believed Megaspeed was not diverting | No-sell action in 6/2025 (S192). Site visits found "no substance" (S203 pp.28, 171) | Commerce flagged Megaspeed to NVIDIA by 5/2025 (S192). Board review open (S6) | **Untestable** (state of mind) | Medium |
+| C6 | Any formal charge or finding against Huang/NVIDIA on C1-C4 | n/a | None found in DOJ, SEC or NVIDIA filings, or in committee sources. DOJ subpoenas reportedly treat NVIDIA as a witness (S29) | **Contradicted** as of 2026-12-05. This rests on absence of evidence, and the probes remain open | Medium-High |
+| C7 | The accusations are performative | Questioners sponsor the bills (S212-S217). The transcript release urges legislation by year end (S194). A same-day selective summary (S202). Timing against the NDAA deadline (S168) | The bills and letters predate the scandal by up to about 18 months. The coalition is bipartisan. Core premises are confirmed under oath. No competitor lobbying *for* the bills was found | **Partly supported** as to framing and timing. **Unsupported** that the accusations are baseless | Medium |
+| C8a | "Willful blindness" | Many non-answers on substantive questions (S203 pp.17-23, 41-44) | A characterisation, not a finding | Opinion | n/a |
+| C8b | "I do not recall" 138 times and "I don't know" 122 times | Plausible in magnitude (S303 sample) | One undocumented origin (S1). The literal phrase "I do not recall" appears 0 times in the pages sampled. Many non-answers followed leading or off-scope questions, e.g. "do you have a memory disorder?" (S203 pp.23-27, 32, 37-38) | **Downgraded:** the committee's undocumented count blends evasion with question design | Medium |
+| C8c | He admitted evidence of smuggling; "admitted chips were diverted" | "I don't dispute that there is smuggling … I acknowledge that there are chip diversion and smuggling" (S203 pp.66-68). "Not denying it" (p.17, OCR) | He places diversion downstream of NVIDIA's customers and denies NVIDIA's own shipments were diverted (S302). The minority leader contradicted himself on this point (S207 vs S209) | **The narrow claim is supported.** "Admitted NVIDIA chips were diverted" overstates it | Medium |
+| C8d | Lacks basic knowledge of Megaspeed | Could not answer on Megaspeed's ownership, affiliates or volumes (S203 pp.17-19, 41-44) | Many of the questions were granular registry and date items. The release omits counsel's privilege caution (S303 pp.43-44) | **Partly supported** | Medium |
+| C8f | Unsure whether he holds a clearance or reported the relationship | "I'm not certain, sir"; "Not that I recall" (S303 pp.31, 34) | None | **Supported** (with wording corrected) | Medium |
+| C8g | Routinely deletes messages | "On a routine basis, I remove messages" (S303 p.75) | No preservation duty or violation shown. He committed to preserving messages going forward (S207) | **Supported.** The implied wrongdoing is unshown | Medium |
+| C8h | Blackwell / China-training answers | Committee citation (S1) | Pages not verified | **Committee framing only** | Low |
+| C8i | Meeks: the ballroom donation was linked to the H200 approval | About one month apart | Huang denies any link | **Untestable** | Low |
+
+## 4. Money and incentives
+
+The money-mapper module was skipped, so this section is limited.
+- **Documented:**
+  - Megaspeed revenue to NVIDIA was "roughly a few billion dollars" (S203 p.25).
+  - NVIDIA took a $5.5B H20 charge in 2025 (S109), so China access was worth a great deal to it.
+  - The U.S. government took a 15% and then a 25% revenue share on licensed China sales (S124, S134), giving it a financial stake of its own.
+  - NVIDIA spent $4.97M on federal lobbying in 2025 and $4.69M through Q3 2026, with filings naming the chip bills (S218-S221, via agent).
+- **Reported, not verified:** a $1M inaugural donation, $1M for Mar-a-Lago and a $25M ballroom pledge (C4g). FEC and inaugural records were not checked.
+- **Accusers' incentives:** they sponsor bills the hearings advanced (C7). An advocacy group, Americans for Responsible Innovation, sent questioners suggested lines of questioning (S224); its funding was not researched.
+- **Unknown:** campaign contributions to the accusers from NVIDIA's competitors (a limited search found none); any quid pro quo.
+
+## 5. Timeline
+
+Key rows only. The full chronology is in `modules/timeline-analyst.md`.
+
+| Date | Event or claim | Source | Significance | Confidence |
+|---|---|---|---|---|
+| 2022-10-07 | BIS advanced-chip rule | S102 | Baseline controls | High |
+| 2024 (Sept) | Commerce opens Megaspeed probe | S192 | U.S. concern predates Huang's denials | High |
+| 2024 | NVIDIA "started to learn about diversion and smuggling" (Huang under oath) | S203 p.70 | Undercuts the 2025 denials | Medium-High |
+| 2025-05 | Commerce requests NVIDIA's Megaspeed records | S192 | NVIDIA on notice | High |
+| 2025-05-17 | Huang: "no evidence of any AI chip diversion" | S114 | C5a, false as spoken | High |
+| 2025-06 | NVIDIA no-sell lists Megaspeed; Alice Huang interviewed (6/24) | S192, S190 | Compliance action before any public accusation | High |
+| 2025-11-20 | Huang: "found no diversion" | S133 | Second denial | High |
+| 2026-02-26 | Singapore: insufficient evidence on Alice Huang's declaration offences; warning issued | S190 | Only formal outcome about her; not espionage | High |
+| 2026-03-19 | SDNY indicts three (Supermicro co-founder) for about $510M of diverted servers | S138 | Huang says NVIDIA supplied the evidence | High (indictment) |
+| 2026-10-29 | NYT spy report, from anonymous officials | S100, S143 | Start of C3, 5 days before the midterms | High (that it was reported) |
+| 2026-11-12 | Huang resigns; Singapore MHA: "not investigated for espionage" | S183, S190 | | High |
+| 2026-11-17 | DOJ-Commerce Megaspeed statement; NVIDIA board creates an export oversight committee | S192, S153 | | High |
+| 2026-11-23 | Huang reinstated; Megaspeed added to the Entity List | S100 | | High |
+| 2026-12-01 | House transcribed interview; same-day majority "Top Five Takeaways" | S194, S202 | C8 | High |
+| 2026-12-03 | Scott clears chip bills for the NDAA; Senate Banking hearing | S168, S193 | C4; C7 timing | High |
+| 2026-12-04 | House transcript released, urging legislation by year end | S194 | C7 timing | High |
+
+## 6. Patterns and tactics
+
+The pattern-analyst module was skipped. The coordinator noted these patterns from the module files:
+- **Overbroad public denials while lobbying** (May and November 2025). Counterevidence: the narrower Megaspeed-specific reading Huang now offers, and the June 2025 no-sell action.
+- **Selective excerpting by accusers.** The committee release omits the Supermicro cooperation, the site-visit findings, Fleet Intelligence, "we support many elements" of the bills, and counsel's privilege objection. Warren's office put "counted every one" in quotation marks as if Huang said it. Counterevidence: Warren's office transcripts are otherwise faithful to the broadcast record, and the committee's "deletes messages" and "did not report" excerpts match the transcript.
+
+## 7. Risk matrix
+
+| Dimension | Score / Unknown | Rationale | Counterevidence |
+|---|---|---|---|
+| Knowing participation in smuggling | Low (on public record) | No charge; all cases name third parties; no-sell action | Open DOJ probe and board review |
+| Export-compliance failure (institutional) | Medium | Sales continued after the 2024 probe; NVIDIA's disclosed material weaknesses | Supermicro cooperation (unconfirmed); 2025 controls |
+| Candour / misleading public statements | Medium-High | 2025 denials contradicted by his own sworn timeline | State of mind not adjudicated |
+| Counterintelligence exposure | Medium (risk, not harm) | Concealed relationship; unattended devices; contact into 2026 | No public evidence information passed; FBI reportedly doubts the spy claim |
+| Espionage (Huang as agent) | Low / Unknown | No evidence; denied under oath | Classified record unavailable |
+| Accusers overstating | Medium | "Lied", "deliberate strategy", the spy framing, a misattributed quote, selective excerpts | Core premises confirmed under oath |
+
+## 8. Harm and accountability
+
+The harm-accountability module was skipped. Covered elsewhere:
+- **Documented harm:** NVIDIA chips reached China in breach of U.S. controls through third parties. That is national-security harm as U.S. law defines it, not consumer harm.
+- **Potential harm:** counterintelligence exposure from the concealed relationship.
+- **Responses:**
+  - Resignation, then reinstatement.
+  - A board export-control oversight committee and a new Chief Compliance Officer.
+  - Mandatory Fleet Intelligence for non-U.S. cloud providers (S200).
+  - A commitment to preserve messages going forward.
+- **Formal findings:** none against Huang or NVIDIA on these matters. China's SAMR made an unrelated preliminary antitrust finding (S126).
+- **Open:** the DOJ Megaspeed probe, NVIDIA's board review, a reported SEC inquiry, a California AG subpoena and a shareholder class action.
+
+## 9. Strongest countercase
+
+The best-fitting account that does not involve wrongdoing by Huang combines four elements:
+1. **Third-party diversion** through a multi-tier sales channel, at the server-maker and reseller layer.
+2. **A CEO who delegated export compliance** to his general counsel and had poor situational awareness. The transcript shows he did not know why Megaspeed was put on the no-sell list (S203 pp.117, 172).
+3. **Overbroad denials made while lobbying.** They were false as spoken, but not shown to be knowing.
+4. **A personal-conduct and governance failure** (the concealed relationship), separate from any export crime.
+
+This account fits the documented facts. It does **not** clear Huang. It equally fits wilful indifference to red flags at a multi-billion-dollar customer, and the record cannot tell the two apart.
+
+The four countercase questions:
+- **Strongest evidence against the accusations:** no charge; third-party-only cases; the June 2025 no-sell action predating any accusation; sworn testimony of Supermicro cooperation; anonymous sourcing behind the spy claim.
+- **Benign explanation:** delegated compliance plus overbroad lobbying-season statements, as above.
+- **What would change the conclusion:**
+  - *Toward the accusations:* a target letter or charge; a board finding of export violations; 2024-25 internal documents showing knowing sales to diverters; declassified intelligence that information passed; the Teter transcript contradicting Huang.
+  - *Toward Huang:* the SDNY Supermicro docket confirming NVIDIA supplied the evidence; the DOJ probe closing without action; the Teter transcript matching Huang's account.
+- **Distortions:**
+  - The spy claim and the "138" count each trace to a single origin.
+  - Both sides selected excerpts.
+  - Hearing video is available only in dramatic clips.
+  - Interested parties sit on both sides: Trump, AG Blanche and China's foreign ministry on the defense side; bill sponsors on the accusing side.
+
+## 10. Conclusion
+
+- **Established:**
+  - Third parties smuggled NVIDIA chips to China.
+  - No charge or finding exists against Huang or NVIDIA.
+  - Huang's 2025 "no evidence" statements were false as spoken. He testified the company learned of diversion in 2024.
+  - He concealed a relationship with Megaspeed's CEO from compliance staff and kept contact into mid-2026.
+  - He routinely deletes messages.
+  - NVIDIA lobbied against the chip bills.
+  - The accusers sponsor the bills and timed their actions against the NDAA deadline.
+- **Plausible but unproven:**
+  - That the 2025 statements were knowing lies.
+  - That NVIDIA tolerated red flags for commercial reasons.
+  - That Alice Huang was a Chinese intelligence asset.
+  - That NVIDIA supplied the evidence behind the Supermicro case.
+- **Contradicted:**
+  - That a formal finding exists against Huang or NVIDIA.
+  - That Huang said he "counted every one" of the chips (a misattributed quote).
+  - That he "admitted NVIDIA chips were diverted" (he did not, in those terms).
+- **Unknown:** the classified intelligence; the Teter transcript; the outcome of the DOJ probe and the board review.
+
+## 11. Next research actions
+
+1. **Get the full transcript text.** Obtain the official House transcript PDF, either uploaded by the user or with the Scribd and committee hosts allowed. Read the pages still unverified (pp.17-18, 20-21, 148-149, 212-213, 238) and run a reproducible count of the recall phrases by speaker to test "138/122".
+2. **Pull the SDNY Supermicro docket** (indicted 2026-03-19) on CourtListener or PACER. It would confirm or refute Huang's sworn claim that NVIDIA supplied the evidence. This is the strongest exculpatory claim and the one most easily checked.
+3. **Get the official Senate hearing record or C-SPAN captions.** That would verify the C4 quotes beyond CNN's rush transcript, check the Banks quote, and measure how the questioning was split between accusation and substance.
+4. **Track the Teter transcript** (it may be released) and Lutnick's testimony, reportedly due 12/17.
+5. **Spot-check LDA, FEC and inaugural-committee records** for the lobbying and donation claims.
+6. **Archive the key pages** (S1, S2/S203, S4, S5, S190-S194) from an environment that can reach the Wayback Machine.
+
+## 12. Sources
+
+The full ledger, with URLs, access dates, origin IDs and independence ratings, is in `sources.md`. The most-relied-on sources are:
+- **S192 / S3.** DOJ-Commerce joint statement on Megaspeed, 2026-11-17 (primary; opened). Supports the probe timeline, the no-sell action and that NVIDIA is not named as a subject.
+- **S203.** DocumentCloud text of the House transcribed-interview transcript, released 2026-12-04 (primary text; partly OCR). Supports all C8 and transcript citations.
+- **S303 / S2.** Scribd render of the same transcript (about 23 pages read). Used for page-citation and quote checks.
+- **S194 / S1 / S202.** House committee releases, 12/1 and 12/4 (primary; the accusers' statements). Support what was alleged and the push for legislation.
+- **S4, S5.** Senator Warren's office transcripts of the 12/3 hearing (the accuser's own text). Faithful except for "counted every one".
+- **S301, S302.** CNN rush transcripts of the 12/3 broadcast (independent of the accusers; not official). Used for the quote checks and Huang's answers to other senators.
+- **S190, S191.** Singapore MHA statements, 11/12 and 10/31 (primary; opened). Support "not investigated for espionage" and the outcome of the declaration-offence probe.
+- **S6.** NVIDIA late-filing notice (primary filing). Supports the material weaknesses and the board review.
+- **S200.** NVIDIA compliance release, 11/30 (the subject's own statement). Supports Fleet Intelligence and the new oversight roles.
+- **S13-S17, S130, S138.** DOJ smuggling case releases (primary; read via agent). Every defendant is a third party.
+- **S100, S143.** Tertiary and anonymous-source reporting behind the spy claim (origin O-NYT-1029). Used for leads only.
+
+---
+This report is an evidence summary, not a legal finding. Accusations are not findings. Seek qualified legal review before any public use.
