@@ -44,3 +44,4 @@ Allegations, not findings. Exact wording, speaker and date to be confirmed by mo
 | C5 | (paraphrase) Huang's/NVIDIA's denials and defenses, e.g. that it complies with export rules and that diversion claims are unfounded. | primary statement by subject | to be located |
 | C6 | (paraphrase) A court, prosecutor or regulator has formally charged or found against Huang or NVIDIA on C1–C4. | legal or regulatory finding (to test) | to be located |
 | C7 | (paraphrase) Some accusations are performative: driven by political positioning, lobbying, competitor interests or China-policy aims rather than evidence. | opinion / implied (to test) | user question |
+| C8 | (paraphrase) Accusations made against Huang/NVIDIA at a closed-door U.S. House hearing or interview whose transcript was later released (identify the committee, date and transcript; split into C8a, C8b...). | allegation | user description (added 2026-12-05); to be located |
