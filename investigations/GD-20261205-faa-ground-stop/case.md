@@ -10,6 +10,9 @@
 - Initial hypothesis (UNVERIFIED): Officials' explanations of the cause and of accountability changed between the first statements and the hearing testimony. Examples: from "bad installation" to blaming the contractor L3Harris, and later to admitting FAA oversight gaps. The incident may also have been used to escalate a modernization funding request. Every part of this is unverified.
 - Supplied materials: none (user gave the topic only).
 
+## Event-identification rule (coordinator instruction, 2026-12-05)
+Event labels in this file came from first-pass search snippets and are UNVERIFIED. They include the date of the ground stop, the hearing date and committee, the identity of "the FAA representative", the "bad installation" quote, the funding figures and the watchdog referral. Every module must identify each event from primary sources before analysing it. If an event cannot be pinned down reliably, the module marks it UNRESOLVED and builds no findings on it. Where primary sources contradict a label here, report the discrepancy rather than conforming to the label.
+
 ## Neutral brief
 On 13 November 2026, the FAA imposed a nationwide ground stop after a disruption to its air traffic control telecommunications network. Thousands of flights were cancelled. On 2 December 2026, Secretary Duffy testified before the Senate Commerce aviation subcommittee (Chair Moran). Coverage reports that he attributed the outage to the contractor L3Harris's improper configuration of a network device during a copper-to-fiber transition, conceded FAA contractor-oversight shortfalls, referred the contractor to an independent watchdog, and pressed for about $50B in ATC modernization funding. Senators from both parties criticised what they called "finger-pointing". This case compares those hearing statements with the officials' earlier public statements.
 
