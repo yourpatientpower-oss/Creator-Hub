@@ -29,6 +29,7 @@ On 13 November 2026, the FAA imposed a nationwide ground stop after a disruption
   5. What is the funding-request timeline ($30B, then $50B, then $50.1B?) relative to the ground stop?
   6. What is L3Harris's position? Are there independent technical findings?
   7. What oversight followed (IG, GAO, NTSB, committee letters)?
+  8. (Added 2026-12-05 at the user's request.) Did the FAA Administrator testify at any House hearing on the ground stop (T&I Aviation, Appropriations THUD, Oversight, other)? What did they say, and how does it compare with the initial statements and with Duffy's Senate testimony? Identify the Administrator and each hearing from primary sources first.
 - Likely primary sources: commerce.senate.gov hearing page, witness written testimony and video; transportation.gov / faa.gov press releases and statements; official X posts by @SecDuffy, @USDOT and @FAANews; House T&I hearing records; L3Harris statements; DOT OIG.
 - Modules to run: all seven. money-mapper is scoped to the contract value and the funding-request incentives (not personal finance).
 - Evidence gaps: hearing transcript (may not be posted yet); exact wording of initial statements; identity of the FAA witness.
@@ -49,4 +50,5 @@ Claims below are seeded from first-pass search snippets (S1-S6) and must be veri
 | C8 | The ground stop was the longest/largest since 9/11 (2001) (paraphrase) | factual claim | both | S2, S6 (sources disagree) |
 | C9 | Statements by the FAA representative at the hearing(s): who, when, cause, oversight (to be extracted) | factual claims by subject | HEARING | to find |
 | C10 | Senators (Duckworth, Capito, Cantwell) characterised Duffy's account as finger-pointing that undermines confidence (paraphrase) | opinion / third-party characterisation | HEARING | S3, S4 |
+| C12 | FAA Administrator's statements at House hearing(s) on the ground stop: cause, contractor, oversight, duration, safety, funding (to be extracted; hearing(s) unconfirmed) | factual claims by subject | HEARING (House) | to find |
 | C11 | L3Harris's own public account of the cause and its responsibility (to be extracted) | counter-statement | both | to find |
