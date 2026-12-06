@@ -43,7 +43,7 @@ This was not a grift operation. It is a dispute over whether a company's export 
 3. Third parties diverted servers containing NVIDIA chips through Singapore, Malaysia and Thailand to China. DOJ has 17 defendants in six investigations (S192).
 4. Commerce opened a Megaspeed probe in 2024 and asked NVIDIA for Megaspeed records in May 2025. NVIDIA put Megaspeed on its no-sell list in June 2025 (S192).
 5. Huang meanwhile publicly denied any evidence of diversion (May and November 2025) while lobbying against new export restrictions (S114, S133, S218).
-6. He had an undisclosed relationship with Megaspeed's CEO, Alice Huang. When it surfaced in October and November 2026 alongside anonymous espionage claims, it triggered his resignation (11/12) and reinstatement (11/23), and then the House interview, the Senate hearing and a push for chip bills in the NDAA, all in the same week (S100, S183, S194).
+6. He had an undisclosed relationship with Megaspeed's CEO, Alice Huang. When it surfaced in October and November 2026 alongside anonymous espionage claims, it triggered his resignation (effective 11/11, announced 11/12) and reinstatement (board action 11/22, announced 11/23; see section 14), and then the House interview, the Senate hearing and a push for chip bills in the NDAA, all in the same week (S100, S183, S194).
 
 ## 3. Claim audit
 
@@ -59,7 +59,7 @@ All statuses below reflect the source-auditor's downgrades and the countercase c
 | C3d | Huang passed sensitive information or acted as an agent | None found. Named accusers do not allege it | Huang under oath: never provided sensitive information, and she never asked him to lobby on export policy ("Absolutely not", S203 pp.14, 31, 87) | **Unsupported** | Medium |
 | C4a | Warren: Huang "lied" that there was no evidence of smuggling | The statement was false as spoken. Huang dates NVIDIA's awareness of diversion to 2024 (S203 p.70) and agrees he had evidence by early 2026 (pp.67-68) | Huang says it concerned Megaspeed and NVIDIA's own responsibility (S203 pp.66-67, 144; S5, S234). Warren cut off his explanation at least three times (S5, S302) | **Partly supported** (false). A *knowing* lie is unproven | Medium |
 | C4b | Warren: he lied that he "counted every one" of Megaspeed's chips | Megaspeed is under DOJ criminal probe (S192) | **Confirmed by a second independent transcript (S401):** Warren says, "You said you had quote, 'Studied all the deployments of our GPUs.' That means where they ended up and you counted every one." The phrase is hers. Sen. Van Hollen then repeated it as if Huang had said it (S401). Warren also dates the interview inconsistently: "November 2025" in her first question, "just two months ago" in her second. The Shanghai claim is press-only | **Downgraded.** It is misattributed as a quote. The substance is untestable | Low |
-| C4c | Licence filings said China's military was unlikely to depend on U.S. chips | Statement confirmed (S5, S302) | The sales were Commerce-licensed. The "nearly a million" figure is unverified | **Partly supported.** Calling it a lie is opinion | Low |
+| C4c | Licence filings said China's military was unlikely to depend on U.S. chips | Statement confirmed (S5, S302). The committee's release of BIS licence records shows every NVIDIA and AMD application rated diversion risk "low", and all but two NVIDIA H200 applications named Maginfra/Beijing New Matrix as possible installers (S571, S510; S400 pp.166-167) | The sales were Commerce-licensed. **Updated 2026-12-06:** the only traceable source for "nearly a million" is the 879,868 chips **approved** (of 3,444,160 requested) across NVIDIA **and AMD** licences, mostly unshipped (S571, S510, S522). Read that way, "sold nearly a million" is **contradicted** | **Partly supported** (the filings' "low" risk ratings exist). Calling it a lie is opinion. The "sold nearly a million" figure is contradicted as worded | Low-Medium |
 | C4d | He "lied about his affair with a suspected Chinese spy" | Non-disclosure is documented (S6, S203 p.117) | No affirmative false statement found | **Partly supported** (non-disclosure only) | Medium |
 | C4e | A "deliberate strategy" of selling to front companies | Megaspeed bought billions in NVIDIA hardware (S203 p.25) | No finding that Megaspeed is a front company. Megaspeed was cut off in 6/2025. No evidence of intent | **Unsupported** | Medium |
 | C4f | Commerce "muzzled" Megaspeed investigators | Anonymous reporting (S30). Huang testified that his GC contacted Commerce after Alice Huang's detention (S301) | Denied by DOJ/Commerce (S192) and by Lutnick's spokesman | **Untestable / disputed.** Lutnick is reportedly due to testify 12/17 | Low |
@@ -87,8 +87,8 @@ All statuses below reflect the source-auditor's downgrades and the countercase c
 The money-mapper module was skipped, so this section is limited.
 - **Documented:**
   - Megaspeed revenue to NVIDIA was "roughly a few billion dollars" (S203 p.25).
-  - NVIDIA took a $5.5B H20 charge in 2025 (S109), so China access was worth a great deal to it.
-  - The U.S. government took a 15% and then a 25% revenue share on licensed China sales (S124, S134), giving it a financial stake of its own.
+  - NVIDIA took an H20 charge in 2025 (S109), so China access was worth a great deal to it. *(Corrected 2026-12-06, see section 14: $5.5B was the expected charge; the booked figure was about $4.5B, S528.)*
+  - The U.S. government set a 15% and then a 25% take on licensed China sales (S124, S134), giving it a financial stake of its own. *(Corrected 2026-12-06, see section 14: the 15% arrangement was never formalised (S529), and the 25% is a Section 232 tariff on the chips (S524, S525), not a revenue share. Huang called it a Commerce "license fee" in the House, S400 pp.166-167.)*
   - NVIDIA spent $4.97M on federal lobbying in 2025 and $4.69M through Q3 2026, with filings naming the chip bills (S218-S221, via agent).
 - **Reported, not verified:** a $1M inaugural donation, $1M for Mar-a-Lago and a $25M ballroom pledge (C4g). FEC and inaugural records were not checked.
 - **Accusers' incentives:** they sponsor bills the hearings advanced (C7). An advocacy group, Americans for Responsible Innovation, sent questioners suggested lines of questioning (S224); its funding was not researched.
@@ -110,9 +110,9 @@ Key rows only. The full chronology is in `modules/timeline-analyst.md`.
 | 2026-02-26 | Singapore: insufficient evidence on Alice Huang's declaration offences; warning issued | S190 | Only formal outcome about her; not espionage | High |
 | 2026-03-19 | SDNY indicts three (Supermicro co-founder) for about $510M of diverted servers | S138 | Huang says NVIDIA supplied the evidence | High (indictment) |
 | 2026-10-29 | NYT spy report, from anonymous officials | S100, S143 | Start of C3, 5 days before the midterms | High (that it was reported) |
-| 2026-11-12 | Huang resigns; Singapore MHA: "not investigated for espionage" | S183, S190 | | High |
+| 2026-11-12 | Huang resigns (effective 11-11 per 8-K snippets, S540/S600); Singapore MHA: "not investigated for espionage" | S183, S190 | | High |
 | 2026-11-17 | DOJ-Commerce Megaspeed statement; NVIDIA board creates an export oversight committee | S192, S153 | | High |
-| 2026-11-23 | Huang reinstated; Megaspeed added to the Entity List | S100 | | High |
+| 2026-11-23 | Huang reinstated (board action 11-22, announced 11-23; S542/S602); Megaspeed added to the Entity List | S100 | | High |
 | 2026-12-01 | House transcribed interview; same-day majority "Top Five Takeaways" | S194, S202 | C8 | High |
 | 2026-12-03 | Scott clears chip bills for the NDAA; Senate Banking hearing | S168, S193 | C4; C7 timing | High |
 | 2026-12-04 | House transcript released, urging legislation by year end | S194 | C7 timing | High |
@@ -226,6 +226,94 @@ This round was added after the user opened the network to the House committee ho
 - **Device access (C3c).** The House and Senate answers were compared directly. They are consistent as worded: he denies giving or knowing of unmonitored access, but concedes leaving his devices in a room she had access to in Shanghai in 2024.
 - **Senate transcript (S401).** It confirms that "counted every one" is Warren's gloss, now from two independent transcripts. It confirms his sworn account of legal advice on the clearance disclosure, his 2024 awareness of the Megaspeed probe, and his repeated claim that NVIDIA helped the system-maker (Supermicro) indictment. It shows Van Hollen repeating Warren's gloss as if it were Huang's words.
 - **Net effect on the conclusion.** None of the section 1 or section 10 conclusions changed. The verification moved several C8 items from "committee framing" or "news" to "verified on the official record", and it **narrowed one accuser claim** (the "122 I don't know" count) and **confirmed another misattribution** (C4b).
+
+## 14. Supplied briefing (S500)
+
+*Added 2026-12-06. The four modules each wrote an addendum ("Addendum 2026-12-06: supplied briefing (S500)") in `modules/`. New ledger rows: S510-S532 (claim-auditor), S540-S565 (timeline-analyst), S570-S577 (countercase-analyst), S600-S614 (source-auditor). The briefing's own source IDs are written as "brief S22" etc.*
+
+**What it is.** An unattributed "client briefing" on export controls, licences and NVIDIA's China revenue, last updated 2026-12-04. Neither the author nor the commissioning client is named. It compiles an earlier brief and a dataset (events.csv), and neither was supplied.
+
+**Reliability (source-auditor).** **Medium-low as evidence, useful as a finding aid.** It is internally consistent and no fabricated citation was found. Against it: the author is unknown, it is a compilation, and most of its sources share a few origins. Brief S22, S23, S24, S29 and S30 all trace to one committee release (O-HFAC-ECRA-1119), and brief S21 and S25 trace to NVIDIA itself. It is not cited directly as a source for any finding in this report.
+
+**Grades for the sources it cites** (from snippets; see limits below):
+
+| Brief source | What it is | Grade |
+|---|---|---|
+| brief S18 | BIS H200 rule, 91 FR 1684, 2026-01-15 | A- |
+| brief S26 | BIS remote-access rule, released 11-16, published and effective 11-19 | B+ |
+| brief S27 | NVIDIA 8-K, CEO resignation | B |
+| brief S28 | NVIDIA 8-K, CEO reinstatement | B |
+| brief S21 | NVIDIA Q3 FY27 CFO commentary | B- |
+| brief S29 | China revenue figures (Alibaba) | C+ |
+| brief S22 | House Foreign Affairs licence-records PDF | C |
+| brief S30 | Tesla, Li Auto and Great Wall figures | C |
+
+**Who released brief S22.** HFAC Chairman Brian Mast (majority) released the BIS licence records on 2026-11-19 under ECRA (S510/S570; Scribd copies uploaded by the chairman's account, S571/S572). Ranking Member Meeks said the release was approved by unanimous consent. The records came from a Meeks-Warren ECRA demand of 2025-12-22 (S609). The URL the briefing cites sits on the minority's website (S513/S607), but the letterhead was not seen. Both parties on the committee therefore stand behind the release; it is the accusers' release, not a neutral one.
+
+### What the briefing adds, after checking
+
+- **CEO resignation and reinstatement (C7 context).** The briefing's dates hold, with one refinement. Per search-index snippets of the 8-Ks (accessions 0001045810-26-000082 and -000090; S540/S600, S542/S602), the resignation took effect **2026-11-11** and was filed 11-12, and the reinstatement was a board action on **2026-11-22**, announced 11-23. Kress was interim CEO and stayed CFO. Our "11/23" is the announcement date and the briefing's "11/22" the board date; both are correct. **No module could open the filings themselves** (sec.gov blocked), so Item 5.02 wording and exact filing dates are unverified.
+- **Licensed sales (C2, C4c).** The records show 3,444,160 chips requested and **879,868 approved** across 21 H200 and MI325X applications from NVIDIA **and AMD**, as of a BIS summary dated 2026-05-11 (S571). These are **approvals, mostly unshipped, not sales and not smuggling.** They included 75,000 for Alibaba, 150,000 for Tencent, 43,000 for Baidu and 4,000 for BYD. Every application rated diversion risk "low". All but two NVIDIA applications named Maginfra, Beijing New Matrix, ZTE Kangxun or Lenovo as entities that "may install the systems" (S571). In the House, Huang said he was "not aware" of the installer pattern (S400 pp.166-167). Calling those installers "fake companies" or "smuggling fronts" is Mast's characterisation; the committee's own summary says only that public reports "rais[e] questions about diversion risks" (S570 vs S571).
+- **Military-list buyers.** Alibaba, Baidu and BYD were added to the Pentagon's 1260H list around 2026-06-08 (S574, S575, S530), **after** most approvals. The 1260H list does not legally bar licences. Calling the 2025-26 buyers "Chinese Military Companies" applies a later label retroactively.
+- **Government's own role.** BIS approved about a quarter of the chips requested and turned some down: a real government check, not a rubber stamp. The government set the 15% and 25% terms. The 15% was never formalised (S529), and the 25% is a Section 232 tariff (S524, S525).
+- **H200 halt (2026-11-17).** Announced by interim CEO Kress on the Q3 FY27 call while Huang was out, with China largely refusing the chips (S550, S527, S613). It cannot be credited to Huang. Source is news coverage of the call; the CFO commentary was not opened.
+- **BIS rule of 2026-11-19.** It added Singapore, Malaysia, Indonesia, Thailand and Brazil to the advanced-computing licence requirements, restricted remote access and formally rescinded the AI Diffusion rule (S515-S518, S552-S555). It targets countries and names no company. It was released 11-16 and published 11-19, which explains the date gap with ledger S147.
+- **First H200 licence.** Unresolved. NVIDIA's FY2026 10-K reportedly says February 2026 (S560, S562), but reporting says approvals ran from December 2025, before the 2026-01-15 rule (S559). NVIDIA applied on 2025-12-19 for 445,000 H200s for Tencent (S571).
+- **Teter interview (new lead, accuser-framed).** The HFAC majority's "Top Five Takeaways" from NVIDIA general counsel Tim Teter's transcribed interview, dated 2026-12-02 (S573), say:
+  - He shared draft H200 conditions with Alibaba and ByteDance, at BIS Under Secretary Kessler's request.
+  - Chinese firms asked NVIDIA to use Maginfra and New Matrix.
+  - He directed a Megaspeed block in **October 2025**. This conflicts with the DOJ-Commerce "June 2025" no-sell date (S192); they may be different steps.
+  - The committee says one "must consider the possibility" that Huang sought BIS engagement as a favour to Alice Huang. **That is speculation by the accusers, not a finding.**
+  
+  The transcript has not been released.
+
+### Claim-table changes
+
+| ID | Change | Basis |
+|---|---|---|
+| C2 | Status unchanged (partly supported as gaps; deliberate design unsupported). Adds the licence-application evidence: uniform "low" risk ratings while naming installers flagged in press reports. That is a diligence question about lawful licensed sales, not evidence of smuggling | S571, S400 pp.166-167 |
+| C4c | **Updated in section 3.** The "low" ratings are confirmed. Warren's "sold nearly a million" traces only to 879,868 chips *approved* for NVIDIA and AMD, mostly unshipped, so "sold" is contradicted as worded | S571, S510, S522 |
+| C5 (new C5e) | Huang called the 25% a Commerce "license fee" and agreed it was "25 percent of the revenue". It is legally a Section 232 tariff. **Partly supported** (imprecise, not material to C1-C4) | S400 pp.166-167; S524, S525 |
+| C6 | Unchanged. The briefing records no charge or finding against Huang or NVIDIA | S500; all modules |
+| C7 | Adds timing observations, not motive. The H200 halt, the BIS rule, the DOJ-Commerce statement and Mast's records release all fell in the 11-day window while Huang was out. Reinstatement cited input from senior U.S. officials and fell on the same day as the Megaspeed Entity List addition. The board reversed its 11-17 "no reinstatement" position within 5 days (S548, S549). Mast's release used stronger words than its own summary. Status unchanged: **partly supported** as to framing and timing | S540-S550, S570, S571 |
+
+### Corrections applied elsewhere in this report
+
+- **Section 4:** "$5.5B H20 charge" was the expected figure; the booked charge was about $4.5B. The "15% then 25% revenue share" is reworded: the 15% was never formalised and the 25% is a tariff. Both are annotated in place.
+- **Sections 2 and 5:** resignation and reinstatement dates now show both the event and the announcement dates.
+
+### Disagreements between modules
+
+- **The 8-chip licence dated 2026-04-16.** The source-auditor found it in no source and treated it as unsupported. The countercase-analyst found the row in the committee's licence-status table (S572, Scribd copy, opened with curl). The row exists, but the text layer interleaves columns, so the row pairing is low confidence. The briefing's statement is **plausible, not confirmed**.
+- **Duplicate ledger rows.** Modules working in parallel logged the same URLs under different IDs, for example S510 = S570, S540 = S600, S542 = S602, S513 = S556 = S607, S514 = S552. The rows are kept as an append-only record. Cite the lowest ID.
+
+### Limits of this round
+
+- **No Nimble tools were available to the modules.** All four used WebSearch, WebFetch and curl.
+- **Blocked by the proxy:** sec.gov, investor.nvidia.com, govinfo.gov, democrats-foreignaffairs.house.gov, sec-api, C4ADS, NPR and TechCrunch. **None of the briefing's SEC sources (brief S21, S27, S28) and none of the Federal Register texts were opened.** Their grades rest on search snippets.
+- The committee's licence documents were opened only as Scribd HTML (S571, S572; hashes in the ledger), not as the official PDF.
+- Web.archive.org returned no response, and the archive.org API returned HTTP 429. Nothing was archived.
+- Module confidence: medium-low throughout.
+
+### Effect on the conclusion
+
+**Section 10 does not change in substance.** The briefing is about lawful, licensed sales and the government's own approvals. It adds nothing on smuggling by Huang or NVIDIA, or on the spy claim. Its most relevant facts cut both ways:
+- **Against NVIDIA's diligence:** applications rated diversion risk "low" while naming flagged installers, and buyers later put on the military list.
+- **For Huang:** the government approved and priced these sales itself, and the halt came while he was out.
+
+The Teter takeaways move to "unknown: accuser-framed leads pending the transcript".
+
+**What would change the conclusion:**
+- evidence that licensed chips were diverted through the named installers;
+- a BIS licence revocation;
+- the Teter transcript;
+- the 8-Ks and CFO commentary read in full.
+
+**Next actions:**
+1. Allow sec.gov and govinfo.gov, then open accessions 0001045810-26-000082, -000088 and -000090.
+2. Fetch the official HFAC licence PDF.
+3. Track release of the Teter transcript.
+4. Reconcile the June-vs-October 2025 Megaspeed block dates.
 
 ---
 This report is an evidence summary, not a legal finding. Accusations are not findings. Seek qualified legal review before any public use.
