@@ -159,3 +159,63 @@ From an environment that can reach `html.scribdassets.com`, or with a downloaded
 - read pp.17-18 (the exact smuggling concession), pp.35-36 (device access), 20-21, 148-149, 212-213 and 238;
 - run a reproducible phrase count by speaker to test "138/122";
 - archive S1, S2, S4, S5, S190 and S191 in the same session.
+
+## Addendum 2026-12-06: supplied briefing (S500)
+
+Scope: provenance and independence of `supplied/NVIDIA_China_Export_Briefing.md` (ledger S500; SHA-256 unchanged, 87742a52...4ab8f). The briefing's own IDs are written "brief S27" etc. New ledger rows: S600-S614.
+
+**Access this round.** No Nimble tools were available in this session. sec.gov, govinfo.gov, democrats-foreignaffairs.house.gov, theinference.org and techi.com were all blocked (curl: proxy 403 "no rule allows this host"; WebFetch: ENOTFOUND). WebSearch worked, so every check below rests on **search-index snippets and search summaries, not full-text reads**. That limits every grade to "corroborated", not "verified".
+
+### 1. Findings
+
+| Brief source | What the brief attributes to it | Exists | Supports exact claim | Date/context OK | Primary? | Origin | Grade |
+|---|---|---|---|---|---|---|---|
+| brief S27 (8-K, CEO transition) | Huang resigns 2026-11-12; Kress interim CEO | yes (EDGAR URL in index; S600/S601) | yes, per snippet | **minor mis-date:** resignation effective **2026-11-11**; 11-12 is the filing date. The URL is the Ex-99.1 press release, not the 8-K cover (nvda-20261111.htm) | yes (subject) | O-NVDA-CEO-1111 | B: corroborated, not read |
+| brief S28 (8-K, reinstatement) | Reinstated 2026-11-22; filed 2026-11-23 | yes (S602) | yes: "reinstated ... effective immediately" | consistent (file name nvda-20261122). The case report's "11/23" is likely the filing date | yes (subject) | O-NVDA-CEO-1122 | B: corroborated by snippet only. No independent press found by this search; Item 5.02 not confirmed |
+| brief S21 (CFO commentary Q3 FY27) | $2.4B China DC Hopper shipments; $107.6B DC; $115.8B total; Q4 $130.0B with no China DC compute | URL not opened; same accession has q3fy27pr.htm (S614) | totals and outlook: yes (S614). $2.4B: yes as **call statement** via wire report (S613), not seen in the commentary text | yes. Arithmetic checks (2.23%, 2.07%) | yes (subject) | O-NVDA-Q3FY27 | B-: partly corroborated |
+| brief S18 (91 FR 1684) | Case-by-case for TPP < 21,000 / DRAM < 6,500 GB/s, China/Macau, nine certifications, U.S. third-party testing | yes (govinfo index; S603) | thresholds, policy shift, testing: yes. The nine certifications were not individually checked | yes (published and effective 2026-01-15; BIS announced 2026-01-13, ledger S136) | yes | O-BIS-H200 | A-: metadata verified via index |
+| brief S26 (remote-access IFR) | Effective 2026-11-19; five-country licenses; remote access; AI Diffusion rescinded; H200 policy retained; comments 2027-01-19 | yes (multiple law-firm summaries; S604-S606) | core claims: yes. "H200 case-by-case retained", D:1/D:4/UAE presumption of approval, FR Doc 2026-23529 and RIN 0694-AK50 not confirmed | released **2026-11-16**, published/effective 2026-11-19, which reconciles with ledger S147. Comment date conflict: 01-19 vs 01-18 | yes | O-BIS-1116 | B+ |
+| brief S22 (House PDF) | License-level records as of 2026-05-11; Alibaba, Tencent, Tesla rows; **8-chip approval dated 2026-04-16** | **could not open.** The exact file name gets zero search hits | totals (879,868 / 3,444,160 / 21 applications / "Approved, not shipped" / Tencent 445,000 applied 2025-12-19) corroborated by secondary reports. **The 8-chip 2026-04-16 entry is found nowhere** | see release attribution below | primary but unread (by the brief and by me) | O-HFAC-ECRA-1119 | C: existence of the URL unverified; attributed content partly corroborated secondhand |
+| brief S29 (The Inference) | Alibaba 948,950 requested / 75,000 approved / none shipped | page not surfaced in search; existence unverified | figures corroborated by other outlets (S612) | yes | no (relay) | O-HFAC-ECRA-1119 | C+: figures OK, page unverified, lower-tier outlet |
+| brief S30 (TECHi) | Tesla Shanghai 4,000 (app. 2026-03-16); Li Auto 8,260; Great Wall 4,800; BYD 4,000 | yes (S611) | totals yes; Tesla mentioned. **Tesla 4,000, Li Auto, Great Wall not in snippet.** BYD 4,000 appears only in S612 | yes | no (relay) | O-HFAC-ECRA-1119 | C: automaker figures unverified |
+
+**Who released brief S22.** News coverage (S608 and the aiweekly/fourweekmba results) attributes the 2026-11-19 public release to **HFAC Chairman Brian Mast (majority)**, invoking ECRA's chairman authority. Ranking Member **Gregory Meeks (minority)** said the disclosure was approved by unanimous consent. The records trace back to an ECRA demand by **Meeks and Sen. Warren on 2025-12-22** (S609), and they received the first license data in March 2026 (S610). The cited URL sits on the **minority's** website. That fits a minority-hosted copy, but I could not confirm the PDF's letterhead, its issuer, or that the file exists. So brief S22's publisher line ("House Foreign Affairs Committee") is plausible but unverified. The briefing's line "Chairman releases" matches the news. No Meeks press release on the release was found. His quote is secondhand.
+
+**Independence collapse (key late-2026 claims).**
+- O-HFAC-ECRA-1119: brief S22, S23 (CNBC), S24 (Yahoo), S29 and S30, plus S608, S611 and S612. **One origin.** Five citations count once, and that origin was never read by the briefing.
+- O-NVDA-Q3FY27: brief S21, S25 (TechCrunch) and the NVIDIA statement in brief S24, plus S613 and S614. **One origin: the subject's own disclosure.**
+- O-NVDA-CEO-1111 and O-NVDA-CEO-1122: brief S27 and S28. Subject filings. These now give primary-filing corroboration to ledger S100/S183 (O-WIKI, O-GU-TL) on the resignation and reinstatement.
+- Government origins: brief S18 = O-BIS-H200 (ledger S136); S26 = O-BIS-1116 (ledger S147); S16/S36 = O-H200 (ledger S134); S13/S31 = O-15PCT (ledger S124); S01 = O-8K-2022 (ledger S101); S03 = O-BIS-2022 (S102); S09 = O-BIS-AID (S107); S10 = O-8K-2025 (S109); S15 = O-NVDA-10K26 (ledger S21, same URL).
+- Net: the briefing's late-2026 narrative rests on **three origin families**: NVIDIA disclosures, BIS/White House actions, and one HFAC release. Only the last is independent of both the subject and the executive branch, and it is secondhand.
+
+### 2. Overall rating of S500: **Medium-low as evidence; useful as a finding aid**
+- For:
+  - It is internally consistent. The 33 timeline rows match its "33-event dataset", and its percentages check out.
+  - Every brief source I could locate exists, and its core figures are corroborated.
+  - It labels its own weak points openly: the PDF was not read, the 8-chip entry is unverified, and the dates are application dates rather than approval dates.
+  - It corrects an upstream "client brief" in places (the 8-K date).
+  - I found **no sign of fabricated sources**.
+- Against:
+  - Authorship, client and conflicts are unknown.
+  - It is a second-layer compilation of an unseen "client brief" and dataset. Internal event IDs such as "E02" and "E04" leak through, and events.csv and the appendix are missing.
+  - It claims primary sources were "all read directly", which cannot be checked.
+  - Two mis-labels: the resignation date uses the filing date, not the effective date, and brief S27 points to the exhibit rather than the 8-K.
+  - It carries an 8-chip license that no source shows.
+  - Its license-level data rests on lower-tier relays (The Inference, TECHi).
+- **Do not cite S500 for any fact. Cite the underlying primary instead.**
+
+### 3. Contrary evidence
+- A search summary cites an FT report that ByteDance and Tencent each had about 10,000 H200s by August 2026. If true, this complicates the briefing's "none shipped" framing for later dates. The "none shipped" claim is valid only as of the 2026-05-11 snapshot. The FT report itself was not opened.
+- One outlet reports an NVIDIA application for 610,000 chips for Alibaba, against the briefing's 948,950. This is unresolved.
+
+### 4. Confidence and limitations
+- **Medium-low.**
+- No primary page was opened this round. All checks come from search snippets and summaries.
+- Wayback, one attempt on 2026-12-06: web.archive.org returned HTTP 000 (unreachable), and the archive.org availability API returned HTTP 429. **Nothing archived.**
+
+### 5. Next best research action
+From an environment with sec.gov and house.gov access, or through Nimble Extract:
+- Open the S607 PDF and record the letterhead and issuer.
+- Check whether an NVIDIA H200 row for 8 chips dated 2026-04-16 exists.
+- Check the Alibaba, Tencent and Tesla date columns: application or approval.
+- Then read S600, S602 and the CFO commentary (brief S21) in full, and archive all four.
