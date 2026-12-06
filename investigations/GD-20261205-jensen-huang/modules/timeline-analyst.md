@@ -155,3 +155,115 @@ What happened, and in what dated order, across the three accusation threads? The
 ## 5. Next best research action
 
 Open the released transcript (S171) and the HFAC majority summary (S156) side by side. Check whether the summary's claim that "Huang admitted chips were diverted" matches the sworn text. Also pin down the exact page and line where Huang addresses Megaspeed diversion and his 2025 "no evidence" statements. This one document settles the main C4/C8 question and tests sequencing observation 1. Second priority: get the official Senate Banking hearing transcript or video record (S193 links the webcast) so the accusations in C4 are anchored to primary text rather than news summaries.
+
+## Addendum 2026-12-06: supplied briefing (S500)
+
+Module owner: timeline-analyst. Added 2026-12-06; nothing above was rewritten. S500 is an unattributed "client briefing" (last updated 2026-12-04). It is treated as a secondary compilation by an unknown author. Its internal source IDs are written "brief S27" etc. and are **not** ledger IDs. New ledger rows for this addendum are S540 to S565.
+
+### A1. Question investigated
+
+1. Do NVIDIA's SEC 8-Ks (brief S27, brief S28; CIK 0001045810) show that Huang resigned as CEO on 2026-11-12 with Colette Kress as interim CEO, and was reinstated on 2026-11-22?
+2. How do those dates fit our anchors? These are the board investigation (2026-11-08), the DOJ/Commerce statement (2026-11-17), the House transcribed interview (2026-12-01) and the Senate Banking hearing (2026-12-03).
+3. Do the sources support the 2026-11-17 H200 halt, the 2026-11-19 BIS rule and HFAC license-record release, and the February 2026 first H200 license versus the December 2025 dates in the committee records?
+4. Is any of this sequencing relevant to C7?
+
+### A2. Access: what could and could not be opened (read this first)
+
+- **SEC EDGAR could not be opened.** `data.sec.gov`, `www.sec.gov` and `efts.sec.gov` returned proxy HTTP 403 (CONNECT refused) from Bash/curl. WebFetch on both cited 8-K URLs and on the EDGAR company filing index failed with "host not in allowed network domains". **No 8-K, exhibit, 10-K, 10-Q or CFO commentary was read directly in this pass.**
+- **Not opened for the same reason:** `investor.nvidia.com` (both press releases), `sec-api.io`, and `www.govinfo.gov` (Federal Register PDF, brief S26).
+- **Nimble MCP:** no Nimble tool was exposed to this module's session, so it could not be used.
+- **Wayback Machine:** `web.archive.org` reset the connection. No snapshots were checked or captured.
+- **What was used:** built-in WebSearch only. Its results are search-index titles, URLs and a machine-generated summary of page excerpts. Everything below that comes from WebSearch is labelled **(search snippet)**. It is weaker than reading the filing. Exact item numbers, wording and filing dates still need checking on EDGAR.
+
+### A3. Findings
+
+**CEO resignation and reinstatement: verdict.** The briefing's two dates are **broadly consistent with the filings as indexed, but each is imprecise**. The filings themselves were **not opened**.
+
+- **Resignation 8-K (brief S27).** The search index lists a Form 8-K in accession 0001045810-26-000082. Its cover document is `nvda-20261111.htm` (S540), and the press-release exhibit is `nvidiaannouncesceotransiti.htm` (S541). **Brief S27 links the exhibit, not the 8-K cover document.**
+  - Snippet text attributed to the 8-K: "On November 11, 2026, the Board of Directors of NVIDIA Corporation accepted the resignation of Jen-Hsun Huang". Kress, EVP and CFO, was named interim CEO and keeps her CFO role. Harvey C. Jones was named the first Chair. A permanent CEO search was started. The filing is signed November 12, 2026 (search snippet).
+  - Item number: one search summary says Item 5.02, which is the expected item for an officer or director departure. **This is not verified.** Brief S27 itself gives no item number.
+  - **Event date 2026-11-11 (Wednesday). Announced and signed 2026-11-12 (Thursday). EDGAR filing date not seen.** The briefing's "resigns 2026-11-12" is the announcement date, not the board-acceptance date.
+- **Reinstatement 8-K (brief S28).** The index lists accession 0001045810-26-000090. Its cover document is `nvda-20261122.htm` (S542), with an exhibit `nov23pressrelease.htm` (S543).
+  - Snippet: date of earliest event reported is **November 22, 2026 (Sunday)**, with a press release dated **November 23, 2026** attached as Exhibit 99.1. "Following the reinstatement of Mr. Huang, Ms. Kress will continue to serve as NVIDIA's Executive Vice President and Chief Financial Officer" (search snippet).
+  - Item 5.02 is stated by brief S28 and by one search summary. **This is not verified.**
+  - A secondary filing analysis (S547, title only) calls it "the 23 Nov 8-K", which suggests a 2026-11-23 filing date (unverified).
+  - The press release went out on GlobeNewswire on 2026-11-23 (S546). An NVIDIA IR URL carries `pubDate=20261124` (S544), which may be a site-display artifact.
+  - Release content (search snippet): the vote was unanimous. The board says it received "input from senior levels of the U.S. government" and concluded that reinstatement "poses no national security risk". The independent committee investigation "will proceed to conclusion".
+  - **Board action 2026-11-22. Announced and probably filed 2026-11-23.** Our earlier "2026-11-23" is the announcement date, and the briefing's "2026-11-22" is the 8-K event date. Both are defensible, for different events.
+
+**Other date verdicts**
+
+- **Board investigation, 2026-11-08: holds, with a refinement.** The inquiry was announced Sunday 2026-11-08. The independent directors' hiring of Joon H. Kim and Wachtell Lipton was announced 2026-11-10 (S563, S564; search snippets of Bloomberg Law and The Next Web).
+- **H200 halt, 2026-11-17: supported by secondary reporting only.** TechCrunch and others report that interim CEO Kress said on the Q3 FY27 call that NVIDIA would stop or had stopped selling H200 to China (S550, S551; search snippets). On the same call, Chair Jones said the board "does not intend to reinstate Jensen as CEO" (S548, S549). No call transcript and no CFO commentary (brief S21, S565) was opened. The briefing itself notes that the filed commentary confirms only the Q4 outlook exclusion.
+- **BIS remote-access rule: two dates, both right.** Law-firm alerts (S553 to S555; search snippets) describe the rule as **released on 2026-11-16** and **effective on Federal Register publication, 2026-11-19** (FR Doc. 2026-23529 per brief S26; not opened, S552). The briefing uses 11-19 and our module uses 11-16 (Politico, S147). Alerts differ on the comment deadline: 2027-01-19 or 2027-01-18.
+- **HFAC license-record release, 2026-11-19: supported (secondary).** Chairman Mast released BIS license records under ECRA authority. The figures are 879,868 NVIDIA H200 and AMD MI325X chips approved across 21 applications, out of 3,444,160 requested, as of 2026-05-11, with every approved entry "Approved, not shipped" (S557, S558, S559). The committee PDF (brief S22, S556) was not opened. Our row's "800,000+" is consistent with this.
+- **First H200 license, February 2026, against December 2025 committee dates: unresolved.**
+  - A MarketScreener copy of the FY2026 10-K MD&A (S560; search snippet) reads: "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers." That is wording close to, but not the same as, the briefing's "Beginning in February 2026". Bloomberg Law also reports a license for a small H200 amount (S561, title only).
+  - Reuters-derived coverage says the approvals ran "from December last year through May" (S557, S559; search snippet).
+  - The case-by-case policy took effect 2026-01-15 (brief S18).
+  - So a December 2025 *approval* of an NVIDIA H200 license would predate both the rule and NVIDIA's own first-license date. The briefing's guess that 2025-12-16 (Alibaba) and 2025-12-19 (Tencent) are *application* dates is plausible but unverified. No search result showed those exact dates. AMD MI325X approvals could also account for the December start. **Only the committee PDF (S556) can settle this.**
+
+### A4. Merged events table
+
+Only new or refined rows are listed. Rows already in section 2 are not repeated.
+
+| Date | Precision | Event or claim (actor; kind) | Source | Significance | Confidence |
+|---|---|---|---|---|---|
+| 2025-12-08 | exact | H200 opening announced; Blackwell and Rubin excluded; Commerce "finalizing the details" (President; ACTION) | brief S16 via S500; our S134 | Already in section 2; the briefing adds that the announcement authorized no shipment by itself | High |
+| 2025-12 to 2026-05 | month | Period in which BIS license approvals (H200 and MI325X) were granted, per Reuters-derived reporting of the committee records (BIS; ACTION, reported) | S557, S559 | Conflicts with NVIDIA's "February 2026" first license (see A5) | Low-Medium |
+| 2025-12-16 / 2025-12-19 | exact (as stated by the briefing) | Alibaba (75,000 approved of 948,950) and Tencent (150,000 of 445,000) H200 entries in the committee records; the briefing treats the dates as probable application dates (BIS records; ACTION, reported) | S500 (brief S29, S24, S30) | Dates not found in any search result; quantities corroborated (S557) | Low (dates); Medium (quantities) |
+| 2026-01-14 / 01-15 | exact | Section 232 25% tariff proclamation (01-14, effective 01-15); BIS rule 91 FR 1684 sets case-by-case review for H200-class chips to China/Macau with nine certifications (01-15) (President/BIS; ACTION) | S500 (brief S17, S18), not re-opened | Our S136 dates the BIS rule 2026-01-13, which is probably the announcement date against the FR publication date | Medium |
+| 2026-02 | month | NVIDIA 10-K: "In February 2026, the USG granted a license" for small amounts of H200 to specific China-based customers; no H200 revenue to date (NVIDIA; STATEMENT in filing) | S560 (snippet), S561; brief S15 (S562, not opened) | Company-dated first license | Medium |
+| 2026-05-11 | exact | Snapshot date of the BIS license records later released: 879,868 approved, all "Approved, not shipped" (BIS; record) | S557, S559 | Data six months older than its 11-19 release | Medium |
+| 2026-08-26 | exact | Q2 FY27: $0.4B H200 charge; China H200 shipments under 1% of Data Center revenue (NVIDIA; filing) | S500 (brief S20), not opened | Context for the China revenue stake | Low-Medium (briefing only) |
+| 2026-11-08 (Sun) | exact | Board announces independent inquiry after Huang's admission (NVIDIA; ACTION) | S100, S183, S563 | Unchanged anchor | High |
+| 2026-11-10 (Tue) | exact | Independent directors retain Joon H. Kim / Wachtell Lipton; scope reportedly includes whether Huang was "the target of a foreign intelligence effort" (NVIDIA board; ACTION) | S563, S564 | Refines the 11-08 row | Medium |
+| 2026-11-11 (Wed) | exact | Board accepts Huang's resignation as President, CEO and director; Kress named interim CEO (NVIDIA; ACTION) | S540, S541 (snippets; not opened) | 8-K event date; the briefing gives 11-12 | Medium (filing not opened) |
+| 2026-11-12 (Thu) | exact | Resignation announced; 8-K signed; Jones named first Chair; CEO search begins (NVIDIA; ACTION) | S540, S541, S545; brief S27 | Announcement date used in section 2 | Medium-High |
+| 2026-11-16 (Mon) | exact | BIS remote-access IFR released (BIS; ACTION) | S147, S553 to S555 | Day before the earnings call | Medium-High |
+| 2026-11-17 (Tue) | exact | Q3 FY27 results: $2.4B China Data Center Hopper shipments (per brief S21). On the call, Kress says NVIDIA has stopped selling H200 to China. Jones: board "does not intend to reinstate" Huang (NVIDIA; STATEMENT) | S550, S551, S548, S549; S500 | Same day as the DOJ–Commerce statement (S192) and the board export-oversight committee (S153) | Medium (halt from secondary reports; filing not opened) |
+| 2026-11-19 (Thu) | exact | BIS IFR published in the FR and effective (FR Doc. 2026-23529): remote-access controls, license requirement for Indonesia, Malaysia, Singapore, Thailand and Brazil, formal rescission of the AI Diffusion rule, H200 case-by-case policy retained (BIS; ACTION) | S552 (not opened), S553 to S555; brief S26 | Formal end of the AI Diffusion rule (see A5) | Medium-High |
+| 2026-11-19 (Thu) | exact | Mast releases BIS license records (879,868 approved of 3,444,160 requested; 21 applications); names two alleged fronts (HFAC; ACTION + ALLEGATION) | S557, S558, S559; brief S22 (S556, not opened) | Two days after the halt; same day as the CA AG subpoena (S100) | Medium |
+| 2026-11-22 (Sun) | exact | Board votes unanimously to reinstate Huang as President, CEO and director, effective immediately (NVIDIA; ACTION) | S542 (snippet; not opened); brief S28 | 8-K event date | Medium (filing not opened) |
+| 2026-11-23 (Mon) | exact | Reinstatement press release (Exhibit 99.1), citing senior U.S. government input and "no national security risk"; Kress stays CFO; investigation to "proceed to conclusion". Same day: Megaspeed added to the Entity List (S100) (NVIDIA; ACTION) | S543, S546, S544; S100 | Announcement date used in section 2 | Medium-High |
+
+### A5. Conflicting dates
+
+| Item | Date A (source) | Date B (source) | Assessment | Status |
+|---|---|---|---|---|
+| Huang resignation | 2026-11-12 (S500; brief S27 dated 11-12) | 2026-11-11, board acceptance (S540 snippet); our section 2 has 11-11/12 | 11-11 is the event; 11-12 is the announcement and 8-K signature | Reconciled pending EDGAR check |
+| Huang reinstatement | 2026-11-22 (S500; brief S28) | 2026-11-23 (our S100, report §5); IR `pubDate=20261124` (S544) | 11-22 is the 8-K event date (Sunday); 11-23 is the press release and probable filing date; 11-24 is unexplained (probably a site artifact) | Reconciled pending EDGAR check |
+| Brief S27 citation | Labelled "SEC Form 8-K" | URL is the press-release exhibit; the cover document is `nvda-20261111.htm` | A citation-precision defect in S500, not a date error | Noted |
+| BIS remote-access rule | 2026-11-16 (our S147) | 2026-11-19 (S500, brief S26) | Released 11-16; published and effective 11-19 | Reconciled (secondary) |
+| Comment deadline on that rule | 2027-01-19 (S500) | 2027-01-18 (one alert, per search summary) | FR text not opened | Open |
+| Board investigation | 2026-11-08 (ours) | 2026-11-10 (Kim/Wachtell hire, S563) | Announced 11-08; investigator named 11-10 | Reconciled |
+| Jones "no reinstatement" remark | 2026-11-17 Tue (most coverage) | 2026-11-18 / "Wednesday" (SCMP, Al Jazeera dated 11-18, YourStory) | US after-hours call; Asian and next-day datelines | Reconciled |
+| First H200 license | February 2026 (NVIDIA 10-K, S560) | December 2025 entries in committee records (S500); "approved from December … through May" (S557, S559) | December approvals would predate the 2026-01-15 rule. Could be application dates or AMD approvals | **Open: needs S556** |
+| BIS H200 case-by-case rule | 2026-01-13 (our S136) | 2026-01-15 (S500, 91 FR 1684) | Probably announcement against publication | Probable reconciliation; not re-opened |
+| AI Diffusion rescission | 2025-05-12/13 (ours) | Rescission "announced" May 2025, formally removed 2026-11-19 (S500) | Our row reads as a completed rescission; formal removal came only in the 11-19 IFR | Refine our row's wording |
+| H20 charge | "about $5.5B charge" (our 2025-04-09/15 row) | $5.5B expected (2025-04-15); $4.538B actual (Q1 FY26, brief S11) | Ours is the estimate, not the booked charge | Refine |
+| H200 halt basis | "has stopped selling" (call, per S550) | Filed commentary confirms only the outlook exclusion (S500's own caveat) | Halt rests on call and news reports | Open until a transcript is read |
+
+### A6. Sequencing observations relevant to C7 (timing only; no inference about motive or intent)
+
+1. **Halt while Huang was out.** NVIDIA's reported H200 China halt (11-17) was announced by the interim CEO 6 days after the board accepted Huang's resignation (11-11) and 5 days before the reinstatement vote (11-22). This module found no source on whether the halt was continued or reversed after 11-22. The briefing's own framing ("leadership disruption coincided with the decision") is a correlation it does not test.
+2. **Government actions clustered in the 11-day CEO gap.** Between 11-11 and 11-22: BIS released its remote-access rule (11-16, reported as directed by Treasury and NSC, S147); DOJ–Commerce issued the Megaspeed statement (11-17); the rule was published and took effect (11-19); and Mast released six-month-old license records (as of 05-11) on 11-19, two days after the halt and while the NDAA chip bills were being pushed (S150, S151). The license-record release came from an accuser committee. The records show *licensed* approvals, not smuggling.
+3. **Reinstatement and government input.** The board's 11-23 release cites "input from senior levels of the U.S. government". The AG's reported private assurance (11-21) and public praise (11-24) bracket it (S100). The Entity List addition of Megaspeed came the same day (11-23). Together these show executive-branch actions on both sides (enforcement against Megaspeed, support for Huang's return) within about 72 hours. That is relevant when weighing whether accusations or exonerations were politically timed. Neither direction is established.
+4. **The board's stated position reversed in 5 days.** On 11-17 the chair said the board did not intend to reinstate Huang. On 11-22 it voted unanimously to reinstate him. No source opened here explains the change beyond the release's reference to U.S. government input and "discussions" with Huang.
+5. **The accusers' calendar is unchanged by the merge.** The new dates do not move the core C4/C8 sequence: interview 12-01, hearing 12-03, transcript 12-04. The reinstatement (11-22/23) came 8 to 10 days before the House interview and 10 to 11 days before the Senate hearing. Huang therefore testified as reinstated CEO.
+
+### A7. Contrary evidence
+
+- The briefing presents the halt as a commercial decision tied to Beijing's import limits. Reporting says China had largely refused delivery before the halt (S550 snippet). On that reading, the halt follows market conditions, not the leadership change.
+- The **licensed** approvals released on 11-19 are lawful U.S. government decisions. They are not evidence on C1/C2 (smuggling). The briefing correctly keeps restriction, license, approval and shipment separate.
+- The briefing's 8-K citations, where they could be checked against the search index, point to real accession numbers and dates. Nothing seen suggests fabrication in S500, but it remains unattributed and its key filings were not opened.
+
+### A8. Confidence and limitations
+
+- **Overall confidence for this addendum: Medium-Low.** Every filing-derived statement rests on search-index snippets and machine summaries, not on the documents. Item numbers (5.02) and filing dates are **unverified**.
+- **Not opened:** S540 to S543 (8-Ks and exhibits), S544 and S545 (IR releases), S547 (sec-api), S552 (FR PDF), S556 (HFAC PDF), S562 (10-K), S565 (CFO commentary). The reasons are proxy 403 and hosts not allowed for WebFetch. No Wayback check was possible (connection reset).
+- No 2026 event above comes from training data. All of it comes from sources retrieved this session or from S500.
+
+### A9. Next best research action
+
+With `www.sec.gov` / `data.sec.gov` allowed, pull NVIDIA's submissions JSON (CIK 0001045810) and open accessions 0001045810-26-000082 and 0001045810-26-000090. Record the form type, the EDGAR filing date, the date of report, the item numbers and the exact resignation and reinstatement sentences. Then open the HFAC PDF (S556) to settle the December 2025 versus February 2026 license dates.

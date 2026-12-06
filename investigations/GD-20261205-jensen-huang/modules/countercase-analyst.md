@@ -200,3 +200,159 @@ The **H1-consistent alternative** cannot be excluded on the record. NVIDIA's lea
 ## 5. Next best research action
 
 Pull the SDNY docket for the Supermicro diversion case (*United States v.* the three defendants indicted 2026-03-19; S16/S138) on CourtListener/PACER. Check whether the complaint, indictment or any cooperation or victim filing confirms that NVIDIA supplied the evidence, as Huang testified on pp. 64-66. That single primary record would most directly test the strongest exculpatory claim about NVIDIA's institutional conduct. Second priority: obtain the C-SPAN or committee caption file for the full Senate hearing, from an environment that can reach c-span.org or YouTube timedtext, so that time allocation and the full Warren exchanges can be measured.
+
+## Addendum 2026-12-06: supplied briefing (S500)
+
+Run date: 2026-12-06. Module owner: countercase-analyst. This addendum adds S570-S577. Earlier sections are unchanged. The briefing's own source IDs are written "brief S22" etc. and are **not** this ledger's IDs.
+
+**How the material was accessed (read this first).**
+- **The briefing (S500) was read in full.** It is a secondary compilation by an unknown author for an unnamed client. It is treated here as a set of leads, not as evidence.
+- **Opened directly (via curl):**
+  - Chairman Mast's 2026-11-19 release (S570).
+  - The two committee documents it embeds, read from the Scribd pages uploaded by the committee's own account "brianmastforeignaffairs": the 2-page "HFAC Summary" (S571) and the 4-page BIS licence-status table (S572). This is brief S22's document. The minority-site PDF URL the brief cites was refused by the proxy.
+  - The committee's 2026-12-02 "Top Five Takeaways" from General Counsel Tim Teter's transcribed interview (S573).
+- **Could not be opened:**
+  - **Every NVIDIA SEC filing the brief relies on** (brief S01-S21, S27, S28). curl got a proxy 403 and WebFetch got DNS failure on www.sec.gov. The charges ($4.538B and $0.4B), the $2.4B Q3 FY27 shipment figure, the outlook assuming no China revenue, the "15% expectation" wording, and the resignation and reinstatement 8-Ks are therefore **all unverified by this module**. They are the brief's account of company filings.
+  - govinfo.gov (brief S17, S18, S26), c4ads.org, techcrunch.com, NPR (HTTP 503), fdd.org, thestar.com.my and timeslive.co.za were all blocked or failed.
+  - S574-S577 are search-result summaries only.
+- **No Nimble tools were exposed in this session.** WebSearch and curl were the only routes.
+- **The S572 text layer interleaves table columns.** Totals and named rows that also appear in the S571 summary are reliable. Row-level pairings that appear only in S572 (date to buyer to quantity) are low confidence.
+
+### A1. Question investigated
+
+Does the supplied briefing change the countercase or report §10? Argue both directions:
+- **For Huang/NVIDIA:** the charges and write-downs, the government's own licence approvals, the 15% and 25% arrangements, and the H200 halt.
+- **Against:** diversion concerns, buyers on military-company lists, and the CEO resignation and reinstatement, which is treated as a claim.
+
+**Ground rule throughout.** *Licensed sales* are lawful transactions the U.S. government approved. *Smuggling or diversion* means unlicensed movement, usually by third parties through third countries. Evidence about one is not evidence about the other unless a source links them.
+
+### A2. Findings
+
+#### A2.1 Strongest points FOR Huang/NVIDIA (against the accusation hypotheses)
+
+1. **NVIDIA absorbed large losses rather than ship unlicensed.**
+   - Per the brief (brief S10, S11, S20; not opened here), NVIDIA booked a **$4.538B** H20 charge in Q1 FY26 and a **$0.4B** H200 charge in H1 FY27.
+   - It reported **$0** China data-center Hopper shipments in Q1 FY27 (brief S19).
+   - A firm set on getting chips into China by any route would be unlikely to write off billions of dollars of China-specific inventory. This is the best documentary evidence in the brief that NVIDIA's **own direct sales channel** respected licence requirements.
+   - **Limit:** it says nothing about downstream third-party diversion of other products (Blackwell through Southeast Asia, Megaspeed), which is the C1/C2 question.
+2. **The disputed China sales were government-approved.**
+   - BIS approved **879,868** H200/MI325X chips across **21 applications** as of 2026-05-11 (S571, primary; matches brief S23/S24).
+   - Every approved row is marked "Approved, not shipped" at that date (S572).
+   - Approval sat with BIS and the interagency reviewers, not with NVIDIA. Selling under an approved licence is lawful conduct. That holds even if one judges the policy unwise.
+3. **BIS approved selectively.**
+   - About 3.44M chips were requested and about 0.88M approved (S571).
+   - Several applications were rejected or returned without action, including large Southeast Asia requests for ByteDance and Alibaba Cloud entities. That pairing is low confidence (S572 text layer), but consistent with brief S30.
+   - The licensing gate operated as a real check, not a rubber stamp.
+4. **The government had its own financial stake and set the terms.**
+   - The President announced the 15% (H20) and 25% (H200) arrangements (brief S13, S16; this ledger's S124, S134).
+   - Per the brief, the 25% is a **Section 232 tariff** on import for mandatory U.S. testing (brief S17), which NVIDIA says it absorbs. The 15% was an uncodified "expectation" with no disclosed payment (brief S14, S15).
+   - Either way, the executive branch was a co-architect and beneficiary of the licensed channel. That weakens any framing of these sales as NVIDIA evading policy.
+5. **NVIDIA halted H200 China sales on 2026-11-17.**
+   - Multiple outlets report it, relaying the interim CEO's earnings call (S576, snippet; brief S21, S25). The filed outlook reportedly assumes no China data-center compute revenue.
+   - This is a conservative compliance-direction step.
+   - **Limits:**
+     - It was announced while Huang was out of office.
+     - No reason was given, and Beijing's import limits are a competing explanation.
+     - Whether the halt survived his reinstatement is unknown.
+     - It cannot be credited to Huang personally.
+6. **The licensed volume is small.** The brief calculates $2.4B as 2.1% of Q3 FY27 revenue. That is hard to square with China access being worth deceiving the government for, though the earlier H20 figures ($4.6B in one quarter) were larger.
+7. **The brief's own data check out where tested.**
+   - The 8-chip NVIDIA licence dated 2026-04-16, which the brief "could not find" (brief S22), **is in the committee table**: exporter NVIDIA, consignee NVIDIA, 8 chips, approved and not shipped (S572). That is consistent with test or sample units.
+   - The table's date column is headed "Date submitted". That confirms the brief's inference that the December 2025 dates are *application* dates, consistent with NVIDIA's "first licence February 2026".
+
+#### A2.2 Strongest points AGAINST Huang/NVIDIA
+
+1. **Approved buyers include Pentagon-listed "Chinese Military Companies."**
+   - The committee states that approvals include 75,000 chips for Alibaba, 150,000 for Tencent, 43,000 for Baidu and 4,000 for BYD, all "identified as Chinese Military Companies in the Department of War's latest 1260H list from June 2026" (S571).
+   - **Context that cuts back:**
+     - Per reporting (S574, S575; snippets only), Alibaba, Baidu and BYD were added on about **2026-06-08**. That is *after* the approvals, whose applications date from Dec 2025 to Mar 2026. Tencent was reportedly listed in 2025, *before* its approval.
+     - A 1260H listing is a DoD designation. It is **not** an export-control list and does not bar licences (S574/S575 summaries). The Entity List is the legal bar.
+   - Whether these sales sit easily with certification (iv) of the January 2026 rule ("no military … end use or user", brief S18) is a **legal question for qualified counsel**. It is not a finding.
+   - BIS, not NVIDIA, accepted the certifications.
+2. **The NVIDIA applications named installers that have been flagged for diversion risk.**
+   - "All but two" NVIDIA applications list Maginfra, Beijing New Matrix, ZTE Kangxun and Lenovo as entities that "may install the systems in the datacenter."
+   - The committee cites "public reports raising questions about diversion risks posed by" Maginfra, New Matrix and Aivres.
+   - "Every NVIDIA and AMD application stated that the proposed transfer posed a 'low' risk of diversion" (S571).
+   - This is the documentary basis for report C4c. It shows NVIDIA rated risk "low" while naming flagged parties.
+   - It does **not** show diversion through these installers. The underlying "public reports" were not opened, so the flag itself is unverified here.
+3. **Teter interview (accuser summary only; S573).** This interview is new to the case, and its transcript has not been released. Per the majority's summary:
+   - At BIS Under Secretary Kessler's request, Teter shared draft H200 national-security conditions with Alibaba, ByteDance and "perhaps Tencent and Baidu", consolidated their edits, and relayed their position on an interagency call.
+   - Chinese buyers asked NVIDIA to use Maginfra and New Matrix. Teter "questioned whether preventing diversion within China mattered."
+   - He "must consider the possibility" that Huang wanted him to engage BIS on Megaspeed "as a favor to Alice Huang."
+   - NVIDIA "may not have communicated" its Alice-Huang-network sales block to its OEMs, who distribute in Southeast Asia.
+   - He might not have treated an unconfirmed location for up to 50 Blackwells in 2025 as a sign of smuggling.
+   - These are the most adverse new items. They bear on C2 (control gaps), C4f (the BIS contact) and the candour questions.
+   - **They are the accusers' selections and paraphrases. Teter has stated "personal feelings" about Huang's reinstatement, so he may be an adverse witness.** The government-request element (Kessler) also cuts *for* NVIDIA: the consultation was government-initiated.
+4. **The diversion environment was known.**
+   - The brief records a 2023 licence requirement for some Middle East destinations because of diversion risk (brief S04).
+   - It records the 2026-11-19 rule adding Indonesia, Malaysia, Singapore, Thailand and Brazil (brief S26).
+   - It reports "media reports of licensees with empty offices" (brief §8, **unsourced in the brief**; not relied on).
+   - Third-country diversion risk was officially recognised during the period of Huang's 2025 "no evidence" statements. That fits the report's existing C5a finding and adds nothing new.
+5. **The CEO change is a claim, pending timeline-analyst.**
+   - The brief gives resignation on 2026-11-12 with Kress as interim CEO (brief S27), and reinstatement on **2026-11-22** (brief S28, an 8-K filed 2026-11-23). The report says 11/23.
+   - The SEC was not reachable from here.
+   - The resignation fits a governance crisis. It is not evidence of export wrongdoing, and the reinstatement cuts the other way. **Neutral on C1-C4** until the 8-K text (stated reasons, if any) is read.
+
+#### A2.3 Benign or legitimate explanation that fits the new facts
+
+The licensing record fits **an aggressive but lawful seller working a channel the executive branch designed, priced and approved**:
+- NVIDIA applied for very large volumes, rated risk "low" (as applicants typically do), and listed the installers its Chinese customers requested.
+- BIS approved about a quarter of the volume and rejected the Southeast Asia requests.
+- Beijing then blocked imports, NVIDIA wrote down inventory, shipped once, and halted.
+
+Incompetence or over-optimism about diversion risk fits the Teter items as well as intent does. None of this touches the smuggling cases (third parties, unlicensed Blackwell-class servers), which run on a separate track.
+
+#### A2.4 What would change the conclusion
+
+- **Toward the accusations:**
+  - Evidence that licensed H200s reached prohibited end users through Maginfra, New Matrix or other installers.
+  - A BIS licence suspension or revocation citing NVIDIA's certifications.
+  - The released Teter transcript confirming the "favor to Alice Huang" or "diversion within China" passages in context.
+  - Proof that NVIDIA's OEMs kept selling to blocked Megaspeed-network entities after NVIDIA's block.
+- **Toward Huang/NVIDIA:**
+  - The Teter transcript showing the takeaways out of context.
+  - The SEC filings confirming the charges, halt and outlook as the brief describes them.
+  - Evidence that Tencent's approval complied with certification (iv) as BIS interpreted it.
+  - The underlying "public reports" on Maginfra and New Matrix proving thin.
+
+#### A2.5 Source conflicts and selection effects
+
+- **The briefing's frame.** It is a licensing and revenue document for a client. Its subject is the *lawful* channel, so by design it neither supports nor rebuts smuggling or espionage. It flags its own unverified items (brief §11), which is a good sign. Author and client are unknown, so independence is unknown.
+- **Accuser overstatement.** Mast's release says NVIDIA requested "to depend on possible chip-smuggling fronts" (S570). The committee's own summary says only that the entities "may install the systems" and that public reports "rais[e] questions about diversion risks" (S571). The release is stronger than its own document. Similarly, "Chinese Military Companies Helped Write U.S. National Security Conditions" (S573) describes a consultation that BIS requested and that Teter relayed.
+- **Retroactive labelling.** Calling 2025-26 buyers "Chinese Military Companies" applies a June 2026 designation to earlier applications, in Alibaba's, Baidu's and BYD's cases.
+- **Date conflict for the Megaspeed block.** Teter reportedly directed the block in **October 2025** (S573). The DOJ-Commerce statement says June 2025 (S3/S192). These may be different steps (the June "no-sell" listing versus a broader block that included Speedmatrix). This is unreconciled; timeline-analyst should check it.
+- **Other date conflicts.** The remote-access rule is dated 2026-11-16 in timeline-analyst and 2026-11-19 in the brief (Federal Register publication). Reinstatement is 11/22 versus 11/23. Both are likely event-date versus filing-date differences.
+
+#### A2.6 Overreach in the report and other modules (from the briefing)
+
+| Item | Issue | Fix |
+|---|---|---|
+| report §4 "$5.5B H20 charge (S109)" | $5.5B was NVIDIA's *expected* charge (2025-04-15). Per the brief, the booked charge was $4.538B (brief S11; not opened here) | "up to ~$5.5B expected; $4.5B booked (per company filings as relayed by S500; verify)" |
+| report §4 "The U.S. government took a 15% and then a 25% revenue share" | Per the brief, the 15% was an uncodified expectation with no payment disclosed, and the 25% is a Section 232 import tariff, not a revenue share. "Took" asserts payment that is not shown | "announced a 15% expectation (H20) and a 25% tariff mechanism (H200); payments not disclosed" |
+| report C4c "'nearly a million' figure is unverified" | Now primary: 879,868 approved and 3,444,160 requested, covering NVIDIA and AMD combined (S571) | Update. NVIDIA's own share is not stated in S571 |
+| report §10 "Unknown: … the Teter transcript" | The interview took place on 2026-12-02. Only the majority's takeaways are public (S573) | Keep as unknown (transcript), but note that the takeaways exist and are accuser-framed |
+| brief §3 "8-chip licence … not found" | Found in S572 | Note for claim-auditor and source-auditor |
+
+### A3. Contrary evidence (against this addendum's own pro-NVIDIA points)
+
+- The charges, halt and outlook come from the brief's account of SEC filings that this module could not open.
+- Government approval makes a sale lawful. It does not make NVIDIA's "low risk" certifications accurate. If the flagged installers diverted chips, the approval would not cure a false certification.
+- The H200 halt's motive is unknown, and it happened without Huang.
+- The Teter items, even discounted for framing, point to compliance gaps at the general-counsel level, and they postdate the June 2025 no-sell action.
+
+### A4. Confidence and limitations
+
+- **Medium-high:** the committee licence figures and installer listings (S571, a primary document read via the committee's own upload; S572 has a jumbled table layer).
+- **Low-medium:** the Teter items, because they are accuser summaries with no transcript.
+- **Low:** the 1260H listing dates and legal effect (snippets only); and all of the brief's financial figures, because SEC was blocked.
+- No Nimble tools were available, and no archive copies were made.
+
+### A5. Effect on report §10, and next action
+
+**§10 should not change in substance.** The briefing concerns the licensed channel. It neither supports C1 (knowing smuggling) nor rebuts it, and it does not touch C3. Recommended edits:
+1. **Established:** add "NVIDIA's post-2025 China data-center sales were made under U.S. licences. BIS approved 879,868 H200/MI325X chips across 21 applications, including to firms on DoD's 1260H list (three added after approval), and NVIDIA's applications rated diversion risk 'low' while naming installers flagged in public reports (S571)."
+2. **Plausible but unproven:** add "That licensed chips were diverted through the named installers."
+3. **Correct §4** as in the table above.
+4. **Unknown:** note the Teter takeaways (S573) as accuser-framed leads pending the transcript.
+
+**Next best research action:** from an environment that allows www.sec.gov, open the 2026-11-12 and 2026-11-23 8-Ks and the Q3 FY27 CFO commentary (brief S21, S27, S28). Then request release of the Teter transcript.
