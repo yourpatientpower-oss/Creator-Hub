@@ -1,0 +1,3192 @@
+Speaker 1
+[16:02] Good morning.
+
+Tim Scott, Chairman
+[16:09] This hearing will come to order. Nothing is more important than national security. Yes, other things are significant, perhaps even vital, but there can only be one preeminent function of government, and that is national security.
+
+[16:26] If or when financial profit is placed ahead of national security, it is deeply disturbing and is sure to capture the attention of this body on both sides of the aisle. We are in a global race to develop and scale artificial intelligence.
+
+[16:46] Regardless of how others view China, whether as a competitor, adversary, or whatever term you prefer, there will be a winner in the race to control machine intelligence. The race is not simply about market share or the next iteration of consumer products.
+
+[17:02] It's not some esoteric debate about open or closed systems. It is about our nation leading, creating opportunities for Americans from all walks of life and preserving our sovereignty and dominance for generations to come.
+
+[17:17] Losing this race is not an option. Sitting this race out is not an option. Playing fast and loose with national security will never be an option. I don't care how rich you are or how indispensable you or others think you are.
+
+[17:34] The only indispensable matter is the sovereignty and security of this country. Hear me clearly. We are here today because our national security was jeopardized. It is still being jeopardized. and we are going to find out how this happened, when this happened, and who knew what and when they knew it.
+
+[17:51] NVIDIA sits at the heart of the AI ecosystem, the crossroads of a global battle this country must win. Success does not immunize you from responsibility. Profit will never come before patriotism, and following the law has never been, nor will it ever be, optional.
+
+[18:18] It is required. Over the past several months, members of this committee on both sides of the aisle have raised serious concerns that companies and individuals are using chip smuggling, third country intermediaries, and remote access workarounds to evade or outright violate US export controls on advanced AI chips.
+
+[18:45] Specifically, we have seen troubling reports that advanced American chips are being diverted to Chinese-owned companies. We've seen reports that Chinese developers are remotely accessing advanced American chips in places like Singapore, Malaysia, and Thailand to accelerate their development of the model.
+
+[19:10] This cannot be tolerated. It is unacceptable. For those looking for a bipartisanship in a broken political environment, you have found one. This is it. We are of one mind when it comes to U.S. national security and respect of the rule of law.
+
+[19:29] If advanced ships are going to China, that door must be slammed shut. That door must be locked. The key must be thrown away. Today, this committee will begin the quest for facts. Not a witch hunt, but for facts.
+
+[19:45] At the core is the issue of trust. Can supposedly American companies be entrusted with America's most sensitive technology without perpetual
+
+Speaker 2
+[19:58] oversight?
+
+Tim Scott, Chairman
+[20:00] those companies following the law and doing their part to safeguard our national security. We want American companies to lead the world, create jobs, and drive growth. Life-changing innovations are happening in neighborhoods across this country thanks to the advancements we are experiencing.
+
+[20:17] The American dream is more accessible in more zip codes today because of innovation. Because of those risk takers, our nation finds its strength on the world stage. Because innovators here at home seek to improve the lives of their neighbors in a free market, communities are being lifted up.
+
+[20:38] The tools, resources, and technology built for Americans must advance our American cause, not the cause of those seeking to undermine freedoms here at home and across the globe. When a company's technology carries profound national security implications, compliance is not an option.
+
+[21:00] Allegiance to this country is not negotiable. Your moral failings are your own. Whether you jeopardize national security is a matter for this body. This committee expects clear, direct, and complete answers to a number of critical questions.
+
+[21:24] In addition to my questions today, I will be demanding that NVIDIA preserve all documents, records, and correspondence relating to the matters at bar, no matter how tangential you may deem them to be. Mr. Huang, I am sure you have an army of lawyers.
+
+[21:41] That's good for you. Most Americans can't afford that. But I have found the single best offense for an innocent man is simply the truth. You should think carefully before you answer. This is not a series of hearings you must endure and then hope it fades from public consciousness.
+
+[22:04] It will not. We are going to find out who knew what and when they knew it. If national security was jeopardized, wittingly or unwittingly, You can be part of the cleanup crew or the cover-up crew.
+
+[22:16] The choice is yours. I would caution you choose wisely.
+
+[22:21] Ranking Member Warren, you are now recognized for your opening statement.
+
+Elizabeth Warren, Ranking Member
+[22:24] Thank you, Mr. Chairman, and thank you for holding this hearing and holding it here in public. America's national security is at risk, and the American people deserve answers. The main questions here are not about who Mr. Huang slept with.
+
+[22:40] The main questions are how Mr. Huang spent years boosting the profits of his company by putting America's national security at risk, and why our government let him do that. We need to rein in unlimited development of artificial intelligence.
+
+[22:59] The American people have spoken loudly in favor of aggressive action. And I believe they are right, and I am going to fight for it in the coming Congress. But no matter your view of AI regulation generally, I have not come across a single American, Democrat or Republican, who believes we should let the Chinese military use America's own AI technology against us.
+
+[23:26] The only people who don't seem to agree are people like Mr. Huang and his friends in the Trump administration who stand to make a lot of money from selling out. To justify his chip sales to China, Mr. Huang has repeatedly lied to the American people, lied to his investors, and perhaps lied to government regulators.
+
+[23:44] Mr. Huang lied when he insisted that we didn't have to worry about China's military getting our chips, even as NVIDIA sold nearly a million advanced chips to China, including sales to Chinese military companies.
+
+[24:05] Mr. Huang lied about chip smuggling, swearing there was no evidence of it, even when it was already a front page story in the New York Times and picked up all around the world that Nvidia's chips were being funneled to China.
+
+[24:21] Mr. Huang lied when he said he, quote, counted every one of Megaspeed's chips unless he counted with his eyes closed because those chips are now reportedly popping up illegally in data centers and a data center project in Shanghai.
+
+[24:40] And yes, Mr. Huang lied about his affair with the suspected Chinese spy. Mr. Huang is not some bumbling fool. These lies were not accidental. They were part of a deliberate strategy that allowed Mr. Huang to make billions of dollars selling chips to front companies for China and let America's security be damned.
+
+[24:53] And instead of enforcing our export control laws, Trump's Commerce Department cleared NVIDIA's exports and reportedly muzzled investigators who were looking into mega speed. When Congress tried to put a stop to all this in last year's defense bill, Mr. Huang lobbied hard to kill those provisions.
+
+[25:26] And he won. He got another year with no new restrictions on sending more chips to China. We are making sure, working hard, to make sure that we can pass those bills this year. Meanwhile, Secretary Lutnick and the Trump administration had the tools to stop these chips from going to China.
+
+[25:47] So why didn't they? Could it be because Mr. Huang donated a million dollars to Trump's inauguration and a million more to dine with Trump at Mar-a-Lago? Or that NVIDIA pledged $25 million to Trump's golden-crusted ballroom?
+
+[26:10] Whatever, Mr. Huang sure got what he wanted, a ride to China on Air Force One, a seat at the table for President Xi's Washington visit, and he got his CEO job back after the president personally intervened with the NVIDIA board.
+
+[26:29] Now, members of the administration also made money off NVIDIA's sales to China. Apparently, President Trump still owns tens of millions of dollars of Nvidia stock. Commerce Secretary Lutnick's family also evidently holds Nvidia stock.
+
+[26:48] Look, this is a huge national security scandal and a huge corruption scandal. Most importantly, though, it's Nvidia's actions represent an ongoing threat to the United States. We will address the threat. This is the start of our work to find out the full extent of the damage done and we will find out and we will put a stop to it.
+
+[27:16] Like many of the tech giant CEOs, Mr. Huang may continue to claim that the federal government should not impose meaningful regulations on his business, regulations that might bite into his corporate profits. Mr. Huang's actions demonstrate exactly why he cannot be trusted and why Congress has an obligation to pass laws to protect our nation.
+
+[27:39] Thank you, Mr. Chairman.
+
+Speaker 3
+[27:44] Thank you, Ranking Member.
+
+Tim Scott, Chairman
+[27:45] I will now square in the witness. Will you please stand, Mr. Huang, and raise your right hand. Do you solemnly swear that the testimony you will give before this committee on banking, housing, and urban affairs will be the truth, the whole truth, and nothing but the truth, so help you God?
+
+[28:04] Thank you. You may sit down. Your written statement will be made part of the record in its entirety. Please limit your oral comments to five minutes.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[28:21] Chairman Scott, Ranking Member Warren, thank you for the opportunity to appear today. My name is Jensen Huang. I am Chief Executive Officer of NVIDIA. I'm a proud American who has lived a dream I could not have experienced anywhere else in the world.
+
+[28:43] My parents sent me to the United States when I was nine years old because they believed in the American dream. I went to middle school in Kentucky where I learned English and high school in Oregon where I worked as a busboy and dishwasher at Denny's on weekends.
+
+[28:56] I was interested in math and computing from an early age and I studied electrical engineering in school before co-founding NVIDIA 33 years ago here in the United States. NVIDIA is an American company. We are proud to be the world leader in advanced computing technologies, and we are determined to help keep America in the lead.
+
+[29:25] We employ thousands of Americans. We invest in the next generation of American companies, and we're bringing advanced technology manufacturing back to the United States. America must win the global AI competition. This is imperative for our national security and our economic prosperity.
+
+[29:47] There are earnest policy debates on how America can win the AI race, including its approach to China and open models. Let me explain the principles on America's AI leadership. that guide my thinking. First, our nation is best served when the world's AI infrastructure is built on American technology.
+
+[30:14] Second, America should always have access to the most advanced chips first and be able to access more of them than any other country. Third, open models are important to America's freedom to innovate. They can help researchers examine and improve AI, including its safety and security.
+
+[30:36] Whatever the policy outcome, the U.S. government sets policy, and NVIDIA's responsibility is to comply fully. America's national security comes first. I, of course, know that China, along with every other global power, wants access to the most sophisticated AI chips.
+
+[31:00] And I know that export compliance is essential to protecting national security. This is why we invested so significantly in trade compliance. We currently have strong legal and finance departments with a team focused on export controls, preventing bad actors from obtaining our technology, and in helping ensure we comply with the law.
+
+[31:25] This is a global team of dedicated professionals who work hard every day to evaluate potential sales, conduct due diligence, and identify red flags. To help lead and work with this team, NVIDIA has created a new role of Chief Compliance Officer and a Vice President of Global Intelligence.
+
+[31:52] In addition, the Board of Directors has established a new National Security and Export Control Oversight Committee. We have developed and deployed a new technology called Fleet Intelligence to help detect and prevent ship smuggling.
+
+[32:09] But I have come to recognize that no company alone can stop smuggling. It is too complex. This effort requires industry and government working in partnership. NVIDIA is firmly committed to sharing information and working together with the U.S. government to address these important issues.
+
+[32:24] Let me be clear. It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China. Diversion is not acceptable and will not be tolerated.
+
+[32:53] I did not believe Megaspeed was diverting chips to China. Like all of you, I have seen recent media reports raising additional questions about Megaspeed and possible diversion. I want to get to the bottom of this.
+
+[33:09] NVIDIA will continue to investigate and cooperate with any government inquiries regarding Megaspeed. NVIDIA has teams of people looking at this issue. With respect to Alice Huang, I never provided sensitive or confidential information to her.
+
+[33:28] During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the U.S. government. I made serious mistakes in my personal life.
+
+[33:47] I was unfaithful to my wife. my actions hurt her our children our families I hope they will heal I know it will take time I'm working to repair the damage to my family
+
+Speaker 4
+[34:06] my affairs brought turmoil to the company you have Mr. Huang you have about 15 seconds to wrap
+
+Jensen Huang, Witness, CEO of NVIDIA
+[34:14] My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take full responsibility for these mistakes, and I'm deeply sorry.
+
+[34:29] For 30 years...
+
+Speaker 5
+[34:30] Thank you, Mr. Huang.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[34:31] I focused NVIDIA on moving...
+
+Tim Scott, Chairman
+[34:33] Your time is up.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[34:34] I'm just one paragraph, sir.
+
+Speaker 6
+[34:37] Please.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[34:38] Just one paragraph.
+
+Tim Scott, Chairman
+[34:40] Feel free.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[34:41] For over 30 years, I focused NVIDIA on moving technology forward and growing the company. I've been devoted to engineering and building a world-leading technology business and did not see clearly enough until recently NVIDIA's place in geopolitics.
+
+[34:51] The company and I see it more clearly now. The methods China and others might employ to obtain restricted technology. We're taking steps to strengthen our preparedness to address this dynamic. I'm elevating my chief security officer to report directly to me.
+
+[35:06] We will strengthen our physical and cyber security policies, procedures, teams, and training. We will take necessary steps to help ensure that national security is paramount throughout our organization. I respect this committee's responsibility examined these matters.
+
+Speaker 7
+[35:28] Mr. Chairman. Mr. Willis. Parliamentary inquiry. Yes, sir. Mr. Chairman, before we get started, and I know the focus of the hearing has to be on this, I would like to, and I don't want to surprise the chair, but I would like to have consideration for a motion to subpoena Mr. Lutnick for the hearing on the 17th.
+
+[35:49] Since Mr. Lutnick posted last night that he's in an LFG mood to come and meet with us, I'd like to eliminate the speculation among the press as to whether or not he will show up.
+
+[36:00] So I suspect that he would even be in support of this subpoena since he's excited to come before the subpoena. So before this hearing is over, I would appreciate if it's in order to go into a posture to where we can simply process this hearing and codify the commitment that he's made.
+
+[36:14] Mr. Tell us before we take on that issue, I'll say two things. Number one, we'll do this work first, and we'll have that before we leave today. Number two. Thank you, Mr. Chair. Mr. Lutnick has, Secretary Lutnick has agreed publicly to testify in open session.
+
+[36:30] I take him at his word, and I do not know that it's necessary, but I look forward to discussing it with the members. Yeah, Mr. Chair, and I did too, but for the fact that he reneged and then re-upped.
+
+[36:44] So I just want to codify this. I think it will eliminate all the speculation among the press. I'll take him at his word. I believe he's going to be here. So this should just be an administrative matter, and I would appreciate its consideration.
+
+Tim Scott, Chairman
+[36:54] Final point on this issue before we move back to Mr. Huang. I will simply say this, that the truth is the subpoena and the time that we have left in this year, he could ride that out without having to come before this committee.
+
+[37:09] That said, I look forward to taking up this issue before we finish the hearing today And with that said, let's get back to the main thing which is Nvidia. Mr. Huang And the issues of this day will deal with Secretary of Commerce BIS on the 17th The way this typically works is we get five minutes of questions per member and you all have been here for at least a couple years, and you know that my five minutes is actually five minutes.
+
+[37:36] Today, however, I'm going to give us six minutes for each question because we've taken a little longer than usual, so we're going to go with six minutes and give everyone a little more time to have an opportunity to answer your question.
+
+[37:49] I figured Mr. Huang took seven minutes for an opening statement, so all the members should have a little more time to ask your questions as well. I'll start us off. Ms. Huang, you said that you did not believe that Megaspeed was diverting chips to China, and I hope that the fact that you said you did not believe is that now there are some serious question marks on whether or not that is true.
+
+[38:15] It is apparent to most of us that it is true. Do you believe, whether it's Megaspeed or someone else, that chip smuggling is taking place?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[38:30] Regretfully, I do believe that computers are being smuggled with our chips in it. The important thing is to realize that the supply chain is very complicated. We sell chips to computer companies who assemble chips from our company, among other companies, which is then sold to data centers or clouds.
+
+[38:54] That supply chain is complicated and vast. Along the path, there are sources of leakages. It is my understanding now that even though we can fully comply with export control laws, it is important for us to partner with the U.S. government so that we can help the U.S. government achieve your goals, which is ultimately protecting our national security across the entire supply chain of many companies that all have to comply with export control laws.
+
+Tim Scott, Chairman
+[39:28] There are a number of... It's extremely complex. Thank you very much. Because we have six minutes each, I'm going to suggest that you be as quick on your answers as humanly possible. I will say this, that there are a number of members that look to my right, whether McCormick, Banks, Ricketts, who have export control legislation that should be a part of our National Defense Authorization Act, and I certainly hope that you will be as full-throated in your support of some of the legislation that you will see coming forward
+
+Speaker 8
+[39:56] soon.
+
+Tim Scott, Chairman
+[39:57] I will say, the The fact is that in June of 2025, NVIDIA changed the way it reported revenue coming from Singapore. When we think about the challenges of chip smuggling, we look at the Southeast Asia region.
+
+[40:14] And with the change in how revenue was reported, it could be a suggestion that some would take that as necessary information to digest as it relates to was, in fact, Singapore, Thailand, and parts of Southeast Asia the place where the greatest chip smuggling was actually happening.
+
+[40:39] It appears to many of us that that was the case. Can NVIDIA provide the committee with a complete accounting of revenue from and shipped to Singapore, Malaysian, and or other Southeast Asian countries and companies?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[40:58] My team would be delighted to work with you on that, sir, and we'll provide the information. But let me explain. First of all, we changed the reporting of Singapore billing and procurement entity because it was more helpful to the shareholders to understand where our chips were being shipped to rather than where the entity of the central entity of billing and procurement was done historically.
+
+[41:30] Singapore has been typically a place where many technology companies locate our entities for billing and procurement because of the beneficial tax treaties they've established with many countries in that area. However, we sell our chips to computer makers who then sell their computers to data centers and cloud service providers.
+
+[41:56] We felt that it was more informative to the shareholders to break it out based on where are we shipping the chips, who are we selling it to, and then finally, where would the computers end up in the regions.
+
+[42:10] But whatever information you are looking for, my team will be delighted to provide that,
+
+Speaker 9
+[42:14] sir.
+
+Tim Scott, Chairman
+[42:14] Thank you. In late 2025, the summer, Tim Teter called Undersecretary Kessler to ask whether BIS was involved in Singapore's detention of Alice Huang. Did you direct Mr. Teter to make the call or know anything about it beforehand?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[42:31] I had conversations with Tim Teter, Mr. Teter's Tim. He's my GC. During that time, Alice Huang was detained in Singapore after answering questions about her business. She called me to ask me whether I knew anything about it.
+
+[42:53] I called my GC to ask him whether he knew anything about it. I believe that he did contact Commerce Department and asked them, but after that, I don't recall exactly
+
+Speaker 10
+[43:05] what happened.
+
+Tim Scott, Chairman
+[43:07] Have you heard of any facts around Megaspeed as it relates to chip smuggling? Tell me what you know. and what you, well, you've got 30 seconds, so good news for you. But tell me what you know from your perspective.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[43:28] I do not believe Megaspeed diverted chips to China. However, all the recent media reports and the affiliated companies, we want to get to the bottom of it ourselves. We're learning about these Megaspeed affiliated companies in real time.
+
+[43:46] We have a large team of people studying it, and we will get to the bottom of it, and we will share what we learned with the U.S. government.
+
+Tim Scott, Chairman
+[43:54] And for the committee and for the public, one of the things that's so important around chip smuggling is that the thing that you and I disagree with on this topic, on whether or not China should have access to the most advanced chips in the world.
+
+[44:09] My answer is no. What we know about China is the history of China is that they first let you in, They second, copy your stuff. And they third, then replace you. This is their strategy that has never changed, nor will it ever change.
+
+[44:26] So giving them the most advanced chips, to me, is a mistake colossal.
+
+Speaker 11
+[44:31] Ranking member, here's six minutes and 28 seconds now available.
+
+Elizabeth Warren, Ranking Member
+[44:36] Thank you, Mr. Chairman. Mr. Huang, last year you told the public that NVIDIA chips are not being smuggled to China. In a Bloomberg interview in November 2025, you said that you, quote, chased down every single concern, close quote, and you told reporters in May 2025 that, quote, there's no evidence of any chip diversion.
+
+[44:43] You're under oath now, so tell me, were NVIDIA's chips in fact being diverted to China when you made those statements?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[45:15] At the time, the reports, the investigations that I knew of largely were related to Megaspeed. And as I've said before, and I still believe now, the investigations we did at the time, we did not believe Megaspeed diverted chips to China.
+
+[45:33] Now, there's a very important.
+
+Speaker 12
+[45:34] So wait a minute.
+
+Elizabeth Warren, Ranking Member
+[45:35] I just want to I know. want to focus in on this particular statement you made. And I'm really kind of wondering, are you the only CEO in the world who doesn't read front page stories about your own business?
+
+[45:48] Because when you made those statements, those rock-solid, absolute, no evidence of any chip diversion, it was already front-page news that NVIDIA's advanced chips were being funneled into China. Those chips were being smuggled into China, and there is no way that you didn't know that.
+
+[46:13] You lied to the public, and you lied to your investors. And I want to go deeper into that in this specific case. Megaspeed was one of your biggest customers, reportedly buying more than $4.6 billion in
+
+Speaker 13
+[46:28] NVIDIA chips.
+
+Elizabeth Warren, Ranking Member
+[46:29] Now, just two months ago, you insisted in a Bloomberg interview that there was no evidence of
+
+Speaker 14
+[46:37] chip smuggling.
+
+Elizabeth Warren, Ranking Member
+[46:38] You didn't say, I don't know, there's contradictory evidence, maybe yes, maybe no. We performed an internal investigation. This is what we think. No, that's not what you said. You said you'd, quote, studied all the deployments of our GPUs.
+
+[46:50] That means where they ended up. And you counted every one. You counted every one of those chips. So what I want to know now is when you made that statement two months ago, was that a lie?
+
+[47:06] Or if it was true, tell us right now, How many chips did NVIDIA sell to Megaspeed and which ones were deployed to China?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[47:20] It was not a lie. It is my belief that Megaspeed had not diverted chips to China.
+
+Elizabeth Warren, Ranking Member
+[47:28] I'm sorry. Let me just make sure I understand here. The point I'm making is a factual question. You did not say, I think that's the right answer. You stood in front of Bloomberg. You stood in front of the American public.
+
+[47:43] And you said, I counted every one of those chips, and I know where they went. You are under oath, I remind you. Was that a true statement?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[47:59] Megaspeed, we invested— Was
+
+Speaker 15
+[48:00] that
+
+Elizabeth Warren, Ranking Member
+[48:00] a true statement? There's just an easy yes or no here.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[48:04] I made statements that were truthful.
+
+Elizabeth Warren, Ranking Member
+[48:07] You think that was a true statement?
+
+Speaker 16
+[48:09] I made statements that were—
+
+Elizabeth Warren, Ranking Member
+[48:10] You are testifying today here under oath that you had counted every chip, knew where they went, and know for a fact that they didn't get diverted to China. You're testifying to that right now today under oath?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[48:26] In the context of that article, the statements I'm I made were- asking you
+
+Elizabeth Warren, Ranking Member
+[48:29] about your testimony today.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[48:32] In the context of your question, statement I'm making is truthful.
+
+Speaker 17
+[48:36] Yeah, look- We I'll sent teams- just say it again. You
+
+Elizabeth Warren, Ranking Member
+[48:40] didn't say we sold a lot of chips and maybe some of them ended up in China. You said, I know where they went. We sent- Let me ask you one more question. I want to know whether or not you lied to the United States government when you filled out the applications for approval to sell hundreds of thousands of your chips to customers in
+
+Speaker 18
+[48:58] China.
+
+Elizabeth Warren, Ranking Member
+[48:58] Now, you filled out multiple export license applications, and on those applications, did NVIDIA tell the Commerce Department that China's military has no motive, no reason to rely on diverted chips, statements that would make it more likely that that application to sell those chips would be approved.
+
+[49:20] Did you make those statements? We
+
+Jensen Huang, Witness, CEO of NVIDIA
+[49:26] said that it is unlikely that the Chinese military would depend on American technology just as American military would not rely on Chinese technology.
+
+Elizabeth Warren, Ranking Member
+[49:39] Mr. Huang, I will remind you that you are under oath. I will also remind you that this committee has access to those licenses and that we can vote to release them publicly. Would you like to clarify your answer perhaps to something a bit more accurate?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[49:58] Could you repeat your
+
+Speaker 19
+[49:59] question?
+
+Elizabeth Warren, Ranking Member
+[50:00] Yes. My question is, did NVIDIA, in its applications to be able to sell chips to China, tell the Commerce Department that China's military has no motive, no reason, to rely on diverted chips?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[50:18] I don't understand the question, and the reason for that—
+
+Elizabeth Warren, Ranking Member
+[50:20] I'm asking what's on the form.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[50:23] I don't understand the question, because it conflates with several things.
+
+Elizabeth Warren, Ranking Member
+[50:28] All I'm asking is what you put on the form. I'm just going to close by saying, look, your credibility is on the line here, and the facts seem clear. You've been selling some of our most sensitive technology to China and to companies tied to China's military for years.
+
+[50:44] You seem to have lied about it to the public, to the federal government, and to your investors, which, by the way, would violate a double handful of export control, criminal fraud, and securities laws.
+
+[50:56] And for years, you have claimed we don't need any new laws to regulate AI in your chips. We should just trust you to do the right thing. You obviously don't care about protecting the safety and security of the American people as long as you are making money.
+
+[51:14] If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law. Thank you, Mr. Chairman.
+
+Tim Scott, Chairman
+[51:25] Senator Crapo.
+
+Mike Crapo, Senator
+[51:26] Thank you, Mr. Chairman. Mr. Huang, you've testified, if I understand you correctly, that you do not believe that Megaspeed has smuggled or transferred your chips into China.
+
+Speaker 20
+[51:42] Is that accurate?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[51:44] We have done site visits and we did an investigation and we have found no evidence that the concerns were substantiated.
+
+Speaker 21
+[51:55] So you've also referenced today several
+
+Mike Crapo, Senator
+[51:59] times Megaspeed affiliate companies. Is your testimony that you don't, what is a Megaspeed affiliate company that you're referring to?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[52:11] We are learning about these affiliate companies that somehow are holding companies, maybe they're financial entities. I don't personally at this moment know all the details. We have a large team of people studying it.
+
+[52:22] We're learning about this relatively in real time, just as everybody else is. And we're studying it. And we will get to the bottom of this. I want to get to the bottom of this.
+
+[52:36] I will get to the bottom of this. And we're working with U.S. government, law enforcement, and we'll make sure that we continue to share information. But we will get to the bottom of this.
+
+Speaker 22
+[52:47] Is it fair to say that you acknowledge that that NVIDIA chips have been located illegally in China. Is that true?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[52:57] The instance that I know of is related to a system maker
+
+Speaker 23
+[53:03] who had
+
+Jensen Huang, Witness, CEO of NVIDIA
+[53:04] employees that worked to divert some computer systems with our chips in it to China. And we worked with law enforcement, and we helped law enforcement ultimately come to an indictment. When there are issues like this brought to our attention, we have a very capable team in legal and finance that works with law enforcement to chase it down.
+
+[53:31] The complexity, sir, is that NVIDIA sells chips and even though we comply fully with expert control, we sell it to computer companies and we require that they fully comply with expert control but then they sell those computers to data centers.
+
+[53:50] Some of them are just data centers, and some of them are cloud service providers. That supply chain is fairly large and complex, and the reason for that is because the world's computer industry is a few trillion dollars large.
+
+[54:06] What I've learned, sir, is that, and this is something I learned the last couple of years, that even though we focus on export control and even though we ensure that our, or we require that our customers, and we know our customers, and we require that they comply with export control, there are still leakages in this network.
+
+[54:29] There are several solutions for that, I believe, and it's still not complete. There are four pillars. One, every chip company has to absolutely comply with
+
+Speaker 24
+[54:40] export control.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[54:41] Two, we have to ensure our customers do. Number three, we created a new piece of technology called fleet intelligence that allows us to verify the identity and the location of our chip that are not located in our customers but our customers' customers.
+
+[54:43] And so we've now started to impose that on customers. Not all of them will accept it. Not all countries may be able to accept it, but we're doing our best to impose it. And then lastly, I believe we're one of the first chip companies to have established a global intelligence organization with expert and long-term intelligence community veterans who are now working at our company, monitoring the global supply chain, and working with the US government so that we can, in partnership, identify leakages so that we can bring the appropriate actions to bear.
+
+[55:32] This is very complicated, and it took me a couple of years, took our company a couple of years to realize that ultimately, the goals of a chip company is to fully comply with laws, fully comply with export control laws.
+
+[55:49] But one of the things that I'm starting to realize, and I've learned over a couple of years, and we've done many things to support it, is that the United States government would like our support and partnership to enforce national security.
+
+[56:01] These two goals are related but not fully overlapping. We, as the chip industry, the technology industry, have to develop additional capabilities so that we could be in support of the United States' mission of ensuring national security.
+
+Speaker 25
+[56:18] Well, thank you. The
+
+Mike Crapo, Senator
+[56:19] reason I let you go on with that long answer is because you actually were answering what was going to be my second question, which is, if I understand it, you believe it's the supply chain you've described, which is where the issue is in terms of these chips getting illegally out of the United States and into inappropriate hands in China, Singapore, or elsewhere.
+
+[56:41] And we need to have – you indicated in your opening testimony that you've created a strong compliance team. you're pursuing that at NVIDIA, that you have created a national security and export control division at NVIDIA.
+
+[56:55] And I assume that those are steps that you believe need to be taken so that you can accomplish what you believe NVIDIA's part of this solution is. Could you just, in the 20 seconds we have, tell me if I got that right and do we need to continue to focus on how to address smuggling and diversion as
+
+Jensen Huang, Witness, CEO of NVIDIA
+[57:19] we deal with companies like NVIDIA. Yes, sir. Your description is correct. What it basically says is that smuggling is a complex issue, and the United States government and the technology industry has to partner.
+
+[57:27] The leakages did not happen from NVIDIA shipping our chips that were diverted to China. It's somewhere down the road from our customers' customers' customer. And so even though the product has far left our company, we need to create technologies and monitors in partnership with the U.S. government so that we could support the U.S. government in achieving your goal of
+
+Speaker 26
+[57:58] national security. Thank you. My time is up.
+
+[58:04] Senator Reed. Thank you, Mr. Chairman. Mr. Huang, the American people believe with good reason that under
+
+Jack Reed, Senator
+[58:11] the Trump administration, the ultra-rich and well-connected are simply too big to be accountable. And you frankly embody that notion. You have not been forthright with your shareholders and the American people. You violated NVIDIA's code of conduct and hid it.
+
+[58:21] You lied about multiple affairs with customers and subordinates, including an alleged Chinese intelligence asset. You told Bloomberg News in November of 2025 that NVIDIA has investigated and, quote, found no chip diversion. We know that to be entirely false.
+
+[58:45] On February 25th, you personally certified that in NVIDIA's annual report that it did not contain any material misstatements or omissions to the best of your knowledge, and yet that report contained nothing about your own ongoing affairs.
+
+[59:00] Information is obviously material to your shareholders, and which you obviously knew. On Tuesday, you told Congress that you did not know if Chinese intelligence is interested in cutting edge technologies like Nvidia chips, and you directly contradict that statement in today's testimony.
+
+[59:15] You have proven over and over again that you cannot be trusted to tell the truth, that your only priority is Nvidia's profits and U.S. national security be damned. It seems you believe you are above the law, above Congress, and the President seems to concur with you because you avoid all accountability under Donald Trump.
+
+[59:33] No working-class American or small business would so brazenly flout the law and get this kind of treatment. It is not fair. It's capitalism and cronyism. And let me begin with a very straightforward question.
+
+[59:49] NVIDIA spokesman John Rizzo on October 29th provided the following statement of the New York Times, quote, Johnson's interactions with Ms. Huang are not unusual or unexpected. Is that a true statement?
+
+Speaker 27
+[60:08] I did
+
+Jensen Huang, Witness, CEO of NVIDIA
+[60:08] not share my...
+
+Speaker 28
+[60:12] Ah, is that a... I
+
+Jensen Huang, Witness, CEO of NVIDIA
+[60:15] did not share that I had sex with Alice. So
+
+Jack Reed, Senator
+[60:22] you deliberately misled your own representative who went to the public to make a statement on behalf of your company and your shareholders. You deliberately misrepresented that.
+
+Speaker 29
+[60:32] I did
+
+Jensen Huang, Witness, CEO of NVIDIA
+[60:32] not share information about my sex with Alice.
+
+Jack Reed, Senator
+[60:36] Well, so effectively, he went up and made a false statement. And you knew about it. You didn't correct it after the fact. You tried to get by by miscorrection. You indicated in your opening statement that you never received a defensive briefing from the federal government, even after the president was alerted to the allegations against Alice Huang.
+
+[61:03] Now during your numerous conferences and discussions with the president, did he ever bring up the allegations against Ms. Huang?
+
+Speaker 30
+[61:12] No, sir.
+
+Jack Reed, Senator
+[61:14] Well, do you believe that he failed you and the American people by withholding very highly sensitive information, which you imply in your statement, if you had received, you would have taken steps to terminate the relationship or do other things.
+
+[61:28] Did he fail us?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[61:30] I don't know, sir. However, I don't believe she is a Chinese intelligence asset.
+
+Jack Reed, Senator
+[61:38] Well, the Secretary of State seemed to believe she was a Chinese intelligence asset, many people. But even if she was not a Chinese intelligence asset, shouldn't you have received that information, as you pointed out in your statement, your federal defensive briefing?
+
+[61:54] just so you could be aware. Why did you raise the defensive briefing in open statement?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[61:59] Because I didn't receive one, sir.
+
+Speaker 31
+[62:01] Yes, but the President of the United States, you
+
+Jack Reed, Senator
+[62:03] talked to on a frequent basis, knew exactly what would have been in that defensive briefing, and you cannot recall any mention between the President. Do you ever have any conversation with the President about Ms. Huang?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[62:17] Not until it came to light, sir.
+
+Jack Reed, Senator
+[62:19] Well, the President certainly knew all about it before it came to light, But he didn't share it with you. And as a wrote, you seem to be at least implicitly suggesting you should have been told by someone in the federal government, and in this case, the president.
+
+[62:35] Now, during your May 2025 earnings call, you criticized export rules restricting NVIDIA sales to China for costing NVIDIA a multibillion-dollar write-off on inventory that cannot be sold or
+
+Speaker 32
+[62:49] repurposed.
+
+Jack Reed, Senator
+[62:50] Last month, the Treasury Department and the National Security Council crafted new interim rules. Will these new rules substantially impact NVIDIA's profitability?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[63:03] I barely heard that, sir.
+
+Speaker 33
+[63:05] May I ask you to?
+
+Jack Reed, Senator
+[63:07] Okay, fine. There are new rules with respect to export controls. You criticize highly the rules in the Biden administration. Will the rules in the Trump administration have the same effect, multi-billion dollar write-off and inventory that can't be sold?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[63:25] The inventory write-off that we had was because the export control banned H-20 abruptly. When it bans, and our supply chain is nine months old, sir, nine months long.
+
+Speaker 34
+[63:37] Excuse me. This
+
+Jack Reed, Senator
+[63:40] is a somewhat abrupt new rule. It seemed to descend immediately after all this controversy.
+
+Speaker 35
+[63:46] I
+
+Jensen Huang, Witness, CEO of NVIDIA
+[63:47] was about to explain, sir. H20 was built only for China. And so when the supply chain is nine months old and we learn of a new rule that happens abruptly, then all of the work, what's called WIP, the work in process has to be scrapped.
+
+Jack Reed, Senator
+[64:07] And that's not going to happen now?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[64:09] This time it's different because we're not selling chips that are only for China. Most of the chips that we have today are fungible across different customers.
+
+Speaker 36
+[64:19] Final question.
+
+Jack Reed, Senator
+[64:21] And a short answer.
+
+Speaker 37
+[64:22] Short answer.
+
+Jack Reed, Senator
+[64:24] In your conversations, your multiple conversations with the president, did you indicate to him or did he respond to you that he would make money on NVIDIA's profitability? And that was a consideration both you and he understood.
+
+Speaker 38
+[64:40] Absolutely not, sir.
+
+[64:43] Senator Rounds.
+
+Mike Rounds, Senator
+[64:44] Thank you, Mr. Chairman. Mr. Chairman, I would ask unanimous consent to enter into the record of November 17th of 2026 joint statement from the U.S. Department of Commerce and the U.S. Department of Justice updating the public on the Megaspeed investigation, if I could, Mr. Chairman.
+
+Tim Scott, Chairman
+[65:01] Without objection.
+
+Mike Rounds, Senator
+[65:02] Let the record show that in May of 2025, the Department of Commerce investigators requested records from NVIDIA concerning direct or indirect sales of Megaspeed, and in June of 2025, NVIDIA placed Megaspeed on its no-sell list.
+
+[65:18] Mr. Huang, when were you first made aware of this investigation into Megaspeed?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[65:26] I don't recall, but it was sometime in 2024.
+
+Mike Rounds, Senator
+[65:30] Is it fair to assume that you would have been promptly informed by an investigatory records request from the Department of Commerce by an individual employed by or associated with your company, NVIDIA?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[65:43] I would think so, sir.
+
+Mike Rounds, Senator
+[65:44] Yeah. At the time, what was your understanding of why the Department of Commerce investigators were looking into the Megaspeed sales records back in May of 2025?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[66:03] My recollection would be that the investigation would be related to our own investigation, which is whether Megaspeed conducted chip diversion. And we had sent people to Malaysia, to their data centers, and did site visits.
+
+[66:21] And our teams came back and reported that there was no evidence that the claims were substantiated.
+
+Speaker 39
+[66:27] So
+
+Mike Rounds, Senator
+[66:28] when were you first aware that Megaspeed may have been diverting advanced chips to China?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[66:47] I would be guessing, sir, but it would be around 2025 timeframe during all of those investigations.
+
+Speaker 40
+[66:54] Well, because your
+
+Mike Rounds, Senator
+[66:55] company put them on the no sell list in June of 2025. Would that be correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[67:03] That's quite some time later, sir. And my recollection, that was quite some time later, because at this point we were doing frequent site visits. They have quite a few data centers, and we can see that they're all operating, but we want to visit all the data centers, and we would like to investigate all of the boxes.
+
+[67:23] Because when we ship chips to computer makers, and then they they ship
+
+Mike Rounds, Senator
+[67:31] well let me just be clear so we're talking about the same thing here your company put them on the no sell list I'm
+
+Speaker 41
+[67:39] about to explain you know 2025
+
+Jensen Huang, Witness, CEO of NVIDIA
+[67:40] yes sir I'm about to explain that so when we ship ships to the computer makers and the computer makers ship the computers to mega speeds data center sometimes they're still in boxes waiting to be deployed, waiting to be stood up into these racks, connected into networking and turned on.
+
+[67:59] That takes quite some time. It's quite a rigorous process. And so we went to all the sites. We tried to visit as many sites as we can, and we're continuously doing so. At some point, they felt that they did not, we got the impression they did not want us to look at some of the boxes for
+
+Speaker 42
+[68:17] whatever reason.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[68:18] So when Tim Teter learned about that, he put them on no ship list.
+
+Speaker 43
+[68:25] And I learned about that later.
+
+Mike Rounds, Senator
+[68:28] So did Tim then tell you at some point, because it seems that NVIDIA had already made a determination not to sell to Megaspeed at that time in June of 25. at that point that I'm assuming that you were made aware sometime in that time period that they were no longer going to be receiving chips from your company I
+
+Jensen Huang, Witness, CEO of NVIDIA
+[68:50] learned sometimes after I don't
+
+Speaker 44
+[68:52] remember I
+
+Jensen Huang, Witness, CEO of NVIDIA
+[68:52] don't recall when
+
+Mike Rounds, Senator
+[68:53] I learned do you recall how you were made aware through a
+
+Jensen Huang, Witness, CEO of NVIDIA
+[68:57] conversation with Tim sir
+
+Mike Rounds, Senator
+[68:58] okay do you recall why Megaspeed was put on the no sell list then
+
+Speaker 45
+[69:08] What was the explanation? It was my understanding that
+
+Jensen Huang, Witness, CEO of NVIDIA
+[69:12] we sent people to their data centers, and in one particular case, they did not want us to investigate the boxes. We don't really know still why the reason, but whatever the reason, Tim put them on no sell.
+
+Speaker 46
+[69:29] sell.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[69:30] Now, there are many reasons we put customers on no sell. And so, and there are customers on no cell, no ship at some point inside the company.
+
+Speaker 47
+[69:40] Here's the reason for my question. You're
+
+Mike Rounds, Senator
+[69:42] familiar with the Bureau of Industry and Securities, or BIS's Know Your Customer
+
+Speaker 48
+[69:46] Guidance.
+
+Mike Rounds, Senator
+[69:47] I have a copy of it for the record if I could, Mr. Chairman. This is, it's a series of things that, it's Know Your Customer, and it's a whole series of items that come in and they update it regularly about what each company has to know or what they should be aware of in terms of what's being used with their products and whether or not they've been diverted or not.
+
+[70:03] Clearly, Tim, as your counsel, had been working on this. So I'm presuming that it was perhaps because of an attempt to comply with the know your customer portion that you would have done this investigation at that time.
+
+[70:19] Is that a fair statement?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[70:23] It may be, sir. First of all, I just want to clarify that Tim supervises, along with other leaders in the company, a fairly large team in compliance. He just happens to, in the area of expert control, he is my direct contact.
+
+[70:39] In this particular case, my only recollection is that Megaspeed was unwilling to let us investigate the process. One
+
+Mike Rounds, Senator
+[70:49] more question for you, and then I'll be done, Mr. Chairman, and this is it. it looks like you had awareness that there was a problem with Megaspeed. But what I'm curious about is when was BIS or Commerce ever made aware of the concerns that your company had expressed and had already stopped selling?
+
+[71:09] Because it doesn't appear that they were ever put on the no list by Commerce for about 18 months.
+
+Speaker 49
+[71:17] I don't know the details of that, sir.
+
+Tim Scott, Chairman
+[71:19] Senator Warner. Could
+
+Mark Warner, Senator
+[71:20] you find out for us?
+
+Speaker 50
+[71:22] when you notified Commerce of that, if you did? Yes, sir. Thank
+
+Mark Warner, Senator
+[71:26] you, Mr. Chairman. Mr. Huang, it's good to see you. One of the things I would say is, you know, in your opening statement, I will acknowledge you built a remarkably successful American company. Would you agree, and I don't want to, I'm not gonna, I'm gonna cut you off fairly regularly.
+
+[71:38] I don't need, having been in the business for 20 years, I don't need a primer on how AI works or chips work. So if you'll go along with me on that and answer my questions quickly, I'd appreciate it.
+
+[71:47] You would agree that being CEO, the buck stops with you.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[71:54] I have the guidance and I
+
+Speaker 51
+[71:55] rely on many people, but ultimately...
+
+Mark Warner, Senator
+[71:57] Yes, and again, Jensen, I've seen many times your presentations. You are the king of AI. You make very clear you had a unique 60 direct reports because you wanted to know everything that was going on in NVIDIA all the time.
+
+[72:16] It's a remarkable record, but that all indicated that everything ends with you. As a matter of fact, the market clearly reflected that when you were removed. One of the things that struck me in your statement this morning is you remove from your statement from House testimony on a couple of days earlier that NVIDIA complied with all U.S. export controls.
+
+[72:38] You left that out today. Are you now willing to acknowledge that NVIDIA had violated those laws?
+
+Speaker 52
+[72:46] No, sir. Why did you take the sentence out then?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[72:49] I used, because I was given two opportunities to give opening statements, I thought it was a good opportunity to add more content. And so, and still.
+
+Mark Warner, Senator
+[72:59] I'm not going to let you filibuster your opening statement. And the House said, you specifically said NVIDIA complied with all U.S. expert control laws. It is more than passing fancy that was admitted and omitted from today.
+
+[73:12] Let's move on. When you first learned that the president was advocating for your reinstatement as CEO?
+
+Speaker 53
+[73:21] Wasn't that long ago. So how long?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[73:23] On TV, he said that he would be supportive of me coming back. Did you speak
+
+Mark Warner, Senator
+[73:26] directly with anyone in the administration, including the president, during those, I believe, 11 days that you were not CEO?
+
+Speaker 54
+[73:35] Yes, sir. Who did you speak with?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[73:36] I spoke to Vice President Vance, and I spoke to the president. The president called me to ask me about my family and also to
+
+Speaker 55
+[73:46] tell me. How many times did the president talk to you about reinstatement?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[73:49] During that time, during that couple of weeks, he called me twice. The first time he asked by my family, made sure that I was okay, and he said that he would be delighted if I would come back.
+
+[74:01] And the vice
+
+Mark Warner, Senator
+[74:02] president had one call, all right?
+
+Speaker 56
+[74:03] I had one
+
+Jensen Huang, Witness, CEO of NVIDIA
+[74:04] call with the vice president, sir. Nobody
+
+Mark Warner, Senator
+[74:05] else in the administration?
+
+Speaker 57
+[74:07] Not that I recall, sir. Did
+
+Mark Warner, Senator
+[74:08] any of your 60 direct reports, including your counsel, Mr. Teter,
+
+Speaker 58
+[74:14] have conversations with folks inside the administration? I don't believe so, sir. You don't believe so? I don't believe so, sir.
+
+Mark Warner, Senator
+[74:23] Did any, one of the things that the president, I think, remarkably said- Or
+
+Speaker 59
+[74:29] at least not to my knowledge.
+
+Mark Warner, Senator
+[74:30] One of the things the president remarkably said and seemed to give comments to the board, well, don't worry, everything's in the clear. Are you or your team aware that there are still ongoing Justice Department investigations into Ms. Huang and Megaspeed?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[74:47] Not to my knowledge sir. I understand that there are overall investigations into Megaspeed. I am not privy to the investigations. But, you
+
+Mark Warner, Senator
+[75:01] know, usually in our system an investigation is completed before somebody can give you a clean bill of health and I do hope Mr. President we can get some clarification from the president or folks in his administration.
+
+[75:12] Did in any of the conversations you had with the president or the vice president, did they give you Any offers of assistance during these hearings or investigations going forward?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[75:27] Not related to hearings, sir.
+
+Speaker 60
+[75:29] But in terms of the investigations?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[75:32] Vice President Vance called me and he offered, if it was helpful to our board of directors, that they could have access to the administration and the administration be willing to provide assurances that my return as the CEO of NVIDIA would not pose a national security risk and that the Justice Department felt that there's no evidence of me
+
+Speaker 61
+[75:58] doing unloved. Even though there were on investigations.
+
+Mark Warner, Senator
+[76:00] I think you're probably aware of this in many conversations with the president. I still remember one of the times you were on TV and he called you directly on TV live. You must have been aware that the president and his family, his son, Secretary Lutnick, and I believe parts of his family were all major believers in your company and investors in your company?
+
+Speaker 62
+[76:20] I did not, sir.
+
+Mark Warner, Senator
+[76:23] Through all of these conversations with the president, the president never acknowledged that, gosh, Jensen, I believe so much in you. I'm investing with you.
+
+Speaker 63
+[76:35] I believe in your company.
+
+Mark Warner, Senator
+[76:36] I put my own capital behind you. He never mentioned that.
+
+Speaker 64
+[76:40] Not one time, sir.
+
+Mark Warner, Senator
+[76:43] Did Secretary Lutnick or any of his family ever mention that they were investors?
+
+Speaker 65
+[76:47] Never, sir.
+
+Mark Warner, Senator
+[76:50] So when we saw a remarkable recovery in the stock market when you reinstated, you had no idea that there would be a possible personal gain to senior administration officials?
+
+Speaker 66
+[77:03] No, sir.
+
+Mark Warner, Senator
+[77:06] Now, we've got to understand how this, at least has an appearance of conflicts of interest. Now do you believe in light of the president's unprecedented intervention in a corporate decision making, something that as a former CEO myself, I find outstandingly outrageous frankly, all against basic rule of law and American free markets.
+
+[77:22] Do you believe the president expects anything from you in return in light of his unprecedented interference in getting you reinstated?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[77:42] No, sir. I believe the president believes that I am good for NVIDIA and NVIDIA is good for the industry. and he is, I believe he's proud of our company. He's proud that NVIDIA is an American company, that we're a
+
+Speaker 67
+[77:55] successful company.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[77:57] I believe he's proud that NVIDIA is leading the world in
+
+Speaker 68
+[78:00] computing technology.
+
+Mark Warner, Senator
+[78:01] We're proud of NVIDIA's success,
+
+Speaker 69
+[78:03] but
+
+Mark Warner, Senator
+[78:03] there are extraordinary concerns I have with
+
+[78:07] some of your recent behavior.
+
+Speaker 70
+[78:08] Senator Tillis.
+
+Thom Tillis, Senator
+[78:10] Thank you, Mr. Chair. Before my time starts, may I make another parliamentary inquiry? If you must.
+
+Speaker 71
+[78:16] Yeah.
+
+Thom Tillis, Senator
+[78:17] Yeah, and some people may do that for the purposes of filibustering. I simply want to make sure I've got the process right and the posture going forward. We are trying to vet the language.
+
+[78:26] I know it could have come as a surprise to some on the subpoena. But I was just kind of curious if we could get a read from staff when the appropriate time, posture, whether or not we should take a break so that the members could consider it, and whether or not it's the intent of the chair to potentially entertain a vote before this committee ends on the subpoenas that will be circulated and vetted with the members.
+
+Speaker 72
+[78:54] You can take a break after I finish. I'll say this. We have a votes series starting around 1145, so there will be a natural opportunity for us to coalesce, make decisions as we walk and talk on the way to and from votes.
+
+[78:58] We will not take a recess. We're going to continue through it all. But we'll get you some answers here.
+
+Thom Tillis, Senator
+[79:15] Thank you, Mr. Chair. Mr. Huang, thank you for coming before the committee. In some respects, I've been tracking your career because it reminds me of Dr. Wang. I worked at Wang Laboratories back in the 80s and worked in R&D and technology, a midget compared to the giant that you all have created.
+
+[79:37] And you should be proud of that. I have to say I feel for your family for what they're going through. and I hope they make it. You made a mistake, you have to pay for it.
+
+[79:45] They're an unfortunate collateral damage. You've made a couple of points that
+
+Speaker 73
+[79:53] I think are pretty important and
+
+Thom Tillis, Senator
+[79:54] I think it would be helpful to submit to the record the nature of the complex supply chains exactly what you've said. I think there are some people who think that boxes of chips just went to mega speed and then were handed out like playing cards.
+
+[80:06] We all know that's not the case. And we also know that some of these devices that were ultimately laundered through have found their way into the data center or clouds and could be enabled for nefarious purposes, depending upon where those data centers and clouds are.
+
+[80:21] I think you would do yourself justice by making sure the members clearly understand all those intricacies for the purposes of going forward. The reason that's important is it will lay the groundwork for the sort of tracking that we're going to need going forward.
+
+[80:39] I could even imagine blockchain being used on a high-end basis to track every single instance of where these chips are so that we have a better handle on it going forward. And I hope the next Congress, which is likely to pass regulation on this, is sensitive to that.
+
+[80:58] Otherwise, this crisis could potentially create the same sorts of
+
+Speaker 74
+[81:03] obstacles that
+
+Thom Tillis, Senator
+[81:05] Dodd-Frank did by overreaching. And I hope that we don't have to have, and I know some of my colleagues on the other side of the aisle will disagree with that, spend years clawing back an overreach that created a competitive
+
+Speaker 75
+[81:15] disadvantage for
+
+Thom Tillis, Senator
+[81:17] some of the banking systems because of the Dodd-Frank overreach. Now, I'm going to ask a different beginning question because this is really concerning me. This week we've talked about how AI, Anthropic is one of the first among them, who have talked about the instances of AI now that are likely going to be able to accelerate and completely disintermediate the current cryptology that we have now.
+
+[81:46] Clearly they're going to do that with these technologies. What should the American people know about the fact that they have been successfully smuggled, that the marriage of these chips being available in one form or another and this technology that could potentially disrupt financial networks globally, while we're dealing with this horrible incident here, What should the American people know about the grave risks that exist out there now if we also don't focus on that main thing in the coming weeks and months?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[82:22] Thank you, sir. One of the most important things to realize about artificial intelligence is not just the existence of the chip. It's about the existence of a very large scale AI supercomputer. That's the reason why the AI frontier companies, that's the reason why these CSPs are talking about such giant installations of computing.
+
+[82:46] Artificial intelligence is effective not just by the existence of a chip that does computation and math, it is effective when the large scale of computing is put to bear. United States, United States.
+
+Thom Tillis, Senator
+[82:58] I appreciate, I know, I actually believe there's probably a white paper or there should be out there if we could get it submitted for the record. It's similar to the supply chain that I'd referred to and chain of custody sort of regulatory framework that I think this body should consider.
+
+[83:14] We need to understand the imminent threat right now, somewhat enabled by having this computing capability that exists today in the hands of malign actors. China, who recently welcomed the president with great fanfare, I think, in Beijing.
+
+[83:30] I got a question on corporate governance, though, and you're not going to have time to answer it here, so I think it would be helpful to submit it to the record. I don't get how a board – I've never served on a board, but I've worked in a profession that has dealt with boards, that dealt with boards for about 20 years.
+
+[83:45] And I don't get the corporate governance. I need to understand what made a board decide to have you step down in a very visible decision and then decide to have you come back. The only rational basis for that would be that all of the reasons that they voted to remove you from the board have been somehow reversed.
+
+[84:11] The decision's been reversed. So if the facts that led to your removal are no longer relevant, and now you're back on as CEO, I think it's going to be very helpful to have everybody explain the rational basis.
+
+[84:29] Now, I personally once suspect that it was a board's dilemma or what I describe as the CEO's dilemma, right? You have people from the administration call and say, we want this guy back, right?
+
+[84:43] One board could say my fiduciary responsibility is to say no because Mr. Huang made some personal
+
+Speaker 76
+[84:48] judgment errors.
+
+Thom Tillis, Senator
+[84:51] And I would, you know, that's the easy one. But the reality is if they didn't bring you back, they may also not be performing their fiduciary responsibility to the shareholders because they think there may be consequences from the administration.
+
+[84:53] So I'd like, and we will submit for the record, questions about that period of time between the decision to go and the decision to come back and the facts related to it. Thank you, Mr. Chair.
+
+[85:14] I yield one second.
+
+Tim Scott, Chairman
+[85:17] First time in history here. Senator Van Hollen.
+
+Chris Van Hollen, Senator
+[85:21] Thank you, Mr. Chairman. Mr. Huang, I want to start with your relationship with President Trump. Last year, you attended a fundraising dinner with the president at Mar-a-Lago that reportedly cost $1 million per plate.
+
+[85:35] NVIDIA also donated $25 million to the president's ballroom project. You don't deny any of that, do you?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[85:43] I was in Mar-a-Lago. I was in Florida receiving the Edison's Award, and I was invited to dinner because he heard I was in Florida, and I did not pay a million dollars for dinner, sir.
+
+Chris Van Hollen, Senator
+[85:53] Did you contribute a million dollars to the inaugural fund, NVIDIA?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[85:56] I believe we did, but I didn't pay a million dollars for dinner, sir.
+
+Chris Van Hollen, Senator
+[86:00] And when your actions at Megaspeed contributed to your leaving your job, it was President Trump who came to your rescue. And I do believe that the heart of this case is that your cozy, backscratching relationship with the president has compromised the national security of the American people.
+
+[86:19] I want to turn to your relationship with Alice Huang and Megaspeed and its affiliates, because Megaspeed saw an incredible rise. In 2023, the year Alice Huang took control, Megaspeed was an obscure offshoot of a Chinese gaming company.
+
+[86:35] But thanks to its relationship with NVIDIA, it just took off. And it happened to take off shortly after the Biden administration issued rules in October 2023 that prevented U.S. companies from selling chips to any company that was owned or controlled by the government of China.
+
+[86:56] And after that relationship between NVIDIA and Megaspeed started, you saw Megaspeed import at least $4.6 billion in NVIDIA hardware, according to Bloomberg. Mr. Huang, when did your sexual relationship with Alice Huang begin, and when did it end?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[87:18] In late, second half of 24, late 24, and I believe late 25 or early 25. Excuse me, early 26, something like that.
+
+Chris Van Hollen, Senator
+[87:31] Are you aware of the fact that Alice Huang has attributed her access to NVIDIA chips to her relationships at the company? According to a tech publication, the information she told colleagues and customers that she could always get supplies of your chips, citing her close relationship with folks at NVIDIA.
+
+[87:52] Are you aware of
+
+Speaker 77
+[87:52] that?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[87:54] I've heard of it, but obviously it's her boasting, and it's just not true.
+
+Chris Van Hollen, Senator
+[87:59] Well, she did clearly have a close relationship with you, did she not? I mean, that's true, is it not?
+
+Speaker 78
+[88:06] At the
+
+Jensen Huang, Witness, CEO of NVIDIA
+[88:06] time she made those comments, I believe we were not.
+
+Speaker 79
+[88:12] Okay.
+
+Chris Van Hollen, Senator
+[88:13] Mr. Huang, you said in October this year that your interactions with Ms. Huang were, quote, normal and not unusual, unquote. Is that your testimony today?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[88:23] I did not share I had sex with Alice.
+
+Chris Van Hollen, Senator
+[88:30] You would agree that a sexual relationship with a big recipient of immediate ships is not normal. Would you agree with that?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[88:39] The business relationship was managed by my business team. I can assure you that was clearly the case the entire
+
+Speaker 80
+[88:46] time. But
+
+Chris Van Hollen, Senator
+[88:47] Mr. Huang, if I could, you just testified today that when Alice Huang got in trouble with Singapore authorities, she called you. Didn't you say that earlier in your testimony today?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[89:02] She called me because she wondered why she was being held, even though she had
+
+Speaker 81
+[89:07] answered all the So
+
+Chris Van Hollen, Senator
+[89:08] questions. she obviously had a special relationship with you when you can call up the CEO of NVIDIA and ask about the situation. And what appears to have happened is that that relationship did lead to this very cozy relationship between NVIDIA and Megaspeed and its affiliates.
+
+[89:26] I want to ask you this. There's been a huge demand for NVIDIA chips, right? At the time you were selling to Megaspeed, American companies were demanding more chips. In fact, and you said this morning in your testimony, we should sell to American companies first.
+
+[89:44] We want America to be up front. So why did NVIDIA choose to sell these chips to Megaspeed and its affiliates when you had all these American companies wanting the same chips? JOHN TULENKOVICH.
+
+Speaker 82
+[89:58] JOHN TULENKOVICH.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[90:00] a large part of the world's computing market. It doesn't represent 100% of the world's computing market.
+
+Chris Van Hollen, Senator
+[90:06] Mr. Huang, I understand that. You said earlier, and I agreed with you, that America should be leading when it comes to AI. And my question to you is, when you had all these American companies clamoring for your chips, why wouldn't you sell to them?
+
+[90:21] And why would you sell to Megaspeed and its affiliates instead? And I think the lesson here is pretty clear. Again, mega speed had a special relationship with you. Let me just pick up on something that Senator Warren and others have mentioned, that just in October you said you studied all of mega speed's deployments of our GPUs and counted every single one.
+
+[90:46] And I want to make sure I understand your answer today, because I understand you to say that you looked into mega speed and whether or not it transferred high-end chips to China. We also know now from reporting that China has received the Blackwell chips.
+
+[91:04] So is it your testimony today that you do not believe that Megaspeed or any of its affiliates transferred any chips, including Blackwell chips, to China, to companies in China? Is that your testimony
+
+Speaker 83
+[91:19] today? In our
+
+Jensen Huang, Witness, CEO of NVIDIA
+[91:21] investigation through site visits, we correlate the inventory of what is in the data center versus what we shipped. Based on our investigation, we have found no evidence that the claims were substantiated.
+
+Chris Van Hollen, Senator
+[91:37] Just if I could, Mr. Huang, have you looked at all the affiliates here too? I mean, you have Megaspeed, then you have all these affiliates. Have you looked at all of those and made the determination that none of them transferred Blackwell or other chips to
+
+Speaker 84
+[91:48] China?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[91:49] We are learning about the affiliates through media reports, just as you are. And we are going to get to the bottom of this. We don't know all of them today. We don't know if existence is true or the relationship today.
+
+[92:00] But we are going to get to the bottom of this. With respect to the black well in China, we're going to look into it. We're going to work with law enforcement. We're going to find a way to understand more about it.
+
+[92:13] But at the moment, I don't think we have any conclusions we can make. But as soon as we do and we chase this to the ground, we'll share information with you.
+
+Speaker 85
+[92:21] Senator Kennedy. It is very clear that Thank supply chain is extremely complicated. Mr. Chairman, if I could just say I do think NVIDIA has an obligation to look at the affiliates of a company that they put on the no-sell list.
+
+Tim Scott, Chairman
+[92:33] Senator Kennedy.
+
+John Kennedy, Senator
+[92:41] Mr. Huang, I'm trying to understand you. You've built an extraordinary company, and it's an American company, and I'm very proud of that. But I woke up this morning to television coverage of you joking about this entire mess with some of your AI colleagues last night.
+
+[93:09] Does this amuse you?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[93:16] I do not understand. I don't know what you're referring. That is just not true.
+
+Speaker 86
+[93:22] Yes, it is.
+
+John Kennedy, Senator
+[93:24] Now, your PR staff can show you the TV clips. I'm not interested in your moral probity. we all know people who have cheated on their spouses like a rabbit on spring break but I got to ask you about this did you have a sexual affair with a senior employee at your company
+
+Jensen Huang, Witness, CEO of NVIDIA
+[94:06] yes sir I did
+
+John Kennedy, Senator
+[94:08] now you're still employed in fact you're the ceo at nvidia and she's not with the company anymore do you think that's fair
+
+Speaker 87
+[94:18] uh
+
+Jensen Huang, Witness, CEO of NVIDIA
+[94:23] her status hasn't changed sir and but it doesn't change the
+
+John Kennedy, Senator
+[94:28] fact she's at work today
+
+Jensen Huang, Witness, CEO of NVIDIA
+[94:30] I don't know where she is today, but she is still employed. I feel terribly about She said
+
+Speaker 88
+[94:37] it. take leave, hasn't she?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[94:39] I don't know, sir.
+
+Speaker 89
+[94:41] First of all, a comment that I made, I just want to make sure that I make one comment. I made a code of conduct violation. It's the reason why I submitted my resignation.
+
+John Kennedy, Senator
+[94:51] You and I both know that she's no longer with the company. And I'm just suggesting to you that that's not fair. And I don't think NVIDIA wants to be known as Me Too for everybody except for NVIDIA.
+
+Speaker 90
+[95:08] That's all.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[95:08] I violated the code of conduct. I took it very seriously. I submitted my resignation. The board did not ask me to leave. I submitted
+
+Speaker 91
+[95:16] my resignation because of that.
+
+John Kennedy, Senator
+[95:18] Let me ask you this. We have an attractive Chinese businesswoman, 20 years your junior, who's buying billions of dollars worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips.
+
+[95:57] She's using that technology to run a data center or data centers whose main customers were Chinese companies listed as military, as Chinese military companies by the Department of Defense. And on top of that, she wants to have sex with you.
+
+[96:23] That didn't raise any red flags?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[96:29] No red flags from our work with Megaspeed was
+
+Speaker 92
+[96:33] ever raised to you, sir.
+
+John Kennedy, Senator
+[96:34] Are you aware that the Communist Party of China has a very sophisticated intelligence service?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[96:43] I have learned about the MSS.
+
+John Kennedy, Senator
+[96:45] And certainly you must be aware that you, as head of the leading chip making company or chip design company, perhaps in all of human history, would be a prime target.
+
+Speaker 93
+[97:02] Isn't that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[97:04] Sir, I've been going to China for 25 years and we started as a video game company.
+
+John Kennedy, Senator
+[97:08] That didn't raise.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[97:10] And over time, over time, it is clear to me that. and it's clear to me now that NVIDIA is an important company. We are clearly a company that also is involved in geopolitics
+
+John Kennedy, Senator
+[97:26] today. I understand all that.
+
+Speaker 94
+[97:27] I should
+
+John Kennedy, Senator
+[97:28] have been more careful. You're using my time, Mr. Huang. I've seen this vampire movie before, and you probably have too. And were you aware that the Chinese intelligence services sometimes use intermediaries? They don't just send somebody to talk to you, and they say, I want to be your best friend.
+
+[97:54] I'm a Chinese spy. It doesn't work that way, does it? And none of this raised a red flag.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[98:03] I did not believe she was a spy. It did not raise a red flag.
+
+John Kennedy, Senator
+[98:08] Did you have your security services?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[98:10] Clearly, I should
+
+John Kennedy, Senator
+[98:11] have been more careful. Did you have your security services better?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[98:17] I don't know if anybody vetted her,
+
+Speaker 95
+[98:19] sir. You
+
+John Kennedy, Senator
+[98:20] want us to believe you're this naive? I don't mean any disrespect, but do you think Elvis is still alive?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[98:31] When I started going to China 25 years ago and video was building video
+
+Speaker 96
+[98:34] game chips, my habits did not Do you think
+
+John Kennedy, Senator
+[98:37] change and it should have. you can land on the sun if you go at night?
+
+Speaker 97
+[98:43] Honestly.
+
+John Kennedy, Senator
+[98:45] Did you pick up the phone and call Secretary Lutnick, with whom you're friends, and say, do you know anything about mega speed? Did you do that?
+
+Speaker 98
+[99:03] What was your question, sir?
+
+John Kennedy, Senator
+[99:05] Oh, I think you heard my question.
+
+Speaker 99
+[99:09] I just, I don't understand.
+
+John Kennedy, Senator
+[99:13] And on top of this, I'm almost done, Mr. You Chairman. let Tillis go on. Forever. Last question.
+
+Speaker 100
+[99:22] It only felt like forever. And
+
+John Kennedy, Senator
+[99:24] on top of this, you gave Ms. Huang, Alice Huang, unsupervised access to your phone and to your computer, didn't you?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[99:37] I did not, sir. However, I needed to be more careful. it is the exact reason. It is the reason What
+
+Speaker 101
+[99:43] why. was the first clue, Sherlock? I
+
+John Kennedy, Senator
+[99:45] don't mean any disrespect, but I just find this hard to believe.
+
+Speaker 102
+[99:51] You're brilliant.
+
+John Kennedy, Senator
+[99:52] How could you possibly not suspect?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[99:55] I've been going to China for 25 years.
+
+Speaker 103
+[99:57] Chair, parliamentary inquiry. I should
+
+Jensen Huang, Witness, CEO of NVIDIA
+[99:59] have. changed my habits over the years.
+
+Speaker 104
+[100:02] limit? Six minutes and 30 seconds. Thank you, Mr. Chair. I'm sorry.
+
+John Kennedy, Senator
+[100:05] I apologize, Mr. Chair.
+
+Tim Scott, Chairman
+[100:07] Senator Cortez Masto.
+
+Catherine Cortez Masto, Senator
+[100:09] Thank you, Mr. Chair. Mr. Huang, do you believe the Chinese Communist Party and the Chinese government pose a threat to U.S. national
+
+Speaker 105
+[100:15] security?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[100:17] Yes, ma'am, I
+
+Speaker 106
+[100:18] do.
+
+Catherine Cortez Masto, Senator
+[100:18] Do you believe that American AI
+
+Speaker 107
+[100:20] technology needs
+
+Catherine Cortez Masto, Senator
+[100:21] to be kept out of China for national security reasons?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[100:26] I have different views on that policy,
+
+Speaker 108
+[100:28] ma'am, Senator,
+
+Jensen Huang, Witness, CEO of NVIDIA
+[100:29] But whatever policy the United States decides, we will comply with it fully.
+
+Catherine Cortez Masto, Senator
+[100:34] You will now, but you didn't then.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[100:36] We've complied with the U.S. export control rules associated with NVIDIA chips or technology fully at all times. It is the case that the United States government itself does not agree on what is the best policy for AI and American technology
+
+Speaker 109
+[100:53] leadership going I'm asking you your position right We'll I'm asking you your position right now.
+
+Catherine Cortez Masto, Senator
+[100:53] forward. now. have an opportunity to talk with the government. Let me ask you this. Isn't it true that during your time as NVIDIA's CEO that you received a security clearance from the U.S. government?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[101:06] Yes, I have received security clearance in the past.
+
+Catherine Cortez Masto, Senator
+[101:09] And when you've received that security clearance, it comes with a security briefing on your obligations to protect classified information, correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[101:18] I did not fill out. I don't recall filling out the form. I believe somebody in the company
+
+Speaker 110
+[101:22] filled out the form.
+
+Catherine Cortez Masto, Senator
+[101:23] That's the briefing that comes after you receive that clearance on what you must do to comply to keep that clearance. Isn't that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[101:31] I recall seeing a video, but I don't recall seeing it.
+
+Catherine Cortez Masto, Senator
+[101:34] All right, and in that briefing, you were made aware that violations of federal laws protecting classified information can carry serious civil and criminal penalties, and you were made aware to have that security clearance from the federal government that you were required to report close and continuing contact with foreign contacts, especially romantic relationships.
+
+[101:55] Did you ever report your relationship with Alice Huang to the federal government?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[102:00] I did not. I did not put my understanding is that I did not have to disclose Alice in the form. I had a conversation with my attorneys and they advised me
+
+Speaker 111
+[102:13] so.
+
+Catherine Cortez Masto, Senator
+[102:14] So your attorneys are aware of your security clearance, told you you did not have to comply with the obligations of that security clearance, is that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[102:21] My attorneys gave me that advice, ma'am.
+
+Catherine Cortez Masto, Senator
+[102:24] So here's the reason why we are all concerned. And maybe your attorneys need to look at the law. The U.S. government gave you and your company security clearance because your product is critical to American national security.
+
+[102:37] NVIDIA chips are top of the line. You have said that today. You constantly say that. Our enemies, however, could integrate them with military technology to spy on American citizens or target missiles at our service members abroad.
+
+[102:48] And that is why, Mr. Huang, your company was given access to classified information so that these chips do not fall into the wrong hands. But here's the deal. As I sit and listen to you today, it appears to me that you do not take this risk seriously or the security clearance that you have been given and those obligations.
+
+[103:14] That's why we are here today. In 2024, the Department of Commerce initiated an investigation into Megaspeed for potential export control violations. The company whose CEO, Alice Huang, you have admitted you've had a relationship with and having an affair with, she was the CEO of that company.
+
+[103:33] You are aware of this investigation because you were contacted by the Department of Commerce in May of 2025 when they requested records from NVIDIA concerning direct sales and indirect sales to Megaspeed. And isn't it true, because you were made aware of that, that in June of 2025, your company, NVIDIA, put Megaspeed on its no-sell list.
+
+[103:53] Isn't that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[104:03] The sequence of descriptions you made, I don't believe is correct, ma'am. and we were we
+
+Catherine Cortez Masto, Senator
+[104:11] put let me ask you this
+
+Jensen Huang, Witness, CEO of NVIDIA
+[104:12] we put let
+
+Catherine Cortez Masto, Senator
+[104:13] me ask you this
+
+Jensen Huang, Witness, CEO of NVIDIA
+[104:13] we put mega
+
+Speaker 112
+[104:14] speed did you put them on
+
+Catherine Cortez Masto, Senator
+[104:15] the block list black on your block list
+
+Jensen Huang, Witness, CEO of NVIDIA
+[104:17] my compliance team export control team put mega speed on a no ship because while we were visiting their sites for whatever reason they did not allow us to visit to see investigate i
+
+Catherine Cortez Masto, Senator
+[104:32] appreciate that i'm going to tell you the the the the the timeframe that I just posed to you is a timeframe from public records. So your company was made aware that Commerce did an investigation, you've said that today.
+
+[104:45] You have put this company MegaSpeed on your no-sell that list, was in 2025, yet you admitted today that from late 2024 into early 2026, you were still having a relationship with Ms. Huang from Megaspeed.
+
+[105:07] So it is astounding to all of us how you can sit here today, somebody with a security clearance, who isn't complying and taking it seriously, the national security implications. And you are sitting here today talking about how you do not believe your chips have been diverted when we actually have documentation from federal officials showing that they have been diverted.
+
+[105:40] Listen, maybe you don't read the New York Times, but just recently they reported that NVIDIA Blackwell chips, which are illegal to export to China, were found in 28 servers of companies in China with ties to Alice Huang.
+
+[105:55] And you said in your testimony today that you do not believe that Megaspeed diverted chips to China. When in actuality, the truth is there. And that's not just Megaspeed. It isn't the only company accused of smuggling NVIDIA chips.
+
+[106:10] In March of 2026, the DOJ charged three people for diverting NVIDIA technology into China in violation of export controls. Mr. Huang, you've got to understand, and this is why we are all questioning you today, your judgment, your trustworthiness, your truthfulness is coming into serious doubt today.
+
+[106:36] And I don't know, honestly, whether it is willful blindness or just plain incompetence as you sit here today that you do not know what's going on in your company when you have testified, they all report to you, and you are asking us to sit here today to trust that you're going to correct things in the future when you couldn't get it right previously.
+
+[106:59] What was your compliance prior to today?
+
+Tim Scott, Chairman
+[107:01] Senator, time's about up.
+
+[107:05] Senator Hagerty.
+
+Bill Hagerty, Senator
+[107:06] Thank you, Mr. Chairman. Mr. Huang, I'd like to focus my questions with you on the future. You've taken pride in the entrepreneurial approach that you've used to start NVIDIA, to build an exceptional company in that regard.
+
+[107:20] You've also described the organization... Can you hear me now? Is that good? You've also described the organization and your organizational structure as extremely flat. My understanding is that you have 60 direct reports. Senator Warner just mentioned that.
+
+[107:37] And that you've created three new direct reports that you described today, a chief compliance officer, chief security officer, another vice president. You've also created an internal export control committee, all of them reporting to one person, and that is yourself.
+
+[107:50] And in corporate parlance, I'd call that significant key man risk. It's a significant key man risk. And you stated that you'd like to keep NVIDIA in startup mode forever. Well, I have served on boards of New York Stock Exchange, traded companies on NASDAQ traded companies.
+
+[108:09] And I can tell you this, a $3.6 trillion market cap and a company that is as vital to U.S. national security as NVIDIA is, you are way beyond startup mode. And what I'd like to do is look to the future and ask you, what are you going to do about what I would call a significant governance shortfall with 60-plus direct reports?
+
+[108:29] Are you planning to change the organizational structure of the organization? Are you planning to change the organizational structure to deal with this so you can focus on the core responsibilities that seem to have been overlooked here?
+
+Speaker 113
+[108:39] Thank you,
+
+Jensen Huang, Witness, CEO of NVIDIA
+[108:39] Senator. First of all, the reason why the company is able to achieve the technology, the technological breakthroughs that we have is precisely because of the structure of the company. In a lot of ways, our structure of the company resembles the incredible people sitting in front of me today.
+
+[108:58] We have deep expertise and represented at my staff across the entire spectrum of technology and business that we need. Whether it's chips or networking or systems or system software algorithms or supply chain or semiconductor physics or research, we have representation across the company sitting at our table.
+
+[109:20] And the reason for that is because every single one of them now have the ability to reason, to think about strategies and business and solving problems as a team. In doing so, I can ensure this company has leadership development and leadership continuity.
+
+[109:36] Well, let's stay on that for just a
+
+Speaker 114
+[109:37] minute.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[109:38] Instead of assigning an error apparent, because the technology is changing so fast, if I would have assigned an error apparent 10 years ago, it would be precisely the wrong person today. And so our vision is to create the conditions by which I want to our board— stay on the team
+
+Bill Hagerty, Senator
+[109:51] approach that you just described, if we
+
+Jensen Huang, Witness, CEO of NVIDIA
+[109:53] could. So we create the conditions where the board has a deep bench of world-class networkers leaders that have the ability to work largely autonomously. I would say the market did not
+
+Speaker 115
+[110:03] recognize that. You saw what happened to the value of the stock.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[110:07] Sir, I believe the market absolutely recognizes NVIDIA's abilities because of our value that you mentioned.
+
+Bill Hagerty, Senator
+[110:16] Let's turn to another aspect of corporate governance that I'm also concerned about, and I'm going to continue to ask you about the structure that you've got in place for an organization of this size.
+
+[110:23] I'd appreciate that. And that has to do with your board. And one of the top jobs of a board of directors is succession planning. What kind of succession plan was in place? And what kind of succession plan do they have?
+
+[110:34] I would give the board of directors of NVIDIA an F on corporate governance in this
+
+Speaker 116
+[110:38] regard.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[110:39] I would give them a grade that is simply recognizing NVIDIA was built differently. The reason why NVIDIA is able to achieve different and achieve extraordinary is because we were built different. If we build our company like every other company, we would achieve the same thing as every other company.
+
+[110:53] It makes fundamental sense that the systems we create are so complicated, we have to have representation from different expertise across the technology spectrum in order to create what we create. It is Do you have plans to add
+
+Speaker 117
+[111:08] singular. anybody to
+
+Bill Hagerty, Senator
+[111:09] your corporate Do board? you have plans to change the governance structure in
+
+Speaker 118
+[111:12] the ER? We are
+
+Jensen Huang, Witness, CEO of NVIDIA
+[111:13] continuously adding members to our corporate board as we evolve as a company, but I just wanna say that our corporate board is serious about
+
+Speaker 119
+[111:21] succession planning.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[111:22] It's just that we don't use this system called error apparent designation. We believe assigning an error apparent has more counterproductive benefits than the strategy philosophy that we use, which is leadership development and deep
+
+Bill Hagerty, Senator
+[111:37] bench. I believe that you have significant key man risks in this company. And I also believe that the board of directors has an obligation to the shareholders to have a coherent succession plan in place.
+
+[111:46] And there's a real governance issue I'd here. like to continue this conversation in the future. I'd like to turn to another aspect now, and that has to do with the public trust in superintelligence.
+
+[111:57] We have a real problem here in America. Seventy-four percent of Americans do not trust the leaders of superintelligence organizations. Pew Trust has done research. They say Americans are six times more likely to be concerned than to be excited about the potential of superintelligence.
+
+[112:14] And one of the biggest gaps has to do with the integrity itself of the superintelligence models. And here, I'm talking about bias that is built into these models. And I don't think it's a surprise to anybody here, but I've got two studies here that I will submit for the record.
+
+[112:25] Stanford, Dartmouth, even the Washington Post have gone through studies and found that the models themselves, most of them are significantly biased. And they seem to be biased with the views of certain people in Silicon Valley that we know to be secular, that we know to be leftist, that we know that have a particular political bent.
+
+Speaker 120
+[112:50] I think that's deeply concerning to
+
+Bill Hagerty, Senator
+[112:52] Americans. And I think it's something that also needs to be cleaned up in this industry. You reside in a very important place here. And if you think about what we hear from Silicon Valley about altruism, et cetera, masking itself as some way to actually impose political beliefs, I think it's a real concern.
+
+[113:09] Do you believe and will you take actions to make certain that the American way of clear and independent of
+
+Speaker 121
+[113:16] thought, presenting both sides, is actually built into these models going forward and taking out this sort of bias?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[113:22] Sir, thank you for that question. It's so important. We are doing, not only do I agree with you, we're doing something about it. The first thing is, in order for America to be able to innovate freely, we have to have open models.
+
+[113:33] It is the reason why NVIDIA has dedicated so much funding into open models, both in investing in startup companies as well as spending tens of billions of dollars ourselves to create Nemotron. Second, because of what you just mentioned about bias, We also set up an independent third-party benchmarking facility run by another company where we give them the industry researchers can contribute benchmarks so that we can ensure that these models are biased and open.
+
+[114:02] Third, we also created open systems that the industry could use to monitor, to control, to deactivate if necessary these AI models, and we call that open shell. NVIDIA is the largest contributor to open democratic AI technologies here in the United States.
+
+[114:22] We continue to do so because I believe in exactly the same thing as you. We must keep AI safe. And the best way to do that is with open models and open systems.
+
+Speaker 122
+[114:32] Senator. And to fix the breach in trust, I think you've got to get this bias taken. Yes, sir. Yes, sir. The time is yours. Thank you, Mr. Chair. Mr. Huang, you've known President Trump for a couple years.
+
+[114:44] The Wall Street Journal reports that you first met in January 2025. A few months later, you attended a million-dollar dinner with him at Mar-a-Lago. Mar-a-Lago, that must have been quite a meal. Million dollars.
+
+[114:50] Last fall, your company donated $25 million. Donated $25 million to President Trump's ballroom. And this year, the president has made millions on NVIDIA stock. When your poor judgment costs you your job, the president who made millions on NVIDIA made a deal to get you your job back.
+
+[115:31] back. Why do you think that is, Mr. Huang? Why did the president of the United States take time out to make sure that the leader of a company got his job back?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[115:47] First of all, he got no deal to get my job back. Second of all...
+
+Speaker 123
+[115:50] President said that he made a deal. He said that he made a deal to get you your job back. I'm asking you, why do you think Donald Trump made a deal to get your job back?
+
+[116:03] Why was that so important to him? How about I that? can't say what's on President Trump's mind, but that you have to ask
+
+Jensen Huang, Witness, CEO of NVIDIA
+[116:11] himself. However, I can tell you that he's proud of NVIDIA. He believes that I'm the right CEO for NVIDIA, and he believes that this industry is really important to the United States. I didn't pay a million dollars to have dinner with him I happened to be in Florida to receive the Edison Award he heard about that, he invited me there because he
+
+Speaker 124
+[116:28] was already having an event Did your company donate $25 million to build the ballroom?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[116:33] We donated $25 million not for President Trump's ballroom, for United States' ballroom because we believe it's such a beautiful symbol the White House is such a beautiful symbol of the United States I
+
+Speaker 125
+[116:44] have limited time And it was our honor to help
+
+Jensen Huang, Witness, CEO of NVIDIA
+[116:49] upgrade the White House for
+
+Speaker 126
+[116:51] the American people. I don't agree with that. The American people aren't focused on that. They're focused on their issues. Let me help you out. Donald Trump helps out his billionaire benefactors. That's why he does He it. puts a thumb on the scale to enrich himself and people like him, to enrich his family and families like his.
+
+[117:12] That's what he does. This is not limited just to you. This is a pattern. You admitted to violating your company's own code of conduct. You endangered our national security. That's the issue at play here.
+
+[117:19] Let me be really clear. I'm a preacher, but your sins are not why we're here. We're here because you've endangered national security and you put our economy at risk. And you're such a terrible manager that you never even thought to build a succession plan.
+
+[117:45] I was very interested to hear your response to my colleagues as you explained why thinking about a succession plan was the exact wrong thing, in your opinion, to do. You have 60 direct reports.
+
+[118:02] You didn't put a succession plan in place, you said a moment ago, because thinking about a successor 10 years ago, that successor would probably be the wrong person right now, is what I heard you just say.
+
+[118:14] but you seem to think that's the case for everybody else except you. Clearly you built, you know, quite an impactful company. Did you ever think that maybe you were the right CEO a few years ago but not the right CEO now?
+
+[118:29] Do you think you're irreplaceable, Mr. Huang?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[118:32] I do I'm not. very proud of the organization that we have built. Our succession planning philosophy is based on large pool of deep bench of
+
+Speaker 127
+[118:41] great expertise. that the border directions could choose from. You endangered national security. You exercised poor judgment, poor discipline. You were closely allied with someone whom our intelligence community believes is an intelligence asset for I China. heard you a moment ago say you don't think so.
+
+[119:01] I'm not sure why you think you know that. Do you believe any of your subordinates are irreplaceable?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[119:11] I have an extraordinary team. I don't want to replace any of them. I hope I can keep them for a long time, sir.
+
+Speaker 128
+[119:16] Are your subordinates irreplaceable?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[119:20] No one is irreplaceable,
+
+Speaker 129
+[119:22] but we
+
+Jensen Huang, Witness, CEO of NVIDIA
+[119:22] are a fantastic team together, sir.
+
+Speaker 130
+[119:25] What if they had a romantic relationship with a Chinese spy? If they had romantic relationships with employees they supervised, would you fire that person?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[119:34] It would be a violation of coded conduct. In my case, I took it so seriously, I resigned from the company. It took me 33 years to build. And in their case, I would consider it an extreme violation of conduct, and we would take that into consideration.
+
+[119:49] We would talk to We them. would investigate it. And then we would consider all the facts and context to determine what to do. But it's a very serious matter.
+
+Speaker 131
+[119:57] You resigned. You're a company. accepted that and now you're here, you're back as CEO.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[120:04] It was because of the outpouring of employees, partners, the industry that encouraged me to come
+
+Speaker 132
+[120:09] back. Here is my problem and we see it with this administration time and time again. There is one set of rules for billionaires, there's another set of rules for everybody else. There seems to be this assumption that just being a billionaire is an indication of some kind of inherent virtue that is beyond impunity so that even when you sleep with a spy even when you daint endanger our national security our national economy we have to have you back we have to save the billionaire in order to save the country I reject that basic assumption, that for me is trickle-down economics on steroids, that somehow we have to save the billionaires.
+
+[120:59] I think that leadership for you in this moment would look like resigning for good. I've got some more questions for you, but I will put those in writing, and I yield back 30 seconds of my time, Mr. Chair.
+
+Tim Scott, Chairman
+[121:18] That's an interesting concept of yielding back 30 seconds of your time when you're over 30 seconds, 36 seconds. You gave me six minutes. And you used seven.
+
+Speaker 133
+[121:26] Doug E. Fresh, do you know that reference?
+
+Tim Scott, Chairman
+[121:28] I know you're a preacher, brother. I know you're a preacher.
+
+Speaker 134
+[121:30] Six minutes.
+
+Tim Scott, Chairman
+[121:33] I don't discriminate Republican or Democrat.
+
+[121:35] Senator Lummis, the floor is yours.
+
+Speaker 135
+[121:38] Mr. Huang. Yes,
+
+Cynthia Lummis, Senator
+[121:39] preachers. NVIDIA has a great deal of proprietary data and hardware that's of extreme interest to the Chinese Communist Party. It's important to the United States. It's important to you and your company and your board of directors.
+
+[121:56] So given that, you and your company have to have security controls equivalent to what we might see at the CIA or the NSA. So does NVIDIA have that level of security? Do you personally have that level of security controls to protect the extraordinary proprietary data that you have?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[122:25] Thank you for that question. I needed to have been more careful. It is exactly, and recognizing that NVIDIA, at the time that I built it, a video game chips company, and the company that we've become at the center of geopolitics, so important to our nation, obviously important to the stock market, obviously important to the industry, that I have to take it more seriously, and I should have been more careful.
+
+[122:50] It is the reason why I have elevated the chief security officer to report directly to me.
+
+Speaker 136
+[122:56] Okay. Okay.
+
+Cynthia Lummis, Senator
+[122:56] Let's talk about that position.
+
+Speaker 137
+[122:58] Yes, ma'am. Define it.
+
+Cynthia Lummis, Senator
+[123:00] How can we be sure as Americans that NVIDIA, its board, and you personally are making that position equivalent to what you might see at the CIA or the
+
+Speaker 138
+[123:15] NSA?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[123:18] We will always have limitations less than the CIA or the NSA, ma'am. However, I'm elevating the chief security officer. He has the responsibility of physical as well as cybersecurity. And we're going to make sure that NVIDIA enhances our policies and procedures and technology and training across the company so that we as a company embrace and understand national security holistically.
+
+[123:51] I will acknowledge that I did not take it. I need to be more careful. The company that we became is not the company I built. And I now realize that NVIDIA at the center of geopolitics, all of this conversation about national security, the importance of our company, the stature of our company, the position of our company in the global industry has transformed so significantly, I need to be more careful.
+
+[124:14] I take that, I'm accountable for that. I take that seriously, and I look forward to the opportunity to report back to you the things that I have
+
+Speaker 139
+[124:26] done.
+
+Cynthia Lummis, Senator
+[124:26] And we encourage you to come back and report to Are us. there people on your board who have security backgrounds, who have been at the NSA, or have been in a highly secure, focused job?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[124:44] Yes, we do now. We now have a security, chief security officer, but we also have for the first time a global intelligence national securities team. And this team is built from veterans of the United States intelligence community, and they are excellent.
+
+[124:54] And they will now become part of my team and help advise and, of course, share information with the U.S. government. in the event that we see potential issues downstream in the supply chain from us, we could share that information with the United States government so that the intelligence community could decide what is the proper action to
+
+Cynthia Lummis, Senator
+[125:26] take. Can you describe how that type of communication between the U.S. government and your team would be conducted?
+
+Speaker 140
+[125:36] It
+
+Jensen Huang, Witness, CEO of NVIDIA
+[125:37] would be conducted personally, and the reason for that is they know each other. The people that I have on my team are former agents, and these are excellent agents. And they've been with the intelligence community for a very long time.
+
+[125:48] We're very fortunate to have them. It would have never occurred to me five years ago that we would have an intelligence organization inside our company, but we do now. And we started building that team about a year and a half ago.
+
+[126:00] This is during the beginning of the 2024-2025 timeframe when we start to realize that there's a fundamental disconnect between how the United States government sees our role and what our role is in complying with the law.
+
+[126:14] The fundamental difference is this. All the technology companies, we take it very seriously to comply with export controls. But export controls of our own technology in a complicated supply chain is only part of what it takes to secure the national security goals of the United States.
+
+[126:35] We have to step up and do more. But even as we step up and do more, and in the case of NVIDIA, we invented new technology called fleet intelligence, that's still not enough. We're going to have to partner across the industry.
+
+[126:46] We're going to have to partner between industry and United States government in order to secure national security.
+
+Cynthia Lummis, Senator
+[126:52] You're a publicly traded company. You have thousands and thousands of investors in the United States who want to make sure that your board and you personally and your company are protecting for them, the shareholders, not only value, but information that could escape your company that is antithetical to U.S. interests.
+
+[127:21] How can you assure your shareholders and the American people who don't own part of NVIDIA that that is happening?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[127:29] It took me 33 years to build NVIDIA to be what it is. I'm very proud of the technology that we're able to create. Our organization is part of the reasons why we're able to do that.
+
+[127:36] We have an incredibly talented team. I recognize now that, and I recognize now NVIDIA's position in geopolitics, NVIDIA's position in U.S. national security, NVIDIA's position in the global economy is vital. I need to, my own perception of myself and NVIDIA as a startup company has needed to evolve.
+
+[128:02] In the last several years, I've come to deeply internalize our position in geopolitics. I look forward to the opportunity to come back and report to you the changes that we've the made, enhancements we've made in the company and its impact.
+
+[128:17] That would be a great pleasure for Thank
+
+Cynthia Lummis, Senator
+[128:18] me. you, Mr. Huang. And I will submit my other questions for the you. I mean for the Yes,
+
+Speaker 141
+[128:23] response. thank you, Senator Thanks.
+
+[128:24] Lemons. Senator Kim.
+
+Andy Kim, Senator
+[128:27] Thank you, Chairman. Mr. Huang, I wanted to ask, do you believe that China is engaged in industrial-scale AI distillation of American AI models and companies?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[128:40] I believe that almost every model company does some form of distillation.
+
+Andy Kim, Senator
+[128:48] Is there a limit I here? mean, when we're talking about, for instance, with Claude, over 160 million exchanges with Claude from 24,000 fraudulent accounts. Does that sound like good behavior on behalf of Chinese companies?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[129:03] You're reporting on something that I am not intimate with. These are questions probably for Anthropic. Well,
+
+Andy Kim, Senator
+[129:09] you're not intimate with it, but yet you've said in the past that this is just competition. It's not theft.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[129:17] Studying a competitor's product and learning from it.
+
+Speaker 142
+[129:23] With
+
+Andy Kim, Senator
+[129:23] 24,000 fraudulent accounts.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[129:27] Like I said, I don't know how it's done. However, obviously it's possible to
+
+Speaker 143
+[129:32] stop.
+
+Andy Kim, Senator
+[129:32] Can you say for certain whether or not NVIDIA chips have been utilized by Chinese models like DeepSeek to engage in distillation campaigns and training of their models?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[129:43] NVIDIA's chips are used across the world and some of it is used by Chinese companies as well.
+
+Andy Kim, Senator
+[129:49] When you have Megaspeed join up as a cloud partner in
+
+Speaker 144
+[129:52] November 2023,
+
+Andy Kim, Senator
+[129:54] what kind of vetting did NVIDIA do before signing on with Megaspeed?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[129:59] Well, first of all, Megaspeed is a customer of a customer of ours. We know our customers, which are computer makers. Increasingly, we are vetting also our customers' customers.
+
+Andy Kim, Senator
+[130:10] So you're saying in 2023, NVIDIA didn't do any vetting of their cloud partners?
+
+Speaker 145
+[130:16] That's not true. In
+
+Jensen Huang, Witness, CEO of NVIDIA
+[130:17] the case of some of these smaller and new cloud service providers, we did vet them for several things. One, we have to make sure that they have the operational engineering capability to run a data center.
+
+[130:31] Two, that their customers are sufficiently able to provide the offtake that they have in their case. Among other customers, they had Alibaba as a customer. And third, they have to be properly financed. And most importantly, they have to have land power and shell to build a data center at
+
+Andy Kim, Senator
+[130:48] all. Did you have any concerns that Alibaba was a client of
+
+Speaker 146
+[130:51] Megaspeeds?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[130:53] No, we were actually delighted that they had a substantial customer that could support their offtake.
+
+Andy Kim, Senator
+[130:59] Well, look, when we have gathered in terms of the national security side, I mean, there are real concerns raised about the relationship between Alibaba and the PLA army with the Chinese military. And when you have these different companies like Megaspeed, Speed Matrix, they're renting out their compute capabilities, renting out the ability to draw upon NVIDIA chips compute power.
+
+[131:20] Do you keep track of what partners that they are renting this power out to?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[131:25] If we learn that they're renting it to a military application, we would surely engage them.
+
+Andy Kim, Senator
+[131:30] But how would you learn about that? What are you doing to try to determine whether or not they are actually doing it? Do you have access to their client
+
+Speaker 147
+[131:37] list?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[131:38] That's precisely one of the challenges because, obviously, they're not my customers. They're not NVIDIA's customers. They're NVIDIA's customers' customers. And so the challenge of knowing your end users is a real problem for the world. for US...
+
+[131:49] You're saying
+
+Andy Kim, Senator
+[131:52] that there's very likely, I guess I would just ask you, do you think then that it's very likely that NVIDIA chips have been used to engage with AI models and activities by the Chinese government, by the Chinese military?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[132:06] It is nearly impossible for a chip company to understand the end users, several layers down the supply chain. However, if we were to find some instance, we would report it to law enforcement. But isn't that
+
+Speaker 148
+[132:19] exactly what
+
+Andy Kim, Senator
+[132:19] this new rule from this administration is trying to do is trying to say that no, we shouldn't allow Nvidia or other chip companies to be able to put their equipment out there with companies that are now renting this out to nefarious actors?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[132:35] This is a new policy, and this new policy will be complied with fully.
+
+Andy Kim, Senator
+[132:39] But you're saying it's impossible?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[132:41] However, knowing the end users of an end user of an end user, it's going to continue to be
+
+Speaker 149
+[132:46] difficult.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[132:47] This new policy is a step in the right direction, but we're going to need more than that. We're going to need new technologies to monitor the location of the chips. We're also going to need information systems.
+
+[132:58] For example, just like the intelligence community shares with each other, we will have to partner with the U.S. government to share information with you. You share information with us so that we can identify end users, many layers down the distribution channel that are potentially nefarious.
+
+Speaker 150
+[133:15] But at the moment, the policy as it stands is a good
+
+Jensen Huang, Witness, CEO of NVIDIA
+[133:18] step forward, but it's not sufficient
+
+Speaker 151
+[133:19] yet.
+
+Andy Kim, Senator
+[133:19] One other point I wanted to raise is Mr. Teter yesterday reportedly testified that he had been given direct access to shape rules at BIS before they were issued. Were you involved in providing this guidance back to BIS?
+
+Speaker 152
+[133:33] What was the?
+
+Andy Kim, Senator
+[133:34] That Mr. Teter reportedly testified that he had been given direct access to shape rules at BIS.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[133:40] The Commerce Department typically shares their policy recommendations for comment before it becomes a policy.
+
+Speaker 153
+[133:50] then Mr.
+
+Andy Kim, Senator
+[133:51] Teter also shared that he shared these draft directives with Chinese companies, including Alibaba and ByteDance. Did you direct him to engage with Chinese companies about this rulemaking?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[134:04] I'm not aware of that.
+
+Andy Kim, Senator
+[134:06] You're not aware that he shared this information with Chinese
+
+Speaker 154
+[134:09] companies? I
+
+Jensen Huang, Witness, CEO of NVIDIA
+[134:10] don't exactly know what is being referred here. However, here's one thing that I do know for sure, that Tim Teter complied with expert control laws, and whatever he was trying to do, I'm fairly certain that the Commerce Department would have known about it.
+
+[134:26] Tim Teter is extraordinary.
+
+Speaker 155
+[134:28] I'll go back.
+
+Tim Scott, Chairman
+[134:32] Senator Britt.
+
+Katie Britt, Senator
+[134:33] Thank you, Mr. Chairman. Appreciate the opportunity to be here. I've listened to you over the last hour or so. I want to clarify something. Do you believe that the Chinese Communist Party, China in general, pose a national security risk to our nation and its citizens?
+
+Speaker 156
+[134:57] Yes, I do. Okay.
+
+Katie Britt, Senator
+[135:00] Do you believe that your company produces one of the most powerful and transformational products that there is?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[135:15] I appreciate you characterizing it that way. And I believe NVIDIA builds the world's most advanced computing technologies.
+
+Katie Britt, Senator
+[135:22] And with those technologies, you could strengthen your military, you could use it for intelligence gathering, for surveillance, and also opportunity for prosperity. So both prosperity for a nation and national security, the product that you make is instrumental in that.
+
+[135:42] Is that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[135:46] Yes, Senator, because computing technology is general purpose.
+
+Speaker 157
+[135:48] So
+
+Katie Britt, Senator
+[135:49] do you believe that your company should be permitted to sell your product to China?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[135:59] Only if the U.S. government determines that it is policy to do so.
+
+Katie Britt, Senator
+[136:04] My question is, what do you believe, though? Have you been advocating that you be able to sell your product to China?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[136:10] I've been very clear about what I've been advocating, and I advocated it again today, that first of all, America should have the most advanced...
+
+Katie Britt, Senator
+[136:17] Yeah, but just real quick, I only have a
+
+Speaker 158
+[136:19] few minutes. Most advanced first and most. Do
+
+Katie Britt, Senator
+[136:21] you believe that your product should be able to be sold to China or those affiliated with China?
+
+Speaker 159
+[136:28] Yes or no?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[136:28] I believe that previous generation technologies should be able to compete around the world so that American technology lays down.
+
+Katie Britt, Senator
+[136:37] So that's a yes?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[136:40] Only if the United States government
+
+Speaker 160
+[136:43] determines to be
+
+Katie Britt, Senator
+[136:44] policy. But when you speak with the leaders of this nation and in the administration, do you advocate for us being able to do what I, to selling it to China or a Chinese affiliated company?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[136:57] I advocate that previous generation technologies should be able to compete around the world. And that's very important to differentiate. Explain to me, so
+
+Speaker 161
+[137:06] that's a yes.
+
+Katie Britt, Senator
+[137:06] So that's a yes. So I am really It
+
+Jensen Huang, Witness, CEO of NVIDIA
+[137:08] struggling. is more nuanced than that,
+
+Speaker 162
+[137:10] ma'am. I'm struggling though, if you believe that China and the CCP possess a national security risk
+
+Katie Britt, Senator
+[137:16] for America and for American citizens, and if you believe that you produce the most powerful and transformational product, or one of the, we can qualify that, if you believe that your product can determine prosperity or national security for a nation and its citizens, but yet you still believe that it should find a way into our adversary's hands, qualified or not, it's totally unacceptable.
+
+[137:36] And let's talk about them getting into our adversary's hands. What we have seen under your leadership is completely and totally unacceptable. Look, I want to know when you find out mega speed, let's take this for example.
+
+[137:52] Let's talk about affiliates. We know one way we have intermediaries, one we have remote access. Let's quickly go down one path. So you stopped selling to Megaspeed. Tell me what steps did NVIDIA take in order to ensure that nothing, no company affiliated with Megaspeed would get those either?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[138:11] At the time that we learned of Megaspeed, we don't believe there were affiliates. in the last several weeks. What would
+
+Speaker 163
+[138:18] you do then? In the
+
+Jensen Huang, Witness, CEO of NVIDIA
+[138:19] last several weeks, just as you're learning, just as you're learning, we're learning about these affiliates and we are chasing it to the ground.
+
+Speaker 164
+[138:26] Okay, so you're saying there's no
+
+Katie Britt, Senator
+[138:28] matter, let's just then, let's just say, if there's a company that's on the no-sell list, let's just do that, then what steps do you take to ensure that any company affiliated with the company on no-sell list doesn't get these chips?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[138:41] First of all, we have to go study what is happening. I don't know
+
+Katie Britt, Senator
+[138:44] yet. So right now you don't have a process.
+
+Speaker 165
+[138:47] No, we
+
+Jensen Huang, Witness, CEO of NVIDIA
+[138:47] do have a process. We have a large team of people chasing this to the ground. As soon as we chase it to the ground, we'll get all the information, we'll bring it back to
+
+Speaker 166
+[138:54] you. Right, right. But there has to be something right now. I only, I'm so sorry, sir. We don't know what we don't know I have a minute yet. and 30 seconds left.
+
+Katie Britt, Senator
+[139:00] So let's talk about the remote access. If a Chinese company can remotely access advanced NVIDIA chips located in Singapore, Is there a meaningful difference in AI capabilities that can develop compared to physically possessing those chips?
+
+[139:17] So the remote access versus if they actually get them in their hand. What is the difference that that would mean for an end user?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[139:25] There's largely no difference. Remote access is not a loophole of the last policy. It's a feature of the last policy. The last policy is simply different than the current one, but the last policy had wisdom in it.
+
+[139:38] And so that's simply the last policy and we complied with it fully. If the policy were to change, if the United States government Do you
+
+Speaker 167
+[139:45] would-
+
+Katie Britt, Senator
+[139:45] think that it should change?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[139:47] Changing that policy will have some benefits and some disbenefits. Okay,
+
+Katie Britt, Senator
+[139:52] can you very quickly tell me what the benefit and disbenefit would be in
+
+Speaker 168
+[139:56] a very tight 20 second timeline? It
+
+Jensen Huang, Witness, CEO of NVIDIA
+[139:59] is beneficial to the United States for the American technology stack to be the foundation by which the world builds its industry upon wherever it is.
+
+Katie Britt, Senator
+[140:08] And then the opposite of that would be?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[140:11] The opposite of that would be decoupling. When you decouple against something, a country like China, we immediately concede 40, 50, 60 percent of the world to China. Conceding half of the world to China will never allow you to win it back.
+
+Katie Britt, Senator
+[140:28] Well, I appreciate you being here. I am running out of time. I just, I do want to say, it's clear you're a brilliant man. You would not have had the success or been able to build what you had without being so.
+
+[140:40] Today, there has been an element of you saying that the mistakes that led you here were that of you being naive. It seems that they were really that of arrogance. And I hope that you or whoever comes after you understands the role that you play. the role you play not only for our national security and our potential for prosperity, but how many Americans who will never have the opportunity to meet or speak to you who are depending on
+
+Speaker 169
+[141:04] you.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[141:04] Yes, Senator. And
+
+Speaker 170
+[141:05] I deeply internalize
+
+Jensen Huang, Witness, CEO of NVIDIA
+[141:07] that. I'm taking
+
+Speaker 171
+[141:08] actions to do that. Let her finish. Ms. Huang. Ms. Yes, sir. Let her finish. Senator Britt, are you finished? Yes, sir.
+
+[141:17] sir.
+
+Tim Scott, Chairman
+[141:18] you. Senator Gallego.
+
+Ruben Gallego, Senator
+[141:21] you. In your testimony, you stated, I quote, I never provided sensitive or confidential information to Alice Huang. And the quote said also, I did not believe she was a Chinese intelligence asset. But spies also work two ways.
+
+[141:34] They gather information. They also influence their targets. You are clearly seeing Alice Huang while you're lobbying Congress for looser export controls. On May 28, 2025, on an earnings call, you said, shielding Chinese chip makers from U.S. competition only strengthens them abroad and weakens America's position.
+
+[141:55] At that time, had anyone suggested to you, in one way or the other, in any capacity, that Mrs. Kuang might be affiliated with Chinese intelligence?
+
+Speaker 172
+[142:07] No, sir. No, sir. No time. Okay.
+
+Ruben Gallego, Senator
+[142:10] How did you and Alice Huang first meet?
+
+Speaker 173
+[142:13] And when?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[142:14] We met towards the end of 2023.
+
+Speaker 174
+[142:18] Say again?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[142:19] We met at the end of 2023 at a dinner event that we were hosting in Southeast Asia for the new cloud customers that we were working with. And so it was a dinner event with many salespeople and many customers.
+
+Ruben Gallego, Senator
+[142:35] And she had just started Megaspeed in 2023, correct? And she happened to find herself in a dinner with one of the most powerful CEOs in the world.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[142:44] Almost all of the executives there were with young companies at the time.
+
+Speaker 175
+[142:47] At
+
+Ruben Gallego, Senator
+[142:49] the time, had anyone suggested to you or told you at all that Ms. Huang might be with Chinese intelligence or helping Chinese intelligence or passing Chinese intelligence
+
+Speaker 176
+[143:01] when you
+
+Ruben Gallego, Senator
+[143:02] said, I did my best to inform the policymakers of the United States of the importance of engaging Chinese markets, making sure that we serve that market. At that time, no one had told you at all, and you had zero suspicion that Alice Huang was potentially compromised by the Chinese military, Chinese intelligence, or any adversary of the Chinese government.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[143:23] Not that I recall.
+
+Ruben Gallego, Senator
+[143:27] When did you find out, whether it's informally or through a whisper or through any type of communication, that Alice Huang may, now they need to have an affirmation, that she may have been working with Chinese military?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[143:46] A news story on New York Times.
+
+Ruben Gallego, Senator
+[143:49] What date was that?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[143:54] It was recent.
+
+Speaker 177
+[143:55] Recent. When you were answering questions to Senator Cortez Masto,
+
+Ruben Gallego, Senator
+[144:01] you said that your lawyer specifically told you that you did not have to disclose that you were intimately involved with someone that could have been a Chinese spy according to the rules of your national security clearance.
+
+[144:16] Was that before or after that article?
+
+Speaker 178
+[144:21] That's recent. That's recent.
+
+Ruben Gallego, Senator
+[144:23] So it was before or after that article, specifically I'm asking you?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[144:26] After the article.
+
+Ruben Gallego, Senator
+[144:28] You also said that you never disclosed to your board or to the corporation in general that you actually had an affair with Alice Huang. So who are the lawyers you are talking about if you never actually spoke to your board about it, but at the same time these lawyers are advising you not to disclose to the government your affair?
+
+[144:53] Did these lawyers also tell you not to disclose this affair to your corporate board?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[144:57] They did not advise that. They advised that it was unnecessary for me to do so.
+
+Ruben Gallego, Senator
+[145:02] To do so to speak to the government, but also to the board?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[145:07] That my filings, first of all, I didn't fill out the forms. I don't recall filling out the forms. Second, the forms that was filled out was done appropriately, according to my attorneys. So
+
+Ruben Gallego, Senator
+[145:22] I just want to make clear, your lawyer said don't tell the government that you may have been compromised by a spy, but at the same time, also don't say anything to the corporate board.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[145:31] They didn't advise that, They sir. advised that the forms were filled out properly.
+
+Ruben Gallego, Senator
+[145:37] So again, to your testimony, and if we should find any information later for this, you do realize you are under oath and we will fully try to prosecute on this. The first time you ever heard any inkling of Alice Huang being potentially compromised by the Chinese military is from public reporting recently through some New York Times article.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[145:57] That's correct. That's my recollection, sir.
+
+Ruben Gallego, Senator
+[146:00] I just find that astounding to do that. And I think actually at the end of the day, I want to make sure we get something clear. I don't think you sold chips to Alice Huang or Megaspeed because you loved her in that case.
+
+[146:12] I don't think it's because potentially you have some kind of ideology that aligns with the Chinese Communist Party.
+
+Speaker 179
+[146:20] I think you sold out your
+
+Ruben Gallego, Senator
+[146:21] country. you sold this out just to keep that stock market high. And maybe you weren't looking at it, and maybe it was unwillingly. Maybe you didn't actually do it on purpose, but you knew something was going on.
+
+[146:37] And in a couple months, there's going to be a big change in leadership that's coming here with a lot more subpoena power. And I hope you really understand what you just said, that this whole time, you did not know any inkling that Alice Huang was potentially compromised, and no one had ever told you that.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[146:53] Not that I recall, sir.
+
+Speaker 180
+[146:54] Okay.
+
+Ruben Gallego, Senator
+[146:57] Beginning around March 23rd, Megaspeed was owned directly by Alice Huang's holding company. Is that correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[147:04] I missed that last part.
+
+Ruben Gallego, Senator
+[147:06] March 23rd, Megaspeed was owned directly by Alice Huang's holding company. Is that correct?
+
+Speaker 181
+[147:12] Holding company.
+
+Ruben Gallego, Senator
+[147:12] Holding company. What are you missing here?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[147:15] I've never heard of that holding company.
+
+Speaker 182
+[147:17] You've never heard of I've that? only
+
+Jensen Huang, Witness, CEO of NVIDIA
+[147:17] heard of Megaspeed.
+
+Speaker 183
+[147:18] On
+
+Ruben Gallego, Senator
+[147:18] October 17th, the US announced expanded export controls on AI chips to cover all China headquartered companies. And Megaspeed was eventually put on the no sell list by your own company.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[147:30] My recollection of Megaspeed is that Megaspeed is a Singaporean company with Singaporean ownership.
+
+Speaker 184
+[147:36] You
+
+Ruben Gallego, Senator
+[147:37] were made at one point aware that Megaspeed, buy your own company, was not allowed to be buying ships from you, correct?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[147:43] Not because of ownership. They were, as far as I recall, Megaspeed was a Singaporean company with Singaporean
+
+Ruben Gallego, Senator
+[147:49] owners. It didn't ever just kind of click in your brain like this woman that I randomly met that all of a sudden has all this money and I'm one of the most powerful corporate, you know, corporations in the world.
+
+[147:59] And you didn't and now you're having an intimate affair with her. At no point did you, I don't know, roll over and say like, hey, we just banned your company from buying chips. What's going on there?
+
+[148:08] Did you ever have a conversation about that?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[148:11] I wasn't made aware of them being on a stop ship until sometime later. On the other hand.
+
+Speaker 185
+[148:17] Okay. Wait, wait, back up. Sometime
+
+Ruben Gallego, Senator
+[148:18] later. So when that sometime later came, did you talk to Alice Huang? Like, why are you being banned from About five
+
+Speaker 186
+[148:24] Varchis? seconds.
+
+Ruben Gallego, Senator
+[148:27] I'll just take the answer. When did you talk to Alice Huang about why her company got banned by your company?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[148:35] I don't recall when I was told that the company
+
+Speaker 187
+[148:40] was put on stock ship.
+
+Ruben Gallego, Senator
+[148:41] For one of the most powerful, smartest CEOs that this country has ever produced, you seem to recall, not have any recall, of a lot of things that are going to be very
+
+Speaker 188
+[148:48] convenient.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[148:48] NVIDIA is a very large company with many things going on. I go back.
+
+Speaker 189
+[148:53] Done.
+
+Tim Scott, Chairman
+[148:54] Senator Ricketts.
+
+Pete Ricketts, Senator
+[148:57] Mr. Huang, I know from firsthand experience that a board can't do its job unless the CEO is truthful. According to a Wired investigation, you denied an inappropriate relationship with a Megaspeed executive when questioned by NVIDIA's board last year.
+
+[149:09] The Wall Street Journal later reported that the board found your romantic relationships and lack of candor violated NVIDIA's code of conduct. You also reportedly disclosed additional affairs just a day before you were reinstated.
+
+[149:24] Mr. Huang, did you ever provide false or misleading information to NVIDIA's board about your romantic relationships?
+
+Speaker 190
+[149:29] Yes or no? I did not volunteer my affairs to the board of directors or the company.
+
+Pete Ricketts, Senator
+[149:36] So did the board ask you directly and you told them no you were not?
+
+Speaker 191
+[149:43] The board did not ask me directly until recently. and I did not volunteer it before that. Very good.
+
+Pete Ricketts, Senator
+[149:52] You said that you resigned. Did the board
+
+Speaker 192
+[149:55] ask for your resignation? No, I resigned. So the board did not ask you for your
+
+Pete Ricketts, Senator
+[150:00] resignation? I resigned. I'm asking you,
+
+Speaker 193
+[150:03] did the board ask for your resignation? The board, the board meeting hadn't, had not even initiated before I resigned. Okay.
+
+Pete Ricketts, Senator
+[150:11] Mr. Chair, I suggest that we need to subpoena the board members and bring them in to find out exactly what they said with regard to this whole deal with regard to what was disclosed to them and get the truth of this matter.
+
+[150:28] because your reported dishonesty, Mr. Huang, is troubling given NVIDIA's special and critical role in our national security that's been discussed here today and the allegations surrounding Megaspeed. This isn't just a customer. This was an official NVIDIA cloud partner.
+
+[150:42] NVIDIA reportedly sold billions of dollars worth of chips to Megaspeed and its affiliates. It's a major customer, including Alibaba, which has been discussed here before. By the way, the Pentagon has designated Alibaba a Chinese military company.
+
+[150:57] Commerce, you said you were excited to have them, but it was a Chinese military company. Commerce began investigating Megaspeed for suspected ship diversion in 2024, as been covered here. Megaspeed was still selling chips in June of 2025.
+
+[151:12] On Monday, you said you couldn't recall why NVIDIA stopped those sales, but yet today you said that NVIDIA stopped those sales because they wouldn't open up a box for you. Is
+
+Speaker 194
+[151:20] that accurate? I learned that recently, sir. So you learned that between the House hearing and today. Is that fair? Yes, sir.
+
+Pete Ricketts, Senator
+[151:25] Okay, very good. Were you aware of a suspected chip diversion of Megaspeed before NVIDIA or was it all just related to them not opening up the box? Before the June of 2025, were you aware that Megaspeed was being suspected of chip diversion?
+
+Speaker 195
+[151:45] I believe so. To this day, I believe that when the issues were brought to our attention, we did site visits. and I believe that even to this day we have no evidence.
+
+Pete Ricketts, Senator
+[151:58] What we expect is that you're going to provide all this to the committee with regard to the documents. The chairman has always asked you to hold those documents, but it should be receipts, text messages, emails, your communications, your NVIDIA sales team correspondence, compliance reviews, your partner approval records, all that, bills of lading.
+
+[152:16] That all needs to be kept and turned over. Now let's revisit what you said about chip smuggling while Megaspeed was under investigation. In May of 2025, you said there was no evidence of any AI chip diversion.
+
+[152:22] More recently, you called data centers using smuggled chips a dead end, quote unquote. Those assertions went beyond public remarks. You personally told members of this committee that chip smuggling was not an issue. Yet on Monday, you finally acknowledged reports to the very chip smuggling that you spent years downplaying.
+
+[152:40] And it only gets worse. You couldn't recall disclosing your relationships to federal security officials or even your security clearance level. You claimed not to know Chinese military used NVIDIA chips. You claim to be unaware that Chinese intelligence was targeting your technology.
+
+[152:59] You even claim to know nothing of the Communist China's genocide against the Uyghurs, a story that has been out there for almost 10 years. You previously claimed Communist China didn't want NVIDIA chips, wouldn't develop its own if you could just sell them enough of your advanced chips.
+
+[153:11] You spent years telling us about China's chip industry and why NVIDIA needs, why it needs NVIDIA's technology. Yet when it comes to threats posed by Communist China, you seem to know remarkably little. Even NVIDIA's top lawyer reportedly contradicted you on key national security issues.
+
+[153:29] Congress shouldn't rely to have to go to everyone around you to get to the truth here. The consequences of your diminished credibility extend far beyond your own reputation. The uncertainty around NVIDIA puts pension funds and 401K plans of every American at risk.
+
+[153:48] Your actions threaten to undermine the global build-out of the American AI stack, something you and I agreed that we should be using our technology to build out the global AI stack. Your actions are undermining that.
+
+[153:59] And the suspected aversion of your chips threatens our military advantage and the safety of our troops. Mr. Huang, I've got to tell you, you don't have credibility here. I don't believe a single word that you say.
+
+[154:12] Further investigation is warranted. We need to get to the bottom of this. This is a very serious national security issue. and I intend to do everything that I can do to get to the bottom of this and again Mr. Chair I will just recommend and and now the ranking member here as well that we need to call in the board members to find out what they were aware of as we're going through this to find out the truth of what is going on and get these records determine what has happened with these chips what happened to this diversion who knew what when and make sure that the people are held accountable thank you Mr. Chairman look I'm actually giving you real-time I'll
+
+Speaker 196
+[154:47] I'll use it actually. Senator Ricketts, thank you for, in Washington, sometimes time is fungible. So
+
+Tim Scott, Chairman
+[154:54] I'm gonna use your time right now, Senator Ricketts. The ranking member and I were just discussing and making note of the fact that you have suggested subpoenas for the entire board, which we don't disagree with.
+
+[154:54] The question is a question of timing, and we will take that into consideration and work on as the gavel changes hands. We're going to take this seriously and figure out the path forward in the next few weeks under my leadership or under hers, but there's going to be more to
+
+[155:22] come. Next is Senator Blunt Rochester.
+
+Lisa Blunt Rochester, Senator
+[155:29] Thank you, Mr. Chairman, and thank you, Ranking Member Warren. Americans' retirement savings, our economy, and our national security are increasingly tied to a handful of AI companies, with NVIDIA being at the center. Mr. Huang, you concentrated extraordinary power in your own hands during your first tenure as NVIDIA's CEO.
+
+[155:57] And your testimony this week has not inspired a lot of confidence and has probably raised a lot more questions. So I'm going to start off with what I think is an easy question. Do you still have or use the devices, the phone and the laptop that suspected Chinese spy Alice Huang had access to?
+
+Speaker 197
+[156:25] I have new devices now, ma'am.
+
+Lisa Blunt Rochester, Senator
+[156:29] But do you still have access to those devices? Does your company have the access? Have you thrown them away?
+
+Speaker 198
+[156:40] No, I've
+
+Lisa Blunt Rochester, Senator
+[156:40] given those devices to the company. So would it be reasonable to expect that the committee could get access to those devices so that we could have some forensic investigation of what was on those devices?
+
+Speaker 199
+[157:01] I'd love to cooperate and my team. Fantastic. Discuss
+
+Lisa Blunt Rochester, Senator
+[157:05] it with my team. Ms. Huang, you told the House that you held a security clearance, but you don't recall the level, you don't recall the training, you don't recall whether you reported your foreign contacts, including intimate ones.
+
+Speaker 200
+[157:23] In anticipation for this hearing, and since the questions were already asked of you, did you go back and check your records? Yes or no? No. And the reason why I had security was so that I could visit a couple of labs that were commissioning some new computers that we were part of.
+
+[157:47] And I'm not privily, I don't have regular access, nor do I remember having any access of national security information. Do you remember the training that you received? Or did you receive any training?
+
+Lisa Blunt Rochester, Senator
+[158:00] I recall watching a video a long time ago. Okay, watching a video. And did I hear you say you didn't prepare the forms? Somebody else prepared them for you?
+
+Speaker 201
+[158:12] That's correct. Someone in the company helped me prepare them.
+
+Lisa Blunt Rochester, Senator
+[158:16] Okay. That'll be another thing we'll like to take a look at and follow up on. I want to shift gears to export control compliance. Last month, and I got to go back to that for a minute, I can tell you when I came to the House of Representatives as a House member and even as a senator, probably one of the most important and I would say even scary things that we got were briefings on how important the information that we held was, how important it was for us to be careful even that our phones, without them even being turned on, could access information and access video.
+
+[158:56] And so I just find it so hard to believe that somebody at your level with such top secret information would not have had better training than a video. So I would love for the board to come in as well because I don't understand how that could happen.
+
+[159:11] I want to shift to export control compliance. Last month, my Republican colleague, Senator John Curtis and I pressed Secretary Lutnick about gaps in our export controls and NVIDIA's dealings with Megaspeed. This is a yes or no question.
+
+[159:31] While Commerce was investigating Megaspeed in 2025, did any government official ever tell anyone at NVIDIA that it could continue selling chips to Megaspeed or its affiliates?
+
+Speaker 202
+[159:48] I don't recall any conversation either way.
+
+Lisa Blunt Rochester, Senator
+[159:51] Okay, you don't recall. So you don't I
+
+Speaker 203
+[159:54] recall... don't know of any conversation either way. Okay,
+
+Lisa Blunt Rochester, Senator
+[159:57] so you don't know if commerce ever advised you to suspend sales or raised concern that they raised any concerns about
+
+Speaker 204
+[160:06] potential diversion there are quite some quite a few assumptions built into your question your comment ma'am however I well I'm not
+
+Lisa Blunt Rochester, Senator
+[160:15] assuming I'm just asking if you don't know you don't know
+
+Speaker 205
+[160:19] I don't recall I I don't know whether or not, Commerce had asked us to shut shipments of mega speed. I'm going to shift very quickly to counterintelligence.
+
+Lisa Blunt Rochester, Senator
+[160:35] Did NVIDIA have policies and procedures or trainings for identifying and escalating potential foreign intelligence risks involving senior executives or major customers? Again, I'm thinking broadly than you. Again, your relationship was your relationship, but is that a part of what you had before you resigned and came back?
+
+Speaker 206
+[160:58] Not that I know of.
+
+Lisa Blunt Rochester, Senator
+[160:59] Okay, thank you. In your testimony, you used the word believe a lot. Quote, it is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China, end quote.
+
+[161:14] Quote, I did not believe Megaspeed was diverting chips to China, end quote. Quote, during my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy. You can imagine the American people, as well as maybe members of this committee, including myself, find a lot of this unbelievable.
+
+[161:38] I yield back.
+
+Tim Scott, Chairman
+[161:40] Thank you, Senator.
+
+Speaker 207
+[161:42] Next will be Senator Banks.
+
+Jim Banks, Senator
+[161:44] Mr. Huang, yesterday your general counsel, who you've just offended moments ago, revealed that NVIDIA made a secret agreement with the Chinese Communist Party not to onshore critical technology to the United States as a condition of its acquisition of Mellanox.
+
+[162:05] What does that mean?
+
+Speaker 208
+[162:08] It wasn't a secret. It was a non-public agreement. the Mellanox is a company based in Israel and their engineers were based in Israel. We wanted, when we purchased Mellanox, we wanted to keep the engineers in Israel.
+
+[162:19] We now have some 70, when we purchased Mellanox, we had 2,500 people. We now have about 7,000 employees in Israel and they're excellent engineers. They're really good at networking. They're really good at cybersecurity and we want to build that site
+
+Jim Banks, Senator
+[162:37] there. Not a secret agreement, but what you're calling a non-public agreement with the Chinese Communist Party. That's how you assess it?
+
+Speaker 209
+[162:48] That's the way they describe it. I don't think it's the way
+
+Jim Banks, Senator
+[162:51] we describe it. Mr. Huang, this morning an article appeared on CNBC. NVIDIA's chips helped train a Chinese satellite's AI. Then Iran used it to attack the United States and our troops. How does that make you feel?
+
+Speaker 210
+[163:09] Terrible, sir.
+
+Jim Banks, Senator
+[163:10] How does that happen?
+
+Speaker 211
+[163:12] I don't know. It just depends on what ships are used. NVIDIA has been shipping chips for a very long time. It is possible that old chips are used in certain circumstances. They're available around the world.
+
+[163:30] And so I don't know exactly how that happened, but we'll look into it, and I'll come back to
+
+Jim Banks, Senator
+[163:34] you. Mr. Huang, you have made it very clear. You've privately lectured most of the members of this committee, and you've publicly attacked most of us for introducing restrictions on your chips going to China Because you actually believe, you've made the point, that there should be no restrictions on NVIDIA selling your best chips to China.
+
+[163:57] Is that correct?
+
+Speaker 212
+[163:58] I disagree, sir. You disagree. I You
+
+Jim Banks, Senator
+[164:00] disagree. made that very, you even said that today.
+
+Speaker 213
+[164:03] I disagree, sir. I believe the policy should be America should have the most advanced first and most. However, when we have the technology is changing so
+
+Jensen Huang, Witness, CEO of NVIDIA
+[164:13] fast, it's advancing every single year. when the new generation of technology comes, we should make that available to United States companies. However, the older generations,
+
+Speaker 214
+[164:24] we should let American companies go around the world to compete and win the AI infrastructure layer. Mr. Huang,
+
+Jim Banks, Senator
+[164:30] why did you spend $5 million reportedly to lobby against my bill to do exactly what you're saying right now? The GAIN AI bill last year that I introduced that said that NVIDIA cannot sell your high-end chips to China when there are American customers first.
+
+Speaker 215
+[164:48] NVIDIA spent $5 million, hired dozens of lobbyists in this town to lobby against my bill and pressure me to abandon it. And now you're saying you're for it? Sir, I don't know the details of your bill.
+
+[165:02] What I just explained about my perspective.
+
+Jim Banks, Senator
+[165:08] You don't know the details of my bill, but you said that my bill was, quote, you said this, these were your words, not from your staff or your army of lobbyists, that you spent $5 million to lobby against the bill.
+
+[165:21] You said my bill was, quote, detrimental to the United States. Now you're saying you support it?
+
+Speaker 216
+[165:29] I don't recall making that comment, sir, and I don't recall the context. However, I've been very clear, and I always have been, that the United States should have the most advanced, first, and most.
+
+[165:41] It is the condition today. It is what we've done before. Your recklessness led to your chips ending up in the hands of our biggest adversary. Sir, we have to look into what those chips are and how it
+
+Jim Banks, Senator
+[165:53] happened. Mr. Huang, do you have a relationship with President Xi Jinping?
+
+Speaker 217
+[165:57] I've met him at state dinners. Do you speak with him? I met him, greeted him at state dinners.
+
+Jim Banks, Senator
+[166:05] Do you speak with other senior members of the Chinese government?
+
+Speaker 218
+[166:08] I've also met and greeted Premier Li. I have met Vice Premier He. I have met the Minister of Commerce, Mr. Wang. Minister Wang, and I have also met the chairman of the Trade Association, Chairman Ren.
+
+Jim Banks, Senator
+[166:27] Do you frequently, or when was the last time that you spoke with any of these senior Chinese government officials?
+
+Speaker 219
+[166:34] I've met Premier Li once. I've met President Xi twice during both times each at state dinners. I've met Vice Premier He twice during visits advocating that China opens their market for American technology. And I've met Chairman Ren twice, both times at conferences.
+
+Jim Banks, Senator
+[167:00] Mr. Huang, do you believe that the Chinese Communist Party commits genocide against the Uyghur people in Xinjiang? You refused to answer that question yesterday. For the record today, do you believe that the Chinese government commits genocide against the Uyghur Muslims?
+
+Speaker 220
+[167:15] I believe what I, I know what I read. Obviously, I've not witnessed it myself, but I believe what I read. I understand what I read.
+
+Jim Banks, Senator
+[167:24] It's a yes or no question. They either do or they don't. It is described that they do. It is the policy of the President Trump's State Department that the CCP commits genocide against the Uyghurs.
+
+[167:24] Do you agree or disagree?
+
+Speaker 221
+[167:38] It is for the government to decide.
+
+Jim Banks, Senator
+[167:41] Mr. Huang, you have called me unpatriotic. You have called China hawks like myself unpatriotic because we believe that you shouldn't be allowed to sell your best chips to China. You said the China hawk label is a disgrace.
+
+[168:00] You said that it is a badge of shame to be a China hawk, someone who believes that China is a great threat to our country and wants to restrict you from selling your chips to China.
+
+[168:06] I would suggest to you also the ranking member and I, I'd like to, Mr. Chairman, submit this letter for the record, wrote you a letter on July 11, 2025. I doubt you read it because you've dismissed most of everything else that we've ever suggested to you.
+
+[168:27] And in that letter, we warned you that it was a bad idea to go to China and meet with our enemy and have discussions. And I would suggest to you that perhaps you should have listened to us because that's exactly what you You did. got on a plane and met with our adversaries.
+
+Speaker 222
+[168:47] For the record.
+
+Jim Banks, Senator
+[168:47] Thank you. Thank you. I yield back.
+
+Speaker 223
+[168:49] And with that, Senator Alsobrooks.
+
+Angela Alsobrooks, Senator
+[168:52] Thank you. Good afternoon, Mr. Huang. You testified today that you received two phone calls from the president and one phone call from Vice President Vance regarding getting your job back. And during those phone calls, did an SEC investigation come up on any of the phone calls you
+
+Speaker 224
+[169:11] received? No, ma'am.
+
+Angela Alsobrooks, Senator
+[169:15] So I want to know, Mr. Huang, yes or no, did the president, the vice president, or any of the officials from the White House promise to protect you or NVIDIA from an SEC investigation?
+
+Speaker 225
+[169:29] No, ma'am.
+
+Angela Alsobrooks, Senator
+[169:31] So then I can assume that the current SEC investigation is still ongoing. Now, let's take a step back. Can you confirm that NVIDIA settled with the SEC in 2022 for inadequate disclosures?
+
+Speaker 226
+[169:47] I don't recall.
+
+Angela Alsobrooks, Senator
+[169:50] You don't recall? Well, it's a matter of public knowledge that NVIDIA did not provide ample information about the growth of its China business development. internal sales, despite records showing surging sales to China. You're saying you're unfamiliar with this SEC investigation.
+
+Speaker 227
+[170:10] I'm not so familiar. I just don't recall. A lot of things have happened at NVIDIA over the years. I just don't remember at this moment.
+
+Angela Alsobrooks, Senator
+[170:17] Okay, well, can you confirm then that the SEC has an active investigation into NVIDIA's accounting practices?
+
+Speaker 228
+[170:25] I'm aware that there's SEC discussions. I don't know the details of it.
+
+Angela Alsobrooks, Senator
+[170:30] Okay, discussions, investigation, we'll give you that one. Now, it's been publicly reported that the SEC is investigating whether you concealed material information to investors again. And there's constant reporting about massive AI chip smuggling that your disclosures treat as really mere hypothetical.
+
+[170:51] So let's set the record straight. According to your July 2025 SEC filing, Singapore was one of your largest markets, generating 22% of your revenue. But in your next report in October of 2025, which I find to be really, really strange, you stopped disclosing revenue from Singapore to investors.
+
+[171:15] And I want to know whether you believe that sales to Singapore is 22% of your revenue. Is that not material information that should be disclosed to your investors?
+
+Jensen Huang, Witness, CEO of NVIDIA
+[171:25] Senator, we changed our disclosure to address precisely your misunderstanding. Singapore is a small city-state. It is impossible that Singapore is 20% of our company's business. And because it is abundantly clear to everybody in the world that Singapore can't represent NVIDIA's 20% NVIDIA's business, they wanted to understand how the NVIDIA business really worked.
+
+Angela Alsobrooks, Senator
+[171:54] Well, Mr. Wall, let me interrupt you here because I have limited time.
+
+Speaker 229
+[171:57] Excuse me.
+
+Angela Alsobrooks, Senator
+[171:58] Your report as of July of 2025, in fact, said that Singapore was one of your largest markets generating 22% of your revenue. I don't think I misunderstand that.
+
+Speaker 230
+[172:10] Singapore is
+
+Jensen Huang, Witness, CEO of NVIDIA
+[172:11] a billing and procurement entities hub, where many companies locate their billings and procurement entities hub, because they have such wonderful, such beneficial trade.
+
+Angela Alsobrooks, Senator
+[172:28] Let me say this then. Investors, I think cannot clearly assess sales from Singapore anymore because it's no longer
+
+Jensen Huang, Witness, CEO of NVIDIA
+[172:35] a part of Singapore is a small small city-state and it's a
+
+Angela Alsobrooks, Senator
+[172:38] small region of revenue is significant and this is the thing that I find interesting so at the exact moment that people are worried about Singaporean companies smuggling chips to China is the same moment that we now decide that investors shouldn't know whether NVIDIA's chips are being sold to Singapore because you say it's too small.
+
+[172:57] And so let's put this all together. Singapore becomes a key market. 22% is a key market. Intermediaries based there like Megaspeed, who just happens to be a person with whom you've had an affair, are facilitating illegal access to your chips to China, and just as American regulators and investors are starting to take notice, you and your company change your accounting and start telling the public how much of your sales were
+
+Speaker 231
+[173:28] tied to Singapore. So I think, sir, that this is either one of three things. It's a
+
+Angela Alsobrooks, Senator
+[173:33] lie, a damn lie, or this had a coincidence of some sort. So let me ask you, do you think that it's a coincidence that these things happen?
+
+Speaker 232
+[173:42] I believe your characterization is just wrong. We did it so that we could provide for better disclosure to investors, and the investors appreciated that. Singapore is a billing and procurement entity. It is not a region where we ship much product for destination.
+
+[173:59] They wanted us
+
+Jensen Huang, Witness, CEO of NVIDIA
+[174:04] to show them where do we sell chips to, and where are those companies located. Much of our supply chain is in Asia, but much of the destination of the products are in America. So surprisingly to you, probably that 22%, a lot of that actually the destination of those data centers, those chips, are actually in America.
+
+[174:31] Our shareholders wanted us to break that apart. And so our disclosure
+
+Speaker 233
+[174:36] was much more I think, sir,
+
+Angela Alsobrooks, Senator
+[174:38] complete. you're giving this, I think that it's painfully obvious that you were dishonest to your investors. That's the concern here is I don't think that you were honest in not disclosing this information. Changing this accounting seems more than a coincidence.
+
+[174:54] It really does seem to have been dishonest in terms of what you disclosed to your investors. not dishonest
+
+Speaker 234
+[175:00] to our shareholders. Thank you. Okay,
+
+[175:03] and with that, Senator Cramer. Thank you, Mr. Chairman.
+
+Kevin Cramer, Senator
+[175:06] Mr. Huang, I want to follow up on your statement about American consumers or American companies should get the best chips first. You've said that multiple times, including your opening statement. Is the United States in an AI war with China?
+
+Speaker 235
+[175:27] Are we in an AI race with China? I think we're an AI competition. And when you say United States, I just want to make sure that when you say United States, I mean all of the companies in the United States, including...
+
+[175:36] Amen. The whole
+
+Kevin Cramer, Senator
+[175:41] value chain. Okay.
+
+Speaker 236
+[175:41] Okay.
+
+Kevin Cramer, Senator
+[175:42] Is it important we win the race? Is it important we win the race with China? We being the United States, if that's confusing to It's very important that
+
+Speaker 237
+[175:50] you. all of America wins the race. That's correct. Okay. Okay.
+
+Kevin Cramer, Senator
+[175:52] Okay. Is the United States in a modernized arms race with China? Now I'm talking about military.
+
+Speaker 238
+[176:02] Yes, sir.
+
+Kevin Cramer, Senator
+[176:03] Is it important the United States wins that race?
+
+Speaker 239
+[176:06] Yes, sir.
+
+Kevin Cramer, Senator
+[176:06] Is the sale of NVIDIA chips to China helpful or harmful to the United States in winning that race?
+
+Speaker 240
+[176:13] The more sales we have around the world, the more tax revenues we will generate,
+
+Jensen Huang, Witness, CEO of NVIDIA
+[176:17] which will fund more military, which will create more funding to advance our military race.
+
+Speaker 241
+[176:23] So should
+
+Kevin Cramer, Senator
+[176:24] we be selling nuclear-armed Sentinel missiles to China and F-47s? I mean, we can make a lot of money selling them the best weapon systems. Then our companies in America would be doing very well.
+
+[176:34] We should surely not do that.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[176:36] However, previous generation technology, which is far inferior to the ones that we have in the United States, using those technologies competing around the world would allow the United States to be the foundation by which the world builds
+
+Speaker 242
+[176:51] upon.
+
+Kevin Cramer, Senator
+[176:51] How about pharmaceutical ingredients? Was that a good idea? Pharmaceutical ingredients, rare earth minerals, acquiescing American industries, leadership in those areas?
+
+Speaker 243
+[177:01] You make an excellent point, sir.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[177:03] you. fact that the United States relies on Chinese or other countries' rare earth is precisely advantageous for them and disadvantageous for us. We should talk about The that. opposite is equally true, sir. The opposite is equally true.
+
+[177:22] It is advantageous for the United States that the world builds their economy upon American technology. Sure. So long as United States have the best and the most at But in
+
+Kevin Cramer, Senator
+[177:35] all times. the case of China, they always get the lead when we do that with them because guess what? They didn't become capitalists when we let them into the WTO. It wasn't as contagious as we thought.
+
+[177:44] Instead, they reverse engineer all of our technologies, including food, to include pharmaceuticals, to include rare earths, to include nuclear, to the point where we now become dependent on them. That's what I'm talking about.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[177:57] Computing technology works very differently. Four years ago, NVIDIA had 95% of the market in China. Today, we have practically zero. It is disadvantageous for the United States today. It is better
+
+Kevin Cramer, Senator
+[178:12] for the United States. Okay, I want to move on to Alice Huang, but it is in the same line. I'm going to for the moment give you the benefit of the doubt that the two of you really are crazy in love and her being we were not in love okay amorous it was mutual it had nothing to do with her being you know Chinese spy potentially or you being the CEO of Nvidia so just pretending that that's not none of that that's off the table have you taken an entire inventory of the possible secrets that she knows about you that you wouldn't want the world to know?
+
+[178:43] Have you ever thought about that? Have your lawyers thought about an entire inventory of the potential secrets you would not want the world to know that she may know?
+
+Speaker 244
+[178:58] I've told my wife everything. Yeah. And that's the most important thing.
+
+Kevin Cramer, Senator
+[179:03] Well, it is very important. And I hope your wife can forgive you because I'm pretty sure God will. But this isn't about that. This is about national security and your vulnerability as an American asset.
+
+[179:11] So do you still have that security clearance? Do you
+
+Speaker 245
+[179:18] know, do you still have security clearance? I'm not sure, sir. Okay. Well, we will check into that for
+
+Kevin Cramer, Senator
+[179:24] sure, Mr. Chairman, if that's okay. I needed
+
+Jensen Huang, Witness, CEO of NVIDIA
+[179:28] the security clearance to go
+
+Speaker 246
+[179:30] visit a few days.
+
+Kevin Cramer, Senator
+[179:30] And actually, I believe that.
+
+Speaker 247
+[179:34] Not because I have
+
+Kevin Cramer, Senator
+[179:35] access. I understand that. There's no reason for you to know secrets in a skiff from the military. I understand that. I do want to elaborate a little bit. Senator Van Hollen had this theory or this suggestion that the reason that Alice Huang and Megaspeed was able to get stuff first and that she could promise to potential customers, whether it's true or not, she could promise to potential customers could deliver because of your personal relationship.
+
+[180:00] That's his theory. I have another one. That doesn't mean it's not additional, but I have another one. And that is, if you sell enough stuff to non-US customers, you create your own scarcity in the United States of America.
+
+[180:13] And that allows you to charge a higher price in the United States of America. Is that a plausible reason to create
+
+Speaker 248
+[180:22] scarcity and sell somewhere else? It's not plausible, sir. It's actually the backwards. the most important thing, we sell to
+
+Jensen Huang, Witness, CEO of NVIDIA
+[180:29] the United States American companies first. Eventually, the supply exceeds the demand in the United States. If we could sell supply outside of the United States,
+
+Speaker 249
+[180:39] all of the cost of the technology we sell inside the United States is reduced because the higher the volume, the lower the amortized cost.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[180:48] It's precisely the opposite of what you described. If we have the ability, American technology industry have the ability to penetrate and participate and win around the world, we reduce the cost for American companies.
+
+[181:01] We also enhance the technology for American companies. We create more jobs in America. We reindustrialize manufacturing in the United States. It enhances our national security. So it's actually precisely
+
+Speaker 250
+[181:11] opposite. I
+
+Kevin Cramer, Senator
+[181:12] think selling your technology to China allows them to compete with us, not the other way
+
+[181:15] around. Thank you, Mr. Chairman.
+
+Speaker 251
+[181:17] On behalf of the Chairman, Senator Moreno.
+
+Bernie Moreno, Senator
+[181:19] Thank you. Thank you for being here. If I could just ask a request. You're not just talking to this committee, you're talking to the American people. And just as I ask you this question, just pretend you're just talking to regular folk.
+
+[181:35] I'm asking you kind of to delete the 75 hours of lawyer training that you've had and just talk plainly. Just talk plainly. On the positive side of the ledger, a 30-year-old immigrant developed an amazing company and built the most valuable company on earth.
+
+[181:56] And you've got to be immensely proud of that. Nobody's going to take that away from you, ever.
+
+Speaker 252
+[182:01] Not this hearing, anything else.
+
+Bernie Moreno, Senator
+[182:03] But at the same time, you're not that 30-year-old kid anymore. And you've got a legacy to think about. And what I want to hear from you is, I'm not going to repeat any of the questions that were asked.
+
+[182:14] They were all very, very good questions. Just tell the American people what you plan to do differently. Differently than what you've done up until now to ensure two things. That you never put the security of the United States of America in jeopardy or your company puts that security in jeopardy.
+
+[182:37] And number two, that you frame this properly as what Senator Cramer just said and Senator Banks just said, that we are in an existential competition with China, not just on AI, but on so many aspects of what makes humanity function.
+
+[182:57] So what are you going to do differently? Sell now to the American people why they should have confidence in you and your company.
+
+Speaker 253
+[183:05] I've made deep personal mistakes.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[183:07] I've learned painful and deep lessons. I've also had the opportunity to reflect the last couple of years how NVIDIA, being a technology company, complying with export control and other laws, has really transformed, transitioned, to become a company at the center of geopolitics and one of the most important companies in America and one of the most important companies in the world.
+
+[183:32] That realization, that realization is sinking in deeply with me. I cannot, I must be more careful. There are several actions we've taken. We've elevated three functionalities inside our company that's unique. A chief compliance officer, well beyond expert control, but across the whole thing, a chief security officer, so that our physical security, our cybersecurity could be enhanced and directly reporting to me, and also building an intelligence organization to partner with the United States.
+
+[184:02] In the area of export control, in the area of national security, I now realize there's a fundamental difference and not complete overlap between what the industry recognizes to be expert control, by which we comply fully, and what the United States government would like our partnership to enhance national security.
+
+Speaker 254
+[184:29] Can I
+
+Bernie Moreno, Senator
+[184:30] interrupt for just 10 seconds? So here's what I would maybe propose that you consider.
+
+Jensen Huang, Witness, CEO of NVIDIA
+[184:35] If I could just say one last thing, sir. Because of everything that I've learned, because of the deep lessons that I've learned, and the deep and painful lessons that are reminded of me every single day that I'll carry for the rest of my life, I'm a better CEO going forward than I was before.
+
+[184:55] I will take the company to new heights, and this time because I have such deep appreciation for the importance of national security here and for American technology companies to participate, to support, and partner with the U.S. government to enhance our national security, because I deeply understand that today I could be a better CEO and a better partner to the United States.
+
+Bernie Moreno, Senator
+[185:17] And you obviously understand you don't make uncrustables. You make very important, incredibly transformational technology that can be weaponized, as Senator Banks just pointed out, that kills Americans. And that's obviously unacceptable to you. Would you be open to this concept that you should be, for the most advanced chips that you produced, that they would go through the Department of War's review process, and until the Department of War deemed those products to be able to be sold outside the United States, take that jurisdiction out of the Commerce Department, move it to DOW, and it isn't until DOW determines that the chips are now old chips that can be sold around the world that you would be subjecting your company to that scrutiny and treat you more like a defense contractor than just a traditional regular company making regular products?
+
+Speaker 255
+[186:14] I would
+
+Jensen Huang, Witness, CEO of NVIDIA
+[186:15] support and fully comply with whatever policy...
+
+Bernie Moreno, Senator
+[186:20] What do you think,
+
+Speaker 256
+[186:21] though? Sir, there are always, there's just always trade-offs. It is our job, when we understand better what you're thinking
+
+Jensen Huang, Witness, CEO of NVIDIA
+[186:30] about, for us to explain what the unintended consequences are. That's all we have ever done, is to explain the unintended consequences. If even after that information, the U.S. government wants to set policy, we will comply with it fully.
+
+[186:39] We will comply with it fully. It is
+
+Bernie Moreno, Senator
+[186:48] very difficult. That's a basic expectation of any operating company anywhere in the United States. You're going to comply with the law. But let me just, in my last few seconds, ask you a question that is a tiny bit off topic.
+
+[186:56] You're clearly a leader in this artificial intelligence race. Can you commit, you're under oath, that no customer of NVIDIA will ever take a tax incentive for the American people when building a data center in the United States of America, and that you will ensure that you, when you finance these deals or help finance these deals or help put these deals together, the first question you ask is, are you taking a cent of taxpayer dollar, and if you are, you put them on a no sale list because you will not participate in a scam in which these big tech companies are bleeding communities dry of tax money.
+
+[187:36] That's a yes or no. The
+
+Speaker 257
+[187:40] way you described it, I would clearly say yes, however, I don't understand all the nuances of it. Simple, you come
+
+Bernie Moreno, Senator
+[187:50] into a community, you don't take any tax dollars, no tax dollars, You ride on your own. We
+
+Jensen Huang, Witness, CEO of NVIDIA
+[187:55] don't build data centers, as you I know. know, but you have a We sell customer. chips to computer companies who sell computers to data centers.
+
+Speaker 258
+[188:00] Yes. No tax incentives, correct? I'm not
+
+Jensen Huang, Witness, CEO of NVIDIA
+[188:02] in a place to tell somebody- Yes, you are.
+
+Speaker 259
+[188:05] Two layers down- Oh, yeah, you are. Really? You are.
+
+Bernie Moreno, Senator
+[188:09] Oh, yeah, absolutely.
+
+Speaker 260
+[188:10] You can just not sell it to them. You know what I could do is I could ... Well, the You
+
+Bernie Moreno, Senator
+[188:12] computer companies- cannot finance it. You cannot structure the You deal. can't underwrite the debt. You can't offer some sort of back guarantee. You can't guarantee a lease. There's lots of things you can't do.
+
+[188:23] and just say no tax money. I don't want to take the time for my colleague.
+
+Speaker 261
+[188:27] I'm delighted to consider it. I'm delighted to partner with you to make sure that data centers and communities are welcome and helpful to communities. I would be very delighted to partner with you, sir.
+
+[188:36] Senator McCormick, the floor is yours.
+
+Dave McCormick, Senator
+[188:39] Mr. Huang, thank you for being here. We're at the point in the hearing where everything's been said. It just hasn't been said by everybody. So I'm going to try to focus on three very specific issues.
+
+[188:47] It'll be a lightning round, so please be very brief in your answers. First is the Blackwell chips. You came before the Banking Committee. A number of us were there. You were very dismissive of our concerns about export controls.
+
+[188:58] But the one area where we seemed to have agreement was your assurances to us that the Blackwell chips would not be in the hands of the Chinese. You did not support that. And you were very confident that there was not a path for that happening.
+
+[189:13] Now, recent reporting, Bloomberg's identified 72 of NVIDIA's Blackwell chips at a Shanghai data center linked to Alice Huang. shipped to Malaysia first. Federal prosecutors alleged that 58 Blackwell Clips servers were ultimately shipped to two Chinese entities.
+
+[189:29] The Washington Post reported that Blackwells were available for sale in Shenzhen. Why were you so confident at the time? This wasn't a couple of years ago as you've had this epiphany on export controls.
+
+[189:40] This was six months ago. Why were you so confident then? And now that we're seeing this, what reflections do you
+
+Speaker 262
+[189:48] have? I still have great confidence that NVIDIA chips are not being diverted. And the reason for that is because we know our customers and we don't see to customers who divert or What is complicated is
+
+Jensen Huang, Witness, CEO of NVIDIA
+[190:07] it is difficult for us to track where once our chips go where the computers that contain chips
+
+Speaker 263
+[190:16] could be diverted. That is hard to track. We've invented technology now called fleet intelligence that we will install in systems wherever we can so that we can I'm
+
+Dave McCormick, Senator
+[190:27] verify. understanding what you're saying is you're confident that the customers you are selling your chips to are not diverting. But after that, the supply chain is very complicated and you lose track of it.
+
+[190:37] I want to follow And
+
+Jensen Huang, Witness, CEO of NVIDIA
+[190:38] up. in the cases that you've described, we've assigned teams to go study We're it. going to figure out what
+
+Speaker 264
+[190:43] But it
+
+Dave McCormick, Senator
+[190:43] happens. is, because I don't want to understate how important that is, because that is the one thing we all seem to agree on, that America needs to have the leading chips. So the fact that there is a system, an ecosystem, where you have accountability, part of the accountability, at least, where those chips are getting in the hands of Chinese is a deep, significant break.
+
+[191:01] I mean, when you started with your statement, I never heard you say, boy, if these things that are being reported are
+
+Speaker 265
+[191:07] really happening,
+
+Dave McCormick, Senator
+[191:08] this is damaging and devastating.
+
+Speaker 266
+[191:09] You're not starting with Smuggling is unacceptable. Well,
+
+Dave McCormick, Senator
+[191:12] yes, but I know the smuggling is unacceptable, but in the hands of our adversaries, unacceptable, which is what appears to be happening. And I want to go to my colleague on Singapore because it's related to this.
+
+[191:23] I looked at your financial reports. Your revenue grew from 2 billion to 23 billion over two years in Singapore. That was like twice as fast as your company was growing. You changed reporting.
+
+Speaker 267
+[191:32] I don't want to focus on the reporting.
+
+Dave McCormick, Senator
+[191:34] But man, I mean, I've been a CEO. I'm not a CEO of anything as significant as you. I know it's hard to keep track of everything, but I can't imagine that didn't draw your attention.
+
+[191:44] Who were those customers? What is happening? And we know now a good bit of that was remote access. And you made the point that the new rule
+
+Speaker 268
+[191:53] imposes a
+
+Dave McCormick, Senator
+[191:54] responsibility. No, the old rule had a responsibility for you to do appropriate care and customer diligence to make sure those chips weren't accessing remote access customers that were on the entity list. It now appears that they were.
+
+[192:09] So what are your thoughts on Singapore as really a gateway to getting access to Navidia's chips that we don't want entities to
+
+Speaker 269
+[192:18] have? I don't believe that we know of companies on the entities list that are using our customer services. I believe that if we're made aware of that, we would not allow
+
+Dave McCormick, Senator
+[192:36] that. So you're saying that you have confidence based on, I don't mean perfect. I don't believe I'm so. not trying to play gotcha.
+
+Speaker 270
+[192:43] I don't believe so.
+
+Dave McCormick, Senator
+[192:44] But you believe you have a set of compliance and restrictions and controls in place where the customers that are getting access to the cloud in Singapore, Malaysia, that are Chinese entities, you have a system for ensuring that you're confident that those aren't entities that are on the entity list that would compromise our national security?
+
+Speaker 271
+[193:07] No, sir, that's not what I said. Knowing the end users is a very complicated problem. We don't have a system that enables that to happen. But you
+
+Dave McCormick, Senator
+[193:16] do have a requirement, and I've not heard any evidence of it, of due care for ensuring that your customers don't have customers that are on the entity list. I'm not calling for perfection. You do have that responsibility even before the new rule went into place.
+
+Speaker 272
+[193:29] That's correct. And, for example, Alibaba is not
+
+Dave McCormick, Senator
+[193:32] on the entity list. I know, but do you think that was good? In other words, do you think you had systems that now, with the benefit of all the data, you're saying, hey, we're in a good spot?
+
+[193:39] Or do you think this shows that your confidence was way overstated because we now see that there's lots of holes in the system that you're part of?
+
+Speaker 273
+[193:51] I believe knowing our customers for a chip company is something we can do very well. I'm sorry, I'm going to cut Knowing our you off. customers of our customer's customer is harder to do.
+
+[194:02] And then finally, in the case of Alibaba. Were you even trying? In the case of Alibaba, I don't No,
+
+Dave McCormick, Senator
+[194:08] even know how. I'm not by Alibaba. Were you trying? Did you as the CEO wake up and did your senior team wake up with an idea that the customers of our customers are an important responsibility?
+
+[194:18] It's imperfect, but an important responsibility. And I want to just yes or no because I want to move to my last question very quickly if I
+
+Speaker 274
+[194:23] might. I believe we are aware of our customers, customers, customers. Okay. Okay. Well, I don't think the evidence is supporting that, I sir. don't I think. think. I do believe we
+
+Dave McCormick, Senator
+[194:34] knew. I'm worried about the guy who six months ago was overly confident about the Blackwell chips, is overly confident about your statements. I'm going to ask my last question.
+
+Speaker 275
+[194:42] There
+
+Jensen Huang, Witness, CEO of NVIDIA
+[194:42] are two things that we have to do.
+
+Speaker 276
+[194:44] Last question. Last question.
+
+Dave McCormick, Senator
+[194:46] In the House hearing transcripts, I don't know if this is exactly accurate, but it appears that Alice Huang came to NVIDIA's and asked about employment that your general counsel was involved in. I don't know if you were involved in it is that true did she come seeking employment and the video and if that was the case were you aware of that was that before after during or your relationship can you shed some light on that for our committee was it after in
+
+Speaker 277
+[195:13] fact I told Tim Teter about that I said Alice the last time saw I Alice she had resigned from mega speed and she was thinking about what else to do? And she asked my team to host a meeting where she could talk about the type of things she's interested in.
+
+[195:32] She was interested in maybe investing in companies, going back to be an investment banker. And she thought that NVIDIA's position in China really needed to be enhanced because
+
+Jensen Huang, Witness, CEO of NVIDIA
+[195:42] we were always thinking about commerce. And she thought that we do
+
+Speaker 278
+[195:47] many things.
+
+Dave McCormick, Senator
+[195:47] You as the CEO, did you think that there was potential wisdom in hiring the woman that had been your customer that you had an affair with into the company? Did you actually think that was a viable possibility?
+
+Speaker 279
+[196:02] Our relationship had terminated then.
+
+Dave McCormick, Senator
+[196:04] Well, notwithstanding the termination of the relationship, that seems like a bit of a conflict of interest.
+
+Speaker 280
+[196:10] Nonetheless,
+
+Jensen Huang, Witness, CEO of NVIDIA
+[196:11] she had some good ideas, and I simply made it available to the rest of the team.
+
+Speaker 281
+[196:16] We decided not to.
+
+[196:20] In lieu of closing, this portion of the hearing is complete, the Q&A. The ranking member would offer her closing comments.
+
+Elizabeth Warren, Ranking Member
+[196:32] And instead of closing comments, what I'd like to do is just use that time that ordinarily I would have to just ask a couple of cleanup questions based on some of the questions my colleagues have asked.
+
+Speaker 282
+[196:42] Yes.
+
+Elizabeth Warren, Ranking Member
+[196:44] I appreciate it, Mr. Chairman. So, Mr. Huang, have you been questioned about chip smuggling or anything related to chip smuggling by anyone at the Department of Justice, the FBI, Homeland Security, NSA, the Commerce Department, anyone in the federal government?
+
+Speaker 283
+[197:04] Was it a question
+
+Elizabeth Warren, Ranking Member
+[197:05] personally? Have you been questioned about chip smuggling or any related subjects by any of those groups, DOJ, FBI, Homeland Security?
+
+Speaker 284
+[197:15] Not that I recall. Okay.
+
+Elizabeth Warren, Ranking Member
+[197:16] So you haven't been asked any questions about that. Have you been asked to preserve books and records or turn over books and records by any of those entities?
+
+Speaker 285
+[197:27] My books and records are preserved at the moment.
+
+Elizabeth Warren, Ranking Member
+[197:29] Have you been asked to preserve books and records or turn over books and records by any of those law enforcement entities?
+
+Speaker 286
+[197:36] Not that I know. Okay.
+
+Elizabeth Warren, Ranking Member
+[197:38] Has anyone else at NVIDIA been questioned by those government officials, DOJ, FBI, and so
+
+Speaker 287
+[197:46] on? I don't know the answer to that.
+
+Elizabeth Warren, Ranking Member
+[197:51] Are you aware of anyone being questioned?
+
+Speaker 288
+[197:55] I don't believe so. All right.
+
+Elizabeth Warren, Ranking Member
+[197:57] So you have said multiple times in answers to
+
+Speaker 289
+[198:01] people. We have questions from the DOJ. We have questions from the DOJ.
+
+Elizabeth Warren, Ranking Member
+[198:07] Wait, you have been contacted by the
+
+Speaker 290
+[198:09] DOJ? No, we're in communications with the DOJ. I don't know what requirements they have made to us about preservation. They've not made any that I know of to me. So you
+
+Elizabeth Warren, Ranking Member
+[198:18] have not been interviewed or questioned by the DOJ, but they have asked for information from NVIDIA.
+
+Speaker 291
+[198:25] Is that right? We have conversations with the DOJ. We have
+
+Elizabeth Warren, Ranking Member
+[198:27] conversations with the SEC.
+
+Speaker 292
+[198:29] All right.
+
+Elizabeth Warren, Ranking Member
+[198:30] You have said in response to multiple questions that you're still trying to get to the bottom of this. There's a lot you don't know. You're trying to figure out what has happened here. Turns out that on November 23rd, President Trump said, tweeted, the United States government has no reason to believe that Jensen's return to NVIDIA poses any risk to national security, the Attorney General of the United States has confirmed that the U.S. government does not possess evidence that he has engaged in any unlawful conduct.
+
+[199:00] So it appears that the President of the United States and his Attorney General have gotten to the bottom of this matter that you can't seem to get to the bottom of in your own company.
+
+[199:13] So who's telling the truth? You or Donald Trump?
+
+Speaker 293
+[199:20] It is a statement made by them. It is their assessment.
+
+Elizabeth Warren, Ranking Member
+[199:26] You think they've gotten to the bottom of it and you haven't been able to in your own company. That's your testimony
+
+Speaker 294
+[199:31] today? At the highest, my understanding is that they gave our board access to the highest levels of government. I don't know who they spoke to, but they provided my board assurances that I don't Oh, I'm not asking
+
+Elizabeth Warren, Ranking Member
+[199:46] possess. about what the press of the United States promised your board. Believe me, we will ask those questions. I'm asking the reverse question, and that is, has anyone at NVIDIA actually been questioned by any law enforcement outfit about what the heck happened to on-chip smuggling.
+
+[200:05] I just want to know if there's been an investigation since the president says that he's sure. He has confirmed that the U.S. government does not have evidence that anyone is engaged in any unlawful conduct.
+
+[200:21] Which one of you has this right? You or the
+
+Speaker 295
+[200:23] president? There, as we've established today, there are investigations that we are part of, that we are supporting, and that we are doing ourselves as it relates to smuggling.
+
+Elizabeth Warren, Ranking Member
+[200:33] So you are
+
+Speaker 296
+[200:33] part of an ongoing investigation? We, no, NVIDIA is conducting. NVIDIA is conducting.
+
+Elizabeth Warren, Ranking Member
+[200:40] Okay, let me ask one other question. Mr. Huang, I heard you tell Senator Kim that you were, quote, delighted that Aliaba was Megaspeed's anchor customer.
+
+Speaker 297
+[200:50] My colleague, Senator Ricketts, just pointed out that Aliaba is on the Pentagon's list of Chinese military companies.
+
+Elizabeth Warren, Ranking Member
+[200:59] Are you also aware that on November 18, reporting in The New York Times, that Aliaba, quote, has used its AI computing technology to aid a lab with links to China's military, where researchers worked on automating cyber attacks and war game simulation?
+
+[201:20] Would you like to change your testimony about how delighted you are that they are an Anchor customer? At
+
+Speaker 298
+[201:26] the time that Megaspeed was onboarded, that were formed, we were delighted that they had good customer off-taper. I think you said you were
+
+Elizabeth Warren, Ranking Member
+[201:35] delighted today in answer to Mr. Kim's question.
+
+Speaker 299
+[201:40] No, we were talking about when Megaspeed was formed. When Megaspeed was formed.
+
+Elizabeth Warren, Ranking Member
+[201:45] We'll go back and check the record. You were delighted back then, but you didn't want to mention today you're not delighted. Look, this is exactly why the people of the United States believe that you and the other tech giants should not be left in charge of writing your own rules and investigating yourselves when things go wrong.
+
+[202:03] The American people are not delighted. It is appalling and it is outrageous and Congress is going to stop your company from endangering our national security. Thank you, Mr. Chairman.
+
+Speaker 300
+[202:17] Mr. Chairman. Senator Tillis. I have a motion I would like to call up to authorize the Chairman to issue a subpoena requiring the Honorable Howard Lutnick, United States Secretary of Commerce, to appear and testify before the committee at an open and public hearing in the event that he does not willingly appear, you are hereby authorized to issue the subpoena.
+
+[202:44] And here's the point, folks. Over the last 24 hours or roughly that, we had Mr. Lutnick indicate that he wasn't going to come to the hearing. Actually, it was even less than 24 hours.
+
+[202:58] And the fact of the matter is, that cost him two more holds for commerce positions that would have otherwise gotten into the on-block, because Mr. Lutnick needs to show this body some respect. Now, fortunately, through the leadership of Chair Scott, he has agreed to come.
+
+[203:16] But because he's recanted once, this just hardens a commitment that he made. And so all I'm asking is that we today really get, we take care of, and with respect to the ranking member, what we're really doing is eliminating the consultation and giving the chair authority to act if he does not show.
+
+[203:25] People get sick. People have tragedies. We may not be able to get people together in the future. This simply hardens and shows receipt of the RSVP that Mr. Lutnick gave us this morning agreeing to come before the hearing, and I would urge your support.
+
+[203:52] And, Mr. Chair, I don't think we need the ayes and I nays. would appreciate a voice vote. Anyone object to a voice vote? Mr. Chairman, the piece of paper that we were just handed, I don't know that this is quite frankly the right way to do any of this.
+
+[204:07] I mean, we've just had a very intense hearing. We're sending papers back and forth between staff. Secretary Lutnick has said he's coming. You just mischaracterized something here, Senator Tillis. This says that we're authorizing the issuance of the subpoena requiring him to come here on December 17th.
+
+[204:23] He's already coming here on December 17th. Then you said verbally that what we're authorizing is if he doesn't show up on December 17th, he should get a subpoena, which makes more sense to me.
+
+[204:34] Like, obviously, he said he's coming. If he doesn't show up on December 17th, we should absolutely not only send a subpoena for him, we should find him in contempt. He's already said he's coming.
+
+[204:47] May I ask if he'll yield for a question? If the member will yield for a question? Will the member yield? Yeah. Are you certain that the events on the 17th are going to be set so that that vote could occur here?
+
+[205:00] Are you going to be healthy on the 17th? This is simply doing, this ensures that the chair is already authorized. What else happens? Maybe Democrats change their mind. Right now, today, we have an opportunity on a bipartisan basis with a voice vote to simply say, Mr. Lutnick, thank you for agreeing to come.
+
+[205:12] Know that if things change outside of a personal tragedy with him, be here. That's all this does. And I'm only asking for a voice vote so that if members want to raise their voice and vote no, do so.
+
+[205:31] But I would urge a vote, Mr. Chair. Well, that's not what the piece of paper that you handed us here at the last minute says.
+
+Tim Scott, Chairman
+[205:39] So let me just stop.
+
+Speaker 301
+[205:39] And I don't know that personal grievances should be the subject of a banking committee hearing. This would be almost the same as asking Mr. Huang to come testify today. Quite honestly, if he had canceled the House hearing, I would have done the same thing for Mr. Huang.
+
+Tim Scott, Chairman
+[205:56] Senator Tillis, I'll read the motion. Senator Tillis is offering a motion to authorize the chairman to issue a subpoena for Secretary Lutnick to testify before the committee in the event he does not appear on the 17th.
+
+Speaker 302
+[206:15] And there will be no subsequent hearing. You have preauthorization, and it should be moot because we can all believe him, take him at his word, and he will be here. Simply all this amendment does.
+
+[206:27] We have
+
+Tim Scott, Chairman
+[206:27] updated the version since you got it. That's the difference.
+
+Speaker 303
+[206:30] All right, anyone else all in favor of the motion?
+
+Tim Scott, Chairman
+[206:34] Say aye.
+
+Speaker 304
+[206:35] Aye. Anyone opposed?
+
+Tim Scott, Chairman
+[206:38] All right.
+
+Speaker 305
+[206:42] Good.
+
+Tim Scott, Chairman
+[206:43] Thank you all for attending today. I will simply say, Senators have, for all follow-on questions, for the record, must be submitted by Thursday at noon, December 10th. Mr. Huang will respond in writing within 30 days.
+
+[207:01] With that, the hearing is adjourned.
